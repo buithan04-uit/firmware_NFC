@@ -1,0 +1,244 @@
+x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi....[0;33m[  2648][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5081][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  7512][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  9944][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.
+✅ WiFi Connected: 192.168.137.237
+🌐 Backend: http://127.0.0.1:5000/api/esp32/scan
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 14443,
+  "scan_number": 1,
+  "esp32_ip": "192.168.137.237"
+}
+[0;31m[ 14468][E][WiFiClient.cpp:275] connect(): socket error on fd 48, errno: 104, "Connection reset by peer"[0m
+[0;33m[ 14479][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #2     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 14706,
+  "scan_number": 2,
+  "esp32_ip": "192.168.137.237"
+}
+[0;31m[ 14730][E][WiFiClient.cpp:275] connect(): socket error on fd 48, errno: 104, "Connection reset by peer"[0m
+[0;33m[ 14741][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #3     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 14969,
+  "scan_number": 3,
+  "esp32_ip": "192.168.137.237"
+}
+[0;31m[ 14993][E][WiFiClient.cpp:275] connect(): socket error on fd 48, errno: 104, "Connection reset by peer"[0m
+[0;33m[ 15004][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #4     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 15232,
+  "scan_number": 4,
+  "esp32_ip": "192.168.137.237"
+}
+[0;31m[ 15256][E][WiFiClient.cpp:275] connect(): socket error on fd 48, errno: 104, "Connection reset by peer"[0m
+[0;33m[ 15267][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #5     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 15494,
+  "scan_number": 5,
+  "esp32_ip": "192.168.137.237"
+}
+[0;31m[ 15519][E][WiFiClient.cpp:275] connect(): socket error on fd 48, errno: 104, "Connection reset by peer"[0m
+[0;33m[ 15530][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #6     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 15757,
+  "scan_number": 6,
+  "esp32_ip": "192.168.137.237"
+}
+[0;31m[ 15781][E][WiFiClient.cpp:275] connect(): socket error on fd 48, errno: 104, "Connection reset by peer"[0m
+[0;33m[ 15792][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #7     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 16017,
+  "scan_number": 7,
+  "esp32_ip": "192.168.137.237"
+}
+[0;31m[ 16041][E][WiFiClient.cpp:275] connect(): socket error on fd 48, errno: 104, "Connection reset by peer"[0m
+[0;33m[ 16054][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #8     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 17726,
+  "scan_number": 8,
+  "esp32_ip": "192.168.137.237"
+}
+[0;31m[ 17750][E][WiFiClient.cpp:275] connect(): socket error on fd 48, errno: 104, "Connection reset by peer"[0m
+[0;33m[ 17763][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+

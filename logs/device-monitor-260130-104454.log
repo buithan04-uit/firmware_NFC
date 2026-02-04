@@ -1,0 +1,604 @@
+LASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+❌ PN532 Not Found! Check connections.
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+❌ PN532 Not Found! Check connections.
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+❌ PN532 Not Found! Check connections.
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+❌ PN532 Not Found! Check connections.
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+❌ PN532 Not Found! Check connections.
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+❌ PN532 Not Found! Check connections.
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi....[0;33m[  2648][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5080][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  7512][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  9943][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[ 12375][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[ 14806][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi....[0;33m[  2645][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5077][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+✅ WiFi Connected: 192.168.137.237
+🌐 Backend: http://10.102.244.107:5000/api/esp32/scan
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 19002,
+  "esp32_ip": "192.168.137.237"
+}
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi..[0;33m[  1258][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 2 - AUTH_EXPIRE[0m
+....[0;33m[  3690][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi.
+✅ WiFi Connected: 192.168.137.237
+🌐 Backend: http://10.102.244.107:5000/api/esp32/scan
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 6060,
+  "esp32_ip": "192.168.137.237"
+}
+[0;32m[ 11087][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 11097][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 23231,
+  "esp32_ip": "192.168.137.237"
+}
+[0;32m[ 28257][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 28267][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 33765,
+  "esp32_ip": "192.168.137.237"
+}
+[0;32m[ 38791][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 38801][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+����������������������������������������������������������������ts Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+❌ PN532 Not Found! Check connections.
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi.
+✅ WiFi Connected: 192.168.137.237
+🌐 Backend: http://10.102.244.107:5000/api/esp32/scan
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 6138,
+  "esp32_ip": "192.168.137.237"
+}
+[0;32m[ 11156][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 11166][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 30536,
+  "esp32_ip": "192.168.137.237"
+}
+[0;32m[ 35562][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 35572][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi....[0;33m[  2647][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5080][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  7511][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  9943][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi....[0;33m[  2643][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5075][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+✅ WiFi Connected: 192.168.137.237
+🌐 Backend: http://10.102.244.107:5000/api/esp32/scan
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 00000000000000000000000000000000
+📝 Block trống -> Ghi dữ liệu định danh HPT...
+✅ Ghi thành công!
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "00000000000000000000000000000000",
+    "status": "WRITE_SUCCESS",
+    "message": "Initialized New Asset"
+  },
+  "timestamp": 13924,
+  "esp32_ip": "192.168.137.237"
+}
+[0;32m[ 18953][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 18963][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 29565,
+  "esp32_ip": "192.168.137.237"
+}
+[0;32m[ 34592][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 34603][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 40255,
+  "esp32_ip": "192.168.137.237"
+}
+[0;32m[ 45283][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 45293][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        2E0C3606                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "2E0C3606",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 48795,
+  "esp32_ip": "192.168.137.237"
+}
+[0;32m[ 53811][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 53821][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        2E0C3606                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "2E0C3606",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 70383,
+  "esp32_ip": "192.168.137.237"
+}
+[0;32m[ 75410][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 75420][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi....[0;33m[  2647][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..����������������������������������������������������������������..[0;33m[  5079][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  7510][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  9942][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..[0;33m[ 10999][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 39 - TIMEOUT[0m
+..................................................................................ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi....[0;33m[  2645][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5077][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  7508][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..[0;33m[  8545][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 39 - TIMEOUT[0m
+...........................................................................................................................................................ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi.
+✅ WiFi Connected: 192.168.137.237
+🌐 Backend: http://10.102.244.107:5000/api/esp32/scan
+════════════════════════════════════════
+

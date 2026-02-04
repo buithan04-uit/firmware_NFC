@@ -1,0 +1,851 @@
+ee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+║          SPI + IRQ MODE                ║
+╚════════════════════════════════════════╝
+✅ PN532 Found: Chip v50.1
+✅ PN532 Ready (SPI + IRQ Mode)
+🔄 Connecting to WiFi.
+✅ WiFi Connected: 192.168.137.52
+🌐 Backend: 10.203.166.47:5000/api/esp32/scan
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 4313,
+  "scan_number": 1,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[  4334][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #2     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+🔄 PN532 Hard Reset Complete
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 5928,
+  "scan_number": 2,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[  5949][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #3     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 10493,
+  "scan_number": 3,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 10515][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #4     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 10853,
+  "scan_number": 4,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 10875][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #5     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 11213,
+  "scan_number": 5,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 11235][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #6     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 11573,
+  "scan_number": 6,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 11595][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #7     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 11933,
+  "scan_number": 7,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 11955][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #8     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 12293,
+  "scan_number": 8,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 12315][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #9     🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 12653,
+  "scan_number": 9,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 12675][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #10    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 13013,
+  "scan_number": 10,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 13035][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #11    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 23103,
+  "scan_number": 11,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 23125][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #12    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+🔄 PN532 Hard Reset Complete
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 24117,
+  "scan_number": 12,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 24138][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #13    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+🔄 PN532 Hard Reset Complete
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 42484,
+  "scan_number": 13,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 42505][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #14    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 42827,
+  "scan_number": 14,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 42849][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #15    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+🔄 PN532 Hard Reset Complete
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 52409,
+  "scan_number": 15,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 52430][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #16    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+🔄 PN532 Hard Reset Complete
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 54906,
+  "scan_number": 16,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 54927][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #17    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+🔄 PN532 Hard Reset Complete
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 55933,
+  "scan_number": 17,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 55954][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #18    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+🔄 PN532 Hard Reset Complete
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 57562,
+  "scan_number": 18,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 57583][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #19    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 57905,
+  "scan_number": 19,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 57927][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #20    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 58265,
+  "scan_number": 20,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 58287][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #21    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 58625,
+  "scan_number": 21,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 58647][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #22    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 58985,
+  "scan_number": 22,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 59007][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #23    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 59345,
+  "scan_number": 23,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 59367][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #24    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 59705,
+  "scan_number": 24,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 59727][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #25    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 60065,
+  "scan_number": 25,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 60087][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #26    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+❌ Đọc Block 4 thất bại!
+🔄 PN532 Hard Reset Complete
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "READ_ERROR"
+  },
+  "timestamp": 61042,
+  "scan_number": 26,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 61053][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #27    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 61747,
+  "scan_number": 27,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 61769][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #28    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 65575,
+  "scan_number": 28,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 65597][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #29    🔄 RE-SCAN                ║
+║ UID:        CE061C06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+🔄 PN532 Hard Reset Complete
+
+🌐 Sending Payload:
+{
+  "uid": "CE061C06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 66539,
+  "scan_number": 29,
+  "esp32_ip": "192.168.137.52"
+}
+[0;33m[ 66560][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+

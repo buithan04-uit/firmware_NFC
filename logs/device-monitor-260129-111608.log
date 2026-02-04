@@ -1,0 +1,1819 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi..[0;33m[  1355][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 2 - AUTH_EXPIRE[0m
+.....[0;33m[  3787][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+....[0;33m[  6217][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+✅ WiFi Connected: 192.168.137.207
+🌐 Backend: http://10.102.244.107:5000/api/esp32/scan
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 11906,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        C2734F06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "C2734F06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 17782,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "0879bc54-482a-41d3-8b46-3ba794f32a8c",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "B31BAC14",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 22839,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "974c4e69-ed51-4706-943e-031614863cf2",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        C2734F06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "C2734F06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 36106,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "0879bc54-482a-41d3-8b46-3ba794f32a8c",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 49621,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        C2734F06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "C2734F06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 57941,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "0879bc54-482a-41d3-8b46-3ba794f32a8c",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "B31BAC14",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 64849,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "974c4e69-ed51-4706-943e-031614863cf2",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3043590,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3053750,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3065952,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3076939,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3087148,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3100922,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3111166,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3122349,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3132552,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3143381,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3153869,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3165508,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3176227,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3186631,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3196862,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3207006,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3220005,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3230337,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3244122,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3254406,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3267776,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3278036,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3291412,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3301645,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3315014,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3325288,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3338653,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3348928,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3362701,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3372984,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3386526,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3396661,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3410378,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3420503,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3434070,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3444333,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3454515,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3466072,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3478470,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3490994,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3501496,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3517601,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3527649,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 3538426,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)

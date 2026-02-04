@@ -1,0 +1,98 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   NFC READER - FLASK BACKEND v1        ║
+║          SPI MODE - UPDATED            ║
+╚════════════════════════════════════════╝
+✅ PN532: v50.1
+✅ PN532 Ready
+🔄 WiFi Connecting....[0;33m[  3632][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  6062][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+✅ WiFi: 192.168.137.238
+🌐 API: http://10.102.244.107:5002/api/v1/nfc-chips
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+⚠️  Block 5 is not a valid Value Block!
+💡 Use normal data block or initialize as Value Block first
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #1",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Block 5 is not configured as Value Block",
+    "counter": "NOT_INITIALIZED",
+    "counterType": "VALUE_BLOCK",
+    "scanNumber": "1",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "9036"
+  }
+}
+[0;32m[ 14086][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 14096][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #2     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+⚠️  Block 5 is not a valid Value Block!
+💡 Use normal data block or initialize as Value Block first
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #2",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Block 5 is not configured as Value Block",
+    "counter": "NOT_INITIALIZED",
+    "counterType": "VALUE_BLOCK",
+    "scanNumber": "2",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "15524"
+  }
+}
+[0;32m[ 20572][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 20582][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready

@@ -1,0 +1,1672 @@
+0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+║          SPI MODE - OPTIMIZED          ║
+╚════════════════════════════════════════╝
+✅ PN532 Found: Chip v50.1
+✅ PN532 Ready (SPI Mode - Optimized)
+🔄 Connecting to WiFi.
+✅ WiFi Connected: 192.168.137.208
+🌐 Backend: http://10.102.244.107:5000/api/esp32/scan
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 5813,
+  "scan_number": 1,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "4998d4fe-6e80-43ef-aa70-a8e02ede8ef7",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 3,
+  "scanned_at": "2026-02-03T02:22:44.058581",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #2     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 10505,
+  "scan_number": 2,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "4998d4fe-6e80-43ef-aa70-a8e02ede8ef7",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 4,
+  "scanned_at": "2026-02-03T02:22:48.740117",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #3     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 12176,
+  "scan_number": 3,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "4998d4fe-6e80-43ef-aa70-a8e02ede8ef7",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 5,
+  "scanned_at": "2026-02-03T02:22:50.449932",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #4     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 22370,
+  "scan_number": 4,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "4998d4fe-6e80-43ef-aa70-a8e02ede8ef7",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 6,
+  "scanned_at": "2026-02-03T02:23:00.823390",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #5     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 26220,
+  "scan_number": 5,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "4998d4fe-6e80-43ef-aa70-a8e02ede8ef7",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 7,
+  "scanned_at": "2026-02-03T02:23:04.461161",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #6     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 30605,
+  "scan_number": 6,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "4998d4fe-6e80-43ef-aa70-a8e02ede8ef7",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 8,
+  "scanned_at": "2026-02-03T02:23:08.865160",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #7     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 55571,
+  "scan_number": 7,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (201):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "message": "Thẻ mới đã được gửi lên, chờ admin duyệt",
+  "pending_id": "9ed5d826-a258-40a2-934b-dfaaead24389",
+  "status": "new_card"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #8     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 59491,
+  "scan_number": 8,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "9ed5d826-a258-40a2-934b-dfaaead24389",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #9     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 62985,
+  "scan_number": 9,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (201):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "message": "Thẻ mới đã được gửi lên, chờ admin duyệt",
+  "pending_id": "4500864e-27c4-4972-ba25-ed38d4c1a918",
+  "status": "new_card"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #10    🆕 NEW                ║
+║ UID:        C2734F06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "C2734F06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 88022,
+  "scan_number": 10,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (201):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "message": "Thẻ mới đã được gửi lên, chờ admin duyệt",
+  "pending_id": "078a3e54-7f75-4819-8d2b-9e27bfd63de7",
+  "status": "new_card"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #11    🆕 NEW                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "B31BAC14",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 90385,
+  "scan_number": 11,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (201):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "message": "Thẻ mới đã được gửi lên, chờ admin duyệt",
+  "pending_id": "0c7b79cf-0bf3-4d67-bf5f-5b38498c1cce",
+  "status": "new_card"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #12    🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 129386,
+  "scan_number": 12,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 1,
+  "scanned_at": "2026-02-03T02:24:47.852259",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #13    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 133447,
+  "scan_number": 13,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 2,
+  "scanned_at": "2026-02-03T02:24:51.734876",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #14    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 158664,
+  "scan_number": 14,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 3,
+  "scanned_at": "2026-02-03T02:25:17.067970",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #15    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 160572,
+  "scan_number": 15,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 4,
+  "scanned_at": "2026-02-03T02:25:18.825257",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #16    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 161991,
+  "scan_number": 16,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 5,
+  "scanned_at": "2026-02-03T02:25:20.240991",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #17    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 165932,
+  "scan_number": 17,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 6,
+  "scanned_at": "2026-02-03T02:25:24.201746",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #18    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 167193,
+  "scan_number": 18,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 7,
+  "scanned_at": "2026-02-03T02:25:25.449455",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #19    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 169852,
+  "scan_number": 19,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 8,
+  "scanned_at": "2026-02-03T02:25:28.143163",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #20    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 171223,
+  "scan_number": 20,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 9,
+  "scanned_at": "2026-02-03T02:25:29.597905",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #21    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 183868,
+  "scan_number": 21,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 10,
+  "scanned_at": "2026-02-03T02:25:42.202923",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+������������������������������������������������������������������══════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #22    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1145294,
+  "scan_number": 22,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 11,
+  "scanned_at": "2026-02-03T02:41:43.618235",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #23    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+❌ Đọc Block 4 thất bại!
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "READ_ERROR"
+  },
+  "timestamp": 1147099,
+  "scan_number": 23,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 12,
+  "scanned_at": "2026-02-03T02:41:45.548902",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #24    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1148936,
+  "scan_number": 24,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 13,
+  "scanned_at": "2026-02-03T02:41:47.287869",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #25    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1150563,
+  "scan_number": 25,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 14,
+  "scanned_at": "2026-02-03T02:41:48.983527",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #26    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1152131,
+  "scan_number": 26,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 15,
+  "scanned_at": "2026-02-03T02:41:50.479698",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #27    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1153639,
+  "scan_number": 27,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 16,
+  "scanned_at": "2026-02-03T02:41:51.956358",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #28    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1155268,
+  "scan_number": 28,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 17,
+  "scanned_at": "2026-02-03T02:41:53.658403",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #29    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1156928,
+  "scan_number": 29,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 18,
+  "scanned_at": "2026-02-03T02:41:55.436774",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #30    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1158507,
+  "scan_number": 30,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 19,
+  "scanned_at": "2026-02-03T02:41:56.856204",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #31    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1159970,
+  "scan_number": 31,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 20,
+  "scanned_at": "2026-02-03T02:41:58.331050",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #32    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1161444,
+  "scan_number": 32,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 21,
+  "scanned_at": "2026-02-03T02:41:59.815178",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #33    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1163311,
+  "scan_number": 33,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 22,
+  "scanned_at": "2026-02-03T02:42:01.828561",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #34    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1168716,
+  "scan_number": 34,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 23,
+  "scanned_at": "2026-02-03T02:42:07.031424",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #35    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1170241,
+  "scan_number": 35,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 24,
+  "scanned_at": "2026-02-03T02:42:08.669532",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #36    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1171685,
+  "scan_number": 36,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 25,
+  "scanned_at": "2026-02-03T02:42:10.133687",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #37    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1173304,
+  "scan_number": 37,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 26,
+  "scanned_at": "2026-02-03T02:42:11.655243",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #38    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1174832,
+  "scan_number": 38,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 27,
+  "scanned_at": "2026-02-03T02:42:13.141087",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #39    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1176312,
+  "scan_number": 39,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 28,
+  "scanned_at": "2026-02-03T02:42:14.653841",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #40    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1177816,
+  "scan_number": 40,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 29,
+  "scanned_at": "2026-02-03T02:42:16.280916",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #41    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 1180376,
+  "scan_number": 41,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 30,
+  "scanned_at": "2026-02-03T02:42:18.751288",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #42    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 1191130,
+  "scan_number": 42,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 31,
+  "scanned_at": "2026-02-03T02:42:29.585295",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #43    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 1193941,
+  "scan_number": 43,
+  "esp32_ip": "192.168.137.208"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "card_type": "MIFARE_CLASSIC_1K",
+  "chip_id": "eb618927-1d3b-4c8a-a4c4-9bf30ef4cff4",
+  "is_authentic": true,
+  "message": "Thẻ đã tồn tại trong hệ thống",
+  "scan_count": 32,
+  "scanned_at": "2026-02-03T02:42:32.305249",
+  "status": "exists"
+}
+════════════════════════════════════════
+
+ℹ️ Card removed - Ready for next scan

@@ -1,0 +1,204 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi....[0;33m[  2646][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5079][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..[0;33m[  6124][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 39 - TIMEOUT[0m
+............................ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi....[0;33m[  2644][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5076][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  7507][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.
+✅ WiFi Connected: 192.168.137.207
+🌐 Backend: http://10.102.244.107:5000/api/esp32/scan
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+✅ OK (key 1)
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 14024,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Thử key 2... ❌
+🔑 Thử key 3... ❌
+🔑 Thử key 4... ❌
+🔑 Thử key 5... ❌
+🔑 Thử key 6... ❌
+🔑 Thử key 7... ❌
+❌ Tất cả 7 key đều thất bại!
+🚫 Thẻ 42387006 đã bị blacklist (không đọc được với tất cả key)
+
+🌐 Sending Payload:
+{
+  "uid": "42387006",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Tried all 7 common keys - Card may be locked"
+  },
+  "timestamp": 30547,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "f04654b5-c5c6-469c-8e89-e5b75e7052d6",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+🚫 Blacklisted card - không xử lý nữa
+🚫 Blacklisted card - không xử lý nữa
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+🚫 Blacklisted card - không xử lý nữa
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        C2734F06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Thử key 2... ❌
+🔑 Thử key 3... ❌
+🔑 Thử key 4... ❌
+🔑 Thử key 5... ❌
+🔑 Thử key 6... ❌
+🔑 Thử key 7... ❌
+❌ Tất cả 7 key đều thất bại!
+🚫 Thẻ C2734F06 đã bị blacklist (không đọc được với tất cả key)
+
+🌐 Sending Payload:
+{
+  "uid": "C2734F06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Tried all 7 common keys - Card may be locked"
+  },
+  "timestamp": 50995,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "0879bc54-482a-41d3-8b46-3ba794f32a8c",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+⏭️ Skipped (cooldown active)
+🚫 Blacklisted card - không xử lý nữa
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Thử key 2... ❌
+🔑 Thử key 3... ❌
+🔑 Thử key 4... ❌
+🔑 Thử key 5... ❌
+🔑 Thử key 6... ❌
+🔑 Thử key 7... ❌
+❌ Tất cả 7 key đều thất bại!
+🚫 Thẻ B31BAC14 đã bị blacklist (không đọc được với tất cả key)
+
+🌐 Sending Payload:
+{
+  "uid": "B31BAC14",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Tried all 7 common keys - Card may be locked"
+  },
+  "timestamp": 65203,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "974c4e69-ed51-4706-943e-031614863cf2",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+⏭️ Skipped (cooldown active)

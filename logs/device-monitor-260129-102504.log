@@ -1,0 +1,312 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi....[0;33m[  2644][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5075][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+✅ WiFi Connected: 192.168.137.207
+🌐 Backend: http://10.102.244.107:5000/api/esp32/scan
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "B31BAC14",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 11978,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "b184b4a8-127f-4e33-a141-cf50b9e88c14",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "B31BAC14",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 14718,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "b184b4a8-127f-4e33-a141-cf50b9e88c14",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "B31BAC14",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 17385,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "b184b4a8-127f-4e33-a141-cf50b9e88c14",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "B31BAC14",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 20110,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "b184b4a8-127f-4e33-a141-cf50b9e88c14",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "B31BAC14",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 22814,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "b184b4a8-127f-4e33-a141-cf50b9e88c14",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "B31BAC14",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 25499,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "b184b4a8-127f-4e33-a141-cf50b9e88c14",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{
+  "uid": "B31BAC14",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector"
+  },
+  "timestamp": 28197,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "b184b4a8-127f-4e33-a141-cf50b9e88c14",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi.
+✅ WiFi Connected: 192.168.137.207
+🌐 Backend: http://10.102.244.107:5000/api/esp32/scan
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        C2734F06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{
+  "uid": "C2734F06",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "read_data": "4850542D415353455400000000000000",
+    "status": "READ_SUCCESS",
+    "message": "Existing Asset Found"
+  },
+  "timestamp": 8339,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "7c9aa057-61f5-49d0-9af6-3f8bda479fb8",
+  "status": "pending"
+}
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+❌ Đọc Block 4 thất bại!
+
+🌐 Sending Payload:
+{
+  "uid": "B31BAC14",
+  "card_type": "MIFARE_CLASSIC_1K",
+  "card_data": {
+    "status": "READ_ERROR"
+  },
+  "timestamp": 64800,
+  "esp32_ip": "192.168.137.207"
+}
+✅ Server Response (200):
+📨 Server Response:
+{
+  "message": "Thẻ đang chờ admin duyệt",
+  "pending_id": "b184b4a8-127f-4e33-a141-cf50b9e88c14",
+  "status": "pending"
+}
+════════════════════════════════════════
+

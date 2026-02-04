@@ -1,0 +1,2641 @@
+ 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   NFC READER - FLASK BACKEND v1        ║
+║          SPI MODE - UPDATED            ║
+╚════════════════════════════════════════╝
+✅ PN532: v50.1
+✅ PN532 Ready
+🔄 WiFi Connecting..[0;33m[  2233][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 2 - AUTH_EXPIRE[0m
+.
+✅ WiFi: 192.168.137.208
+🌐 API: http://10.102.244.107:5002/api/v1/nfc-chips
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #1",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "1",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "6938"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T04:42:37.059528+00:00",
+  "id": "ada9bb77-9450-4296-93ef-e869d80024af",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "1",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "6938"
+  },
+  "name": "ESP32 Auto-Scan #1",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "42387006",
+  "updatedAt": "2026-02-03T04:42:37.059528+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #2     🆕 NEW                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "B31BAC14",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #2",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "2",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "31242"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T04:43:01.374444+00:00",
+  "id": "b72afc8d-c60a-4c7d-a6c2-1cbab80ddcb6",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "2",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "31242"
+  },
+  "name": "ESP32 Auto-Scan #2",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "B31BAC14",
+  "updatedAt": "2026-02-03T04:43:01.374444+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #3     🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #3",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "3",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "45495"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "36155d3a-e2e2-4bf4-a086-51fcbfa858ff",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #4     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #4",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "4",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "57325"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "d2fc4655-e5cd-4aef-87bc-10e8ddf951d9",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #5     🆕 NEW                ║
+║ UID:        C2734F06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "C2734F06",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #5",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "5",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "68650"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T04:43:38.772650+00:00",
+  "id": "a7b441fb-4d44-44bd-98c8-eb943013c29e",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "5",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "68650"
+  },
+  "name": "ESP32 Auto-Scan #5",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "C2734F06",
+  "updatedAt": "2026-02-03T04:43:38.772650+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #6     🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #6",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "6",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "271038"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T04:47:01.257097+00:00",
+  "id": "04e9b63c-6e4c-446a-9110-727de31ac242",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "6",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "271038"
+  },
+  "name": "ESP32 Auto-Scan #6",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "42387006",
+  "updatedAt": "2026-02-03T04:47:01.257097+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #7     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #7",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "7",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "736784"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "0b7cf29f-8835-4103-bdba-01fb265fcc0d",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #8     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #8",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "8",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "739200"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "5156efee-1e4e-454e-8914-ab0937f664b1",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #9     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #9",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "9",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "744902"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "6d9d969e-2b49-4fde-81f1-7aeac7e320dc",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #10    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #10",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "10",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "747552"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "99c0591e-fd1c-4c75-9f32-64fc2ae89b77",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #11    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #11",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "11",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "749867"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "35707be6-58a2-47c3-b11d-f4a413d00461",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #12    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #12",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "12",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "754228"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "cef24831-067f-4a9e-b5b0-fd88c10c8804",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #13    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #13",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "13",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "763320"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "cada622e-5e3b-41e1-be19-9a5fa29c6b1d",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #14    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #14",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "14",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "767513"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "5ad9655b-fd99-4cc2-8b4c-199b88b9cc26",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #15    🆕 NEW                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "B31BAC14",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #15",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "15",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "801617"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T04:55:51.701368+00:00",
+  "id": "ee78be60-1b48-4fca-b1a4-89c084af9790",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "15",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "801617"
+  },
+  "name": "ESP32 Auto-Scan #15",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "B31BAC14",
+  "updatedAt": "2026-02-03T04:55:51.701368+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #16    🆕 NEW                ║
+║ UID:        C2734F06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "C2734F06",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #16",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "16",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "814779"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T04:56:04.943241+00:00",
+  "id": "7e30ebf8-7f9d-452a-b5dd-0513d2be23be",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "16",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "814779"
+  },
+  "name": "ESP32 Auto-Scan #16",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "C2734F06",
+  "updatedAt": "2026-02-03T04:56:04.943241+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #17    🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #17",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "17",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "948664"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T04:58:18.782428+00:00",
+  "id": "413d4428-0370-4e04-a489-4a194bb30364",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "17",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "948664"
+  },
+  "name": "ESP32 Auto-Scan #17",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "42387006",
+  "updatedAt": "2026-02-03T04:58:18.782428+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #18    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #18",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "18",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "952942"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "c6379ec4-cc13-492f-a2d2-60918e265167",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #19    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #19",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "19",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "956029"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "c57ea6de-8a37-4c78-97d1-4e89150a6c63",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #20    🆕 NEW                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "B31BAC14",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #20",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "20",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "960703"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T04:58:30.827319+00:00",
+  "id": "1f7ab0b3-9e55-4fbc-bb89-eec1b4296dc6",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "20",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "960703"
+  },
+  "name": "ESP32 Auto-Scan #20",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "B31BAC14",
+  "updatedAt": "2026-02-03T04:58:30.827319+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #21    🆕 NEW                ║
+║ UID:        C2734F06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "C2734F06",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #21",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "21",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "970745"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T04:58:40.911729+00:00",
+  "id": "af55b1ec-d07d-46fd-b46f-06572d021361",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "21",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "970745"
+  },
+  "name": "ESP32 Auto-Scan #21",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "C2734F06",
+  "updatedAt": "2026-02-03T04:58:40.911729+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+                                                                ��══════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #22    🆕 NEW                ║
+║ UID:        086B82EC                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "086B82EC",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #22",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "22",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4810936"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:02:41.316864+00:00",
+  "id": "b239746b-8dbe-40eb-93b6-9a60de364c31",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "22",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "4810936"
+  },
+  "name": "ESP32 Auto-Scan #22",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "086B82EC",
+  "updatedAt": "2026-02-03T06:02:41.316864+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #23    🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #23",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "23",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4867121"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "4c4a8ac4-3470-44cd-9d9a-d579a7b6a96c",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #24    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #24",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "24",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4869191"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "646f85f2-7e66-4cf1-b994-c7d95603eb18",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #25    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #25",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "25",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4871675"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "0ee462c7-2d8e-4c54-ad47-fa271c0c23ea",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #26    🆕 NEW                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending to Backend:
+{
+  "uid": "B31BAC14",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #26",
+  "metadata": {
+    "scanStatus": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector",
+    "scanNumber": "26",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4874063"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID 'B31BAC14' already exists",
+  "requestId": "395be7c9-e756-4541-a3ca-aa0c856d717d",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #27    🔄 RE-SCAN                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "B31BAC14",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #27",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "27",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4876353"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID 'B31BAC14' already exists",
+  "requestId": "65ebd7ba-e1d6-463c-b01f-a138ff98a765",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #28    🔄 RE-SCAN                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "B31BAC14",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #28",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "28",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4878121"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID 'B31BAC14' already exists",
+  "requestId": "8db479b6-90eb-451c-9b25-66b7bd20dbf8",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #29    🆕 NEW                ║
+║ UID:        C2734F06                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "C2734F06",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #29",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "29",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4882829"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID 'C2734F06' already exists",
+  "requestId": "c087fad2-bdcc-4f76-8a86-38c34870e687",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #30    🆕 NEW                ║
+║ UID:        08D97C27                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending to Backend:
+{
+  "uid": "08D97C27",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #30",
+  "metadata": {
+    "scanStatus": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector",
+    "scanNumber": "30",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4907727"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:04:18.178907+00:00",
+  "id": "7ce75daa-d3ac-40e9-ac5a-0f1f6ef324ae",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Wrong Key or Locked Sector",
+    "scanNumber": "30",
+    "scanStatus": "AUTH_FAILED",
+    "timestamp": "4907727"
+  },
+  "name": "ESP32 Auto-Scan #30",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08D97C27",
+  "updatedAt": "2026-02-03T06:04:18.178907+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #31    🆕 NEW                ║
+║ UID:        08B3D16D                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08B3D16D",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #31",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "31",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4913603"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:04:24.086633+00:00",
+  "id": "090ab328-8326-4a79-b55d-740f20ad46e1",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "31",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "4913603"
+  },
+  "name": "ESP32 Auto-Scan #31",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08B3D16D",
+  "updatedAt": "2026-02-03T06:04:24.086633+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #32    🆕 NEW                ║
+║ UID:        08DD4F49                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6F007B00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08DD4F49",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #32",
+  "metadata": {
+    "readData": "6F007B00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "32",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4923595"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:04:33.954675+00:00",
+  "id": "144df7d1-f030-49b1-98e2-c5faf51b0dad",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6F007B00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "32",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "4923595"
+  },
+  "name": "ESP32 Auto-Scan #32",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08DD4F49",
+  "updatedAt": "2026-02-03T06:04:33.954675+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #33    🆕 NEW                ║
+║ UID:        08ED910D                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08ED910D",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #33",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "33",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4926225"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:04:36.632035+00:00",
+  "id": "c8345312-46c4-437a-9442-aa83b9d5d555",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "33",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "4926225"
+  },
+  "name": "ESP32 Auto-Scan #33",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08ED910D",
+  "updatedAt": "2026-02-03T06:04:36.632035+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #34    🆕 NEW                ║
+║ UID:        08D20C3F                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending to Backend:
+{
+  "uid": "08D20C3F",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #34",
+  "metadata": {
+    "scanStatus": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector",
+    "scanNumber": "34",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4930848"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:04:41.310237+00:00",
+  "id": "e147ff39-5478-4c4c-8df7-c45dae773f4b",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Wrong Key or Locked Sector",
+    "scanNumber": "34",
+    "scanStatus": "AUTH_FAILED",
+    "timestamp": "4930848"
+  },
+  "name": "ESP32 Auto-Scan #34",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08D20C3F",
+  "updatedAt": "2026-02-03T06:04:41.310237+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #35    🆕 NEW                ║
+║ UID:        08DBF9FC                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08DBF9FC",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #35",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "35",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4932074"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:04:42.535449+00:00",
+  "id": "9154924c-a2a8-440d-a7b0-90c89af3e406",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "35",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "4932074"
+  },
+  "name": "ESP32 Auto-Scan #35",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08DBF9FC",
+  "updatedAt": "2026-02-03T06:04:42.535449+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #36    🆕 NEW                ║
+║ UID:        08595652                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08595652",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #36",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "36",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4934492"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:04:45.223867+00:00",
+  "id": "f6a1ffc2-3079-4383-a44e-b6f15109fb7e",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "36",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "4934492"
+  },
+  "name": "ESP32 Auto-Scan #36",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08595652",
+  "updatedAt": "2026-02-03T06:04:45.223867+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #37    🆕 NEW                ║
+║ UID:        089CD29F                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "089CD29F",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #37",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "37",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4936492"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:04:46.962854+00:00",
+  "id": "be5ef36f-9f08-4a99-9173-4a049c149629",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "37",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "4936492"
+  },
+  "name": "ESP32 Auto-Scan #37",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "089CD29F",
+  "updatedAt": "2026-02-03T06:04:46.962854+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #38    🆕 NEW                ║
+║ UID:        08EA3855                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08EA3855",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #38",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "38",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4943461"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:04:53.899148+00:00",
+  "id": "35f7a221-3ca8-407e-89af-93547df56da8",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "38",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "4943461"
+  },
+  "name": "ESP32 Auto-Scan #38",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08EA3855",
+  "updatedAt": "2026-02-03T06:04:53.899148+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #39    🆕 NEW                ║
+║ UID:        08CC2D87                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08CC2D87",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #39",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "39",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4950068"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:05:00.494457+00:00",
+  "id": "a7ebf0bf-9f15-44ba-ae28-f5238f38541c",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "39",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "4950068"
+  },
+  "name": "ESP32 Auto-Scan #39",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08CC2D87",
+  "updatedAt": "2026-02-03T06:05:00.494457+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #40    🆕 NEW                ║
+║ UID:        08456FF4                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08456FF4",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #40",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "40",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4952562"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:05:02.952070+00:00",
+  "id": "d525d92b-9297-46d0-bf98-7fba6713b649",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "40",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "4952562"
+  },
+  "name": "ESP32 Auto-Scan #40",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08456FF4",
+  "updatedAt": "2026-02-03T06:05:02.952070+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #41    🆕 NEW                ║
+║ UID:        08CDBF33                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08CDBF33",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #41",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "41",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4957595"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:05:08.110377+00:00",
+  "id": "52a22478-d5ce-41e3-8a39-09c42b669904",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "41",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "4957595"
+  },
+  "name": "ESP32 Auto-Scan #41",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08CDBF33",
+  "updatedAt": "2026-02-03T06:05:08.110377+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #42    🆕 NEW                ║
+║ UID:        083DF497                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "083DF497",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #42",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "42",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "4959900"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:05:10.332509+00:00",
+  "id": "a301f4c3-0f64-4bb8-9432-2c97b1f47e4b",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "42",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "4959900"
+  },
+  "name": "ESP32 Auto-Scan #42",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "083DF497",
+  "updatedAt": "2026-02-03T06:05:10.332509+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #43    🆕 NEW                ║
+║ UID:        08A03EAD                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08A03EAD",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #43",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "43",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "5002979"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:05:53.384742+00:00",
+  "id": "36e9c47f-301e-4c2a-892b-cd84b8d466c1",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "43",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "5002979"
+  },
+  "name": "ESP32 Auto-Scan #43",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08A03EAD",
+  "updatedAt": "2026-02-03T06:05:53.384742+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #44    🆕 NEW                ║
+║ UID:        08C57DDA                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending to Backend:
+{
+  "uid": "08C57DDA",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #44",
+  "metadata": {
+    "scanStatus": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector",
+    "scanNumber": "44",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "5015736"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:06:06.177272+00:00",
+  "id": "ead81d22-3e66-4ef2-8e5f-0a801f908655",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Wrong Key or Locked Sector",
+    "scanNumber": "44",
+    "scanStatus": "AUTH_FAILED",
+    "timestamp": "5015736"
+  },
+  "name": "ESP32 Auto-Scan #44",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08C57DDA",
+  "updatedAt": "2026-02-03T06:06:06.177272+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #45    🆕 NEW                ║
+║ UID:        087ABE37                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+❌ Đọc Block 4 thất bại!
+
+🌐 Sending to Backend:
+{
+  "uid": "087ABE37",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #45",
+  "metadata": {
+    "scanStatus": "READ_ERROR",
+    "scanNumber": "45",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "5017118"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:06:07.471671+00:00",
+  "id": "223d6e72-eed2-418b-a644-021152dfd976",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "scanNumber": "45",
+    "scanStatus": "READ_ERROR",
+    "timestamp": "5017118"
+  },
+  "name": "ESP32 Auto-Scan #45",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "087ABE37",
+  "updatedAt": "2026-02-03T06:06:07.471671+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #46    🆕 NEW                ║
+║ UID:        08C273EC                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+❌ Đọc Block 4 thất bại!
+
+🌐 Sending to Backend:
+{
+  "uid": "08C273EC",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #46",
+  "metadata": {
+    "scanStatus": "READ_ERROR",
+    "scanNumber": "46",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "5018318"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:06:08.674297+00:00",
+  "id": "d5931a21-5f6a-4ab6-b482-91e8d5803c61",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "scanNumber": "46",
+    "scanStatus": "READ_ERROR",
+    "timestamp": "5018318"
+  },
+  "name": "ESP32 Auto-Scan #46",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08C273EC",
+  "updatedAt": "2026-02-03T06:06:08.674297+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #47    🆕 NEW                ║
+║ UID:        08D5C148                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08D5C148",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #47",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "47",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "5020105"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:06:10.885252+00:00",
+  "id": "6ee9dd50-850c-411f-8089-eff1b2728e3f",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "47",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "5020105"
+  },
+  "name": "ESP32 Auto-Scan #47",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08D5C148",
+  "updatedAt": "2026-02-03T06:06:10.885252+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #48    🆕 NEW                ║
+║ UID:        08767DBF                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08767DBF",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #48",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "48",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "5022209"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:06:12.583818+00:00",
+  "id": "32831788-92cb-42c6-9fbb-1a9067dcd67c",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "48",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "5022209"
+  },
+  "name": "ESP32 Auto-Scan #48",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08767DBF",
+  "updatedAt": "2026-02-03T06:06:12.583818+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #49    🆕 NEW                ║
+║ UID:        08466872                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08466872",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #49",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "49",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "5026068"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:06:16.511722+00:00",
+  "id": "bb34ce73-52d7-4e5e-9d75-068cf003d26d",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "49",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "5026068"
+  },
+  "name": "ESP32 Auto-Scan #49",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08466872",
+  "updatedAt": "2026-02-03T06:06:16.511722+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #50    🆕 NEW                ║
+║ UID:        08C9DE39                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending to Backend:
+{
+  "uid": "08C9DE39",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #50",
+  "metadata": {
+    "scanStatus": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector",
+    "scanNumber": "50",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "5029319"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:06:19.719499+00:00",
+  "id": "26b671d2-da53-4940-ace2-fc91411472ba",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Wrong Key or Locked Sector",
+    "scanNumber": "50",
+    "scanStatus": "AUTH_FAILED",
+    "timestamp": "5029319"
+  },
+  "name": "ESP32 Auto-Scan #50",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08C9DE39",
+  "updatedAt": "2026-02-03T06:06:19.719499+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #51    🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #51",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "51",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "5033777"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "cc7a680a-b4a6-4ae3-8ceb-d8fd70b52e88",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #52    🆕 NEW                ║
+║ UID:        08E9A252                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6E007C00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08E9A252",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #52",
+  "metadata": {
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "52",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "5039447"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:06:29.826491+00:00",
+  "id": "22021d75-4924-4627-9017-0927f6392a67",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6E007C00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "52",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "5039447"
+  },
+  "name": "ESP32 Auto-Scan #52",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08E9A252",
+  "updatedAt": "2026-02-03T06:06:29.826491+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #53    🆕 NEW                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "B31BAC14",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #53",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "53",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "6314743"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:27:45.472324+00:00",
+  "id": "3a3ea91d-6379-4114-9b44-a3ae082d05cc",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "53",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "6314743"
+  },
+  "name": "ESP32 Auto-Scan #53",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "B31BAC14",
+  "updatedAt": "2026-02-03T06:27:45.472324+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #54    🆕 NEW                ║
+║ UID:        08F759BF                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6F007B00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08F759BF",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #54",
+  "metadata": {
+    "readData": "6F007B00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "54",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "6561373"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:31:51.917497+00:00",
+  "id": "f34dd94b-5ec7-42e4-8990-619d99f42eaf",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6F007B00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "54",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "6561373"
+  },
+  "name": "ESP32 Auto-Scan #54",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08F759BF",
+  "updatedAt": "2026-02-03T06:31:51.917497+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #55    🆕 NEW                ║
+║ UID:        08B636C4                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 6F007B00AAAAAAAAAAAAAAAAAAAAAAAA
+
+🌐 Sending to Backend:
+{
+  "uid": "08B636C4",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #55",
+  "metadata": {
+    "readData": "6F007B00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "55",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "6570308"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:32:00.829085+00:00",
+  "id": "3935a914-0616-4577-97a3-5f69f023822d",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "6F007B00AAAAAAAAAAAAAAAAAAAAAAAA",
+    "scanNumber": "55",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "6570308"
+  },
+  "name": "ESP32 Auto-Scan #55",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "08B636C4",
+  "updatedAt": "2026-02-03T06:32:00.829085+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #56    🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #56",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "56",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "7075147"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:40:25.884242+00:00",
+  "id": "da2a6787-6b30-4e73-b363-05f63a5bdc7b",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "56",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "7075147"
+  },
+  "name": "ESP32 Auto-Scan #56",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "42387006",
+  "updatedAt": "2026-02-03T06:40:25.884242+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #57    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #57",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "57",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "7105744"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-03T06:40:56.337453+00:00",
+  "id": "ad852890-ae63-4474-a279-3ae7a8ef7111",
+  "metadata": {
+    "esp32Ip": "192.168.137.208",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "57",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "7105744"
+  },
+  "name": "ESP32 Auto-Scan #57",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "42387006",
+  "updatedAt": "2026-02-03T06:40:56.337453+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #58    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+❌ Đọc Block 4 thất bại!
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #58",
+  "metadata": {
+    "scanStatus": "READ_ERROR",
+    "scanNumber": "58",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "7110653"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "8f99fd5a-93dc-4bdb-ae3c-af23601ef170",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #59    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #59",
+  "metadata": {
+    "scanStatus": "AUTH_FAILED",
+    "message": "Wrong Key or Locked Sector",
+    "scanNumber": "59",
+    "esp32Ip": "192.168.137.208",
+    "timestamp": "7112707"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "659d4776-34df-43e1-a37c-c50460867476",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+

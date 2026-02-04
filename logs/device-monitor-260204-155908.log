@@ -1,0 +1,1013 @@
+ 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   NFC READER - FLASK BACKEND v1        ║
+║          SPI MODE - UPDATED            ║
+╚════════════════════════════════════════╝
+✅ PN532: v50.1
+✅ PN532 Ready
+🔄 WiFi Connecting....[0;33m[  3628][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  6059][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+✅ WiFi: 192.168.137.238
+🌐 API: http://10.102.244.107:5002/api/v1/nfc-chips
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+⚠️  Block 5 is not a valid Value Block!
+💡 Use normal data block or initialize as Value Block first
+📝 Block 5 not initialized -> Formatting as Value Block...
+✅ Block 5 initialized as Value Block (counter = 0)
+✅ Value Block created with counter = 0
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #1",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "0",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INITIALIZED",
+    "scanNumber": "1",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "9382"
+  }
+}
+[0;32m[ 14430][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 14440][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #2     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 0
+✅ Current counter: 0 -> Incrementing...
+📊 MIFARE Value Block 5: 0
+✅ Block 5 initialized as Value Block (counter = 1)
+✅ Counter updated: 0 -> 1
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #2",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "1",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "2",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "16752"
+  }
+}
+[0;32m[ 21799][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 21809][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #3     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 1
+✅ Current counter: 1 -> Incrementing...
+📊 MIFARE Value Block 5: 1
+✅ Block 5 initialized as Value Block (counter = 2)
+✅ Counter updated: 1 -> 2
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #3",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "2",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "3",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "24111"
+  }
+}
+[0;32m[ 29158][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 29168][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #4     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 2
+✅ Current counter: 2 -> Incrementing...
+❌ Cannot auth block 5 for increment
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #4",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "2",
+    "counterType": "VALUE_BLOCK",
+    "counterAction": "INCREMENT_FAILED",
+    "scanNumber": "4",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "31369"
+  }
+}
+[0;32m[ 36406][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 36416][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #5     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 2
+✅ Current counter: 2 -> Incrementing...
+❌ Cannot auth block 5 for increment
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #5",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "2",
+    "counterType": "VALUE_BLOCK",
+    "counterAction": "INCREMENT_FAILED",
+    "scanNumber": "5",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "38769"
+  }
+}
+[0;32m[ 43807][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 43817][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #6     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+❌ Cannot read block 5
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #6",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Cannot read block 5",
+    "counter": "ERROR",
+    "counterType": "VALUE_BLOCK",
+    "scanNumber": "6",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "46359"
+  }
+}
+[0;32m[ 51397][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 51407][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #7     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 2
+✅ Current counter: 2 -> Incrementing...
+❌ Cannot read block 5
+❌ Cannot read current value for increment
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #7",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "2",
+    "counterType": "VALUE_BLOCK",
+    "counterAction": "INCREMENT_FAILED",
+    "scanNumber": "7",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "54545"
+  }
+}
+[0;32m[ 59593][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 59603][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #8     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 2
+✅ Current counter: 2 -> Incrementing...
+📊 MIFARE Value Block 5: 2
+✅ Block 5 initialized as Value Block (counter = 3)
+✅ Counter updated: 2 -> 3
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #8",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "3",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "8",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "61391"
+  }
+}
+[0;32m[ 66439][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 66449][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #9     🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 3
+✅ Current counter: 3 -> Incrementing...
+📊 MIFARE Value Block 5: 3
+✅ Block 5 initialized as Value Block (counter = 4)
+✅ Counter updated: 3 -> 4
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #9",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "4",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "9",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "68305"
+  }
+}
+[0;32m[ 73353][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 73363][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #10    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 4
+✅ Current counter: 4 -> Incrementing...
+📊 MIFARE Value Block 5: 4
+✅ Block 5 initialized as Value Block (counter = 5)
+✅ Counter updated: 4 -> 5
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #10",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "5",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "10",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "76536"
+  }
+}
+[0;32m[ 81583][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 81593][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #11    🆕 NEW                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+⚠️  Block 5 is not a valid Value Block!
+💡 Use normal data block or initialize as Value Block first
+📝 Block 5 not initialized -> Formatting as Value Block...
+✅ Block 5 initialized as Value Block (counter = 0)
+✅ Value Block created with counter = 0
+
+🌐 Sending to Backend:
+{
+  "uid": "B31BAC14",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #11",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "0",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INITIALIZED",
+    "scanNumber": "11",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "96928"
+  }
+}
+[0;32m[101975][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[101985][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #12    🔄 RE-SCAN                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 0
+✅ Current counter: 0 -> Incrementing...
+📊 MIFARE Value Block 5: 0
+✅ Block 5 initialized as Value Block (counter = 1)
+✅ Counter updated: 0 -> 1
+
+🌐 Sending to Backend:
+{
+  "uid": "B31BAC14",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #12",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "1",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "12",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "104399"
+  }
+}
+[0;32m[109447][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[109457][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #13    🔄 RE-SCAN                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 1
+✅ Current counter: 1 -> Incrementing...
+📊 MIFARE Value Block 5: 1
+✅ Block 5 initialized as Value Block (counter = 2)
+✅ Counter updated: 1 -> 2
+
+🌐 Sending to Backend:
+{
+  "uid": "B31BAC14",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #13",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "2",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "13",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "111455"
+  }
+}
+[0;32m[116502][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[116513][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #14    🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 5
+✅ Current counter: 5 -> Incrementing...
+📊 MIFARE Value Block 5: 5
+✅ Block 5 initialized as Value Block (counter = 6)
+✅ Counter updated: 5 -> 6
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #14",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "6",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "14",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "247346"
+  }
+}
+[0;32m[252394][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[252404][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #15    🆕 NEW                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 2
+✅ Current counter: 2 -> Incrementing...
+📊 MIFARE Value Block 5: 2
+✅ Block 5 initialized as Value Block (counter = 3)
+✅ Counter updated: 2 -> 3
+
+🌐 Sending to Backend:
+{
+  "uid": "B31BAC14",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #15",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "3",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "15",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "624927"
+  }
+}
+[0;32m[629974][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[629984][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #16    🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 6
+✅ Current counter: 6 -> Incrementing...
+📊 MIFARE Value Block 5: 6
+✅ Block 5 initialized as Value Block (counter = 7)
+✅ Counter updated: 6 -> 7
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #16",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "7",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "16",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "631475"
+  }
+}
+[0;32m[636522][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[636532][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #17    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 7
+✅ Current counter: 7 -> Incrementing...
+📊 MIFARE Value Block 5: 7
+✅ Block 5 initialized as Value Block (counter = 8)
+✅ Counter updated: 7 -> 8
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #17",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "8",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "17",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "640207"
+  }
+}
+[0;32m[645254][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[645264][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #18    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 8
+✅ Current counter: 8 -> Incrementing...
+📊 MIFARE Value Block 5: 8
+✅ Block 5 initialized as Value Block (counter = 9)
+✅ Counter updated: 8 -> 9
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #18",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "9",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "18",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "692204"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-04T09:10:40.921194+00:00",
+  "id": "ba93a1a4-608d-46dc-862a-dd9f58b8b54b",
+  "metadata": {
+    "counter": "9",
+    "counterAction": "INCREMENTED",
+    "counterBlock": "5",
+    "counterType": "VALUE_BLOCK",
+    "esp32Ip": "192.168.137.238",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "18",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "692204"
+  },
+  "name": "ESP32 Auto-Scan #18",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "42387006",
+  "updatedAt": "2026-02-04T09:10:40.921194+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #19    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 9
+✅ Current counter: 9 -> Incrementing...
+📊 MIFARE Value Block 5: 9
+✅ Block 5 initialized as Value Block (counter = 10)
+✅ Counter updated: 9 -> 10
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #19",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "10",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "19",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "713194"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "0aed4448-0d98-4be7-8b89-c368d789b841",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #20    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 10
+✅ Current counter: 10 -> Incrementing...
+📊 MIFARE Value Block 5: 10
+✅ Block 5 initialized as Value Block (counter = 11)
+✅ Counter updated: 10 -> 11
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #20",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "11",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "20",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "715747"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "c903f93f-96ae-4db2-af84-19664347cb34",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #21    🔄 RE-SCAN                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 11
+✅ Current counter: 11 -> Incrementing...
+📊 MIFARE Value Block 5: 11
+✅ Block 5 initialized as Value Block (counter = 12)
+✅ Counter updated: 11 -> 12
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #21",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "12",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "21",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "717557"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "e4298bb7-fe44-492d-9ba5-58f5d9544fe6",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #22    🆕 NEW                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 3
+✅ Current counter: 3 -> Incrementing...
+📊 MIFARE Value Block 5: 3
+✅ Block 5 initialized as Value Block (counter = 4)
+✅ Counter updated: 3 -> 4
+
+🌐 Sending to Backend:
+{
+  "uid": "B31BAC14",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #22",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "4",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "22",
+    "esp32Ip": "192.168.137.238",
+    "timestamp": "722132"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-02-04T09:11:10.695215+00:00",
+  "id": "bbf21500-17aa-45ac-aa8a-4fa4bdde9dc5",
+  "metadata": {
+    "counter": "4",
+    "counterAction": "INCREMENTED",
+    "counterBlock": "5",
+    "counterType": "VALUE_BLOCK",
+    "esp32Ip": "192.168.137.238",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "22",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "722132"
+  },
+  "name": "ESP32 Auto-Scan #22",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "B31BAC14",
+  "updatedAt": "2026-02-04T09:11:10.695215+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready

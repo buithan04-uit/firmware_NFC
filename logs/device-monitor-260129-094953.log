@@ -1,0 +1,61 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   HPT PHYGITAL SYSTEM - NFC READER     ║
+╚════════════════════════════════════════╝
+✅ PN532 Ready
+🔄 Connecting to WiFi.
+✅ WiFi Connected: 192.168.137.207
+🌐 Backend: http://10.102.244.107:5000/api/esp32/scan
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4 Data: 4850542D415353455400000000000000
+
+🌐 Sending Payload:
+{"uid":"42387006","card_type":"MIFARE_CLASSIC_1K","card_data":{"read_data":"4850542D415353455400000000000000","status":"READ_SUCCESS","message":"Existing Asset Found"},"timestamp":4145,"esp32_ip":"192.168.137.207"}
+✅ Server Response (200):
+📨 Message:
+Thẻ đang chờ admin duyệt
+📨 pending_id:
+16143e26-1ee2-4483-bd46-45b93e75ba61
+📨 Status:
+pending
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Đang chạy Handler: MIFARE CLASSIC...
+❌ Auth KeyA: FAILED
+
+🌐 Sending Payload:
+{"uid":"B31BAC14","card_type":"MIFARE_CLASSIC_1K","card_data":{"status":"AUTH_FAILED","message":"Wrong Key or Locked Sector"},"timestamp":56142,"esp32_ip":"192.168.137.207"}
+✅ Server Response (200):
+📨 Message:
+Thẻ đang chờ admin duyệt
+📨 pending_id:
+89a15991-5c90-4f14-bcf1-adfa2b1e9bfa
+📨 Status:
+pending
+════════════════════════════════════════
+
