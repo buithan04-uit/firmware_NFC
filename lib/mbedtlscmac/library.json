@@ -1,0 +1,11 @@
+{
+  "name": "mbedtlscmac",
+  "version": "1.0.0",
+  "description": "Local CMAC compatibility library for ESP32 builds requiring mbedtls/cmac.h",
+  "build": {
+    "srcFilter": [
+      "+<src/*.c>",
+      "+<src/mbedtls/*.h>"
+    ]
+  }
+}

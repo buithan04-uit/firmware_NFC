@@ -1,0 +1,259 @@
+v:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   NFC READER - FLASK BACKEND v1        ║
+║          SPI MODE - UPDATED            ║
+╚════════════════════════════════════════╝
+✅ PN532: v50.1
+✅ PN532 Ready
+🔄 WiFi Connecting.
+✅ WiFi: 192.168.137.26
+🌐 API: http://10.102.244.107:5002/api/v1/nfc-chips
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        04757C6A421890             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+🔎 Detection Path: HEURISTIC_PAGE4_XX83_00 -> NTAG424
+⚡ Handler: NTAG424 (TYPE 4 / ISO-DEP)...
+
+🌐 Sending to Backend:
+{
+  "uid": "04757C6A421890",
+  "type": "NTAG424",
+  "name": "ESP32 Auto-Scan #1",
+  "metadata": {
+    "scanStatus": "ISO_DEP_SELECT_FAILED",
+    "message": "Cannot select NFC Type 4 NDEF application",
+    "protocol": "ISO_DEP",
+    "tagFamily": "NTAG424",
+    "scanNumber": "1",
+    "esp32Ip": "192.168.137.26",
+    "timestamp": "6134"
+  }
+}
+[0;32m[ 11172][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 11182][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #2     🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 0324D1012055033137322E32382E3136
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 2
+✅ Current counter: 2 -> Incrementing...
+📊 MIFARE Value Block 5: 2
+✅ Block 5 initialized as Value Block (counter = 3)
+✅ Counter updated: 2 -> 3
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #2",
+  "metadata": {
+    "readData": "0324D1012055033137322E32382E3136",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "3",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "2",
+    "esp32Ip": "192.168.137.26",
+    "timestamp": "22614"
+  }
+}
+[0;32m[ 27662][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 27672][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #3     🆕 NEW                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+🔎 Detection Path: TYPE2_CC -> NTAG215
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+📖 Page 4: 0361D101
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #3",
+  "metadata": {
+    "readData": "0361D101",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Tag Already Initialized",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "3",
+    "esp32Ip": "192.168.137.26",
+    "timestamp": "32918"
+  }
+}
+[0;32m[ 37954][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 37964][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #4     🆕 NEW                ║
+║ UID:        04757C6A421890             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+🔎 Detection Path: UNDETERMINED -> ISO14443A_UNKNOWN
+⚠️  Handler: UNKNOWN ISO14443A (7-byte UID)...
+
+🌐 Sending to Backend:
+{
+  "uid": "04757C6A421890",
+  "type": "ISO14443A_UNKNOWN",
+  "name": "ESP32 Auto-Scan #4",
+  "metadata": {
+    "scanStatus": "TYPE_DETECTION_FAILED",
+    "message": "Cannot determine exact chip family",
+    "detectionPath": "UNDETERMINED",
+    "uidLength": "7",
+    "scanNumber": "4",
+    "esp32Ip": "192.168.137.26",
+    "timestamp": "144645"
+  }
+}
+[0;32m[149681][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[149691][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #5     🔄 RE-SCAN                ║
+║ UID:        04757C6A421890             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+🔎 Detection Path: HEURISTIC_PAGE4_XX83_00 -> NTAG424
+⚡ Handler: NTAG424 (TYPE 4 / ISO-DEP)...
+
+🌐 Sending to Backend:
+{
+  "uid": "04757C6A421890",
+  "type": "NTAG424",
+  "name": "ESP32 Auto-Scan #5",
+  "metadata": {
+    "scanStatus": "ISO_DEP_SELECT_FAILED",
+    "message": "Cannot select NFC Type 4 NDEF application",
+    "protocol": "ISO_DEP",
+    "tagFamily": "NTAG424",
+    "scanNumber": "5",
+    "esp32Ip": "192.168.137.26",
+    "timestamp": "335335"
+  }
+}
+[0;32m[340372][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[340382][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #6     🔄 RE-SCAN                ║
+║ UID:        04757C6A421890             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+🔎 Detection Path: HEURISTIC_PAGE4_XX83_00 -> NTAG424
+⚡ Handler: NTAG424 (TYPE 4 / ISO-DEP)...
+
+🌐 Sending to Backend:
+{
+  "uid": "04757C6A421890",
+  "type": "NTAG424",
+  "name": "ESP32 Auto-Scan #6",
+  "metadata": {
+    "scanStatus": "ISO_DEP_SELECT_FAILED",
+    "message": "Cannot select NFC Type 4 NDEF application",
+    "protocol": "ISO_DEP",
+    "tagFamily": "NTAG424",
+    "scanNumber": "6",
+    "esp32Ip": "192.168.137.26",
+    "timestamp": "359952"
+  }
+}
+[0;32m[364990][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[365000][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #7     🔄 RE-SCAN                ║
+║ UID:        04757C6A421890             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+🔎 Detection Path: HEURISTIC_PAGE4_XX83_00 -> NTAG424
+⚡ Handler: NTAG424 (TYPE 4 / ISO-DEP)...
+
+🌐 Sending to Backend:
+{
+  "uid": "04757C6A421890",
+  "type": "NTAG424",
+  "name": "ESP32 Auto-Scan #7",
+  "metadata": {
+    "scanStatus": "ISO_DEP_SELECT_FAILED",
+    "message": "Cannot select NFC Type 4 NDEF application",
+    "protocol": "ISO_DEP",
+    "tagFamily": "NTAG424",
+    "scanNumber": "7",
+    "esp32Ip": "192.168.137.26",
+    "timestamp": "372393"
+  }
+}
+[0;32m[377430][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[377440][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+

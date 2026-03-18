@@ -1,0 +1,184 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   NFC READER - FLASK BACKEND v1        ║
+║          SPI MODE - UPDATED            ║
+╚════════════════════════════════════════╝
+✅ PN532: v50.1
+✅ PN532 Ready
+🔄 WiFi Connecting.
+✅ WiFi: 192.168.137.190
+🌐 API: http://10.102.244.107:5002/api/v1/nfc-chips
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 22
+✅ Current counter: 22 -> Incrementing...
+📊 MIFARE Value Block 5: 22
+✅ Block 5 initialized as Value Block (counter = 23)
+✅ Counter updated: 22 -> 23
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #1",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "23",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "1",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "6403"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '42387006' already exists",
+  "requestId": "22448902-6257-4523-9f15-65b84ad4dcec",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #2     🆕 NEW                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 4
+✅ Current counter: 4 -> Incrementing...
+📊 MIFARE Value Block 5: 4
+✅ Block 5 initialized as Value Block (counter = 5)
+✅ Counter updated: 4 -> 5
+
+🌐 Sending to Backend:
+{
+  "uid": "B31BAC14",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #2",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "5",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "2",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "54318"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-03-03T02:48:42.042424+00:00",
+  "id": "3f25df88-026e-41a2-885e-49b3e89ed4e3",
+  "linkedAssetId": null,
+  "linkedAssetName": null,
+  "metadata": {
+    "counter": "5",
+    "counterAction": "INCREMENTED",
+    "counterBlock": "5",
+    "counterType": "VALUE_BLOCK",
+    "esp32Ip": "192.168.137.190",
+    "message": "Existing Asset Found",
+    "readData": "4850542D415353455400000000000000",
+    "scanNumber": "2",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "54318"
+  },
+  "name": "ESP32 Auto-Scan #2",
+  "status": "inactive",
+  "type": "MIFARE_CLASSIC",
+  "uid": "B31BAC14",
+  "updatedAt": "2026-03-03T02:48:42.042424+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #3     🔄 RE-SCAN                ║
+║ UID:        B31BAC14                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 5
+✅ Current counter: 5 -> Incrementing...
+📊 MIFARE Value Block 5: 5
+✅ Block 5 initialized as Value Block (counter = 6)
+✅ Counter updated: 5 -> 6
+
+🌐 Sending to Backend:
+{
+  "uid": "B31BAC14",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #3",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "6",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "3",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "64877"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID 'B31BAC14' already exists",
+  "requestId": "a4013265-5a9e-455d-9037-3277a94165e4",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready

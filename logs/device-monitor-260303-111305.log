@@ -1,0 +1,180 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║ NFC URL WRITER - TAP-TO-WEB            ║
+╠════════════════════════════════════════╣
+║ PlatformIO ESP32 Project              ║
+╚════════════════════════════════════════╝
+
+🔧 Initializing PN532...
+✅ PN532 Firmware v50.1
+✅ PN532 Ready
+
+🔧 Connecting to WiFi...
+   SSID: C
+....[0;33m[  3657][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  6087][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  8518][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[ 10948][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.
+⚠️  WiFi connection failed (continuing anyway)
+
+📋 Configuration:
+   Protocol: http://
+   Domain: 10.102.244.107:3000
+   Scan URL: http://10.102.244.107:3000/scan/{UID}
+
+========================================
+✅ Ready! Place a chip on the reader...
+========================================
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  📊 Chip Information:
+      CC Byte 0: 0xE1 (Valid NDEF)
+      CC Byte 1: 0x10 (Version 1.0)
+      Memory Size: 496 bytes (NTAG215 (504 bytes))
+      Access: 0x00 (R/W)
+🔗 URL: http://10.102.244.107:3000/scan/049EB06B110189
+📝 Writing NDEF record...
+  🔍 Reading current Capability Container...
+  📄 Current CC: E1 10 3E 00
+  ✅ Valid CC already exists, using existing
+  NDEF Message: 44 bytes
+  TLV Total: 47 bytes
+  ✅ Page 4: 03 2C D1 01
+  ✅ Page 5: 28 55 03 31
+  ✅ Page 6: 30 2E 31 30
+  ✅ Page 7: 32 2E 32 34
+  ✅ Page 8: 34 2E 31 30
+  ✅ Page 9: 37 3A 33 30
+  ✅ Page 10: 30 30 2F 73
+  ✅ Page 11: 63 61 6E 2F
+  ✅ Page 12: 30 34 39 45
+  ✅ Page 13: 42 30 36 42
+  ✅ Page 14: 31 31 30 31
+  ✅ Page 15: 38 39 FE 00
+✅ NDEF written successfully (47 bytes)
+✅ Chip configured successfully!
+📱 Tap with your phone to test
+========================================
+
+[0;33m[ 13378][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+ℹ️  Chip removed - Ready for next chip
+
+[0;33m[ 15807][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  📊 Chip Information:
+      CC Byte 0: 0xE1 (Valid NDEF)
+      CC Byte 1: 0x10 (Version 1.0)
+      Memory Size: 496 bytes (NTAG215 (504 bytes))
+      Access: 0x00 (R/W)
+🔗 URL: http://10.102.244.107:3000/scan/049EB06B110189
+📝 Writing NDEF record...
+  🔍 Reading current Capability Container...
+  ⚠️  Cannot read CC page - possible communication issue
+  ℹ️  Attempting to write anyway...
+  ❌ Failed to write CC - chip may be damaged or locked
+❌ Configuration failed!
+========================================
+
+ℹ️  Chip removed - Ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  📊 Chip Information:
+      CC Byte 0: 0xE1 (Valid NDEF)
+      CC Byte 1: 0x10 (Version 1.0)
+      Memory Size: 496 bytes (NTAG215 (504 bytes))
+      Access: 0x00 (R/W)
+🔗 URL: http://10.102.244.107:3000/scan/049EB06B110189
+📝 Writing NDEF record...
+  🔍 Reading current Capability Container...
+  📄 Current CC: E1 10 3E 00
+  ✅ Valid CC already exists, using existing
+  NDEF Message: 44 bytes
+  TLV Total: 47 bytes
+  ✅ Page 4: 03 2C D1 01
+  ✅ Page 5: 28 55 03 31
+  ✅ Page 6: 30 2E 31 30
+  ✅ Page 7: 32 2E 32 34
+  ✅ Page 8: 34 2E 31 30
+  ✅ Page 9: 37 3A 33 30
+  ✅ Page 10: 30 30 2F 73
+  ✅ Page 11: 63 61 6E 2F
+  ✅ Page 12: 30 34 39 45
+  ✅ Page 13: 42 30 36 42
+  ✅ Page 14: 31 31 30 31
+  ✅ Page 15: 38 39 FE 00
+✅ NDEF written successfully (47 bytes)
+✅ Chip configured successfully!
+📱 Tap with your phone to test
+========================================
+
+ℹ️  Chip removed - Ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  📊 Chip Information:
+      CC Byte 0: 0xE1 (Valid NDEF)
+      CC Byte 1: 0x10 (Version 1.0)
+      Memory Size: 496 bytes (NTAG215 (504 bytes))
+      Access: 0x00 (R/W)
+🔗 URL: http://10.102.244.107:3000/scan/049EB06B110189
+📝 Writing NDEF record...
+  🔍 Reading current Capability Container...
+  📄 Current CC: E1 10 3E 00
+  ✅ Valid CC already exists, using existing
+  NDEF Message: 44 bytes
+  TLV Total: 47 bytes
+  ✅ Page 4: 03 2C D1 01
+  ✅ Page 5: 28 55 03 31
+  ✅ Page 6: 30 2E 31 30
+  ✅ Page 7: 32 2E 32 34
+  ✅ Page 8: 34 2E 31 30
+  ✅ Page 9: 37 3A 33 30
+  ✅ Page 10: 30 30 2F 73
+  ✅ Page 11: 63 61 6E 2F
+  ✅ Page 12: 30 34 39 45
+  ✅ Page 13: 42 30 36 42
+  ✅ Page 14: 31 31 30 31
+  ✅ Page 15: 38 39 FE 00
+✅ NDEF written successfully (47 bytes)
+✅ Chip configured successfully!
+📱 Tap with your phone to test
+========================================
+
+ℹ️  Chip removed - Ready for next chip
+

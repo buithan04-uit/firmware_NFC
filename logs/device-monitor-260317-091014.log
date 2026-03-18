@@ -1,0 +1,174 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   NFC READER - FLASK BACKEND v1        ║
+║          SPI MODE - UPDATED            ║
+╚════════════════════════════════════════╝
+✅ PN532: v50.1
+✅ PN532 Ready
+🔄 WiFi Connecting....[0;33m[  3627][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  6058][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  8488][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[ 10919][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[ 13349][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+....
+✅ WiFi: 192.168.137.26
+🌐 API: http://10.102.244.107:5002/api/v1/nfc-chips
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+❌ Không đọc được Page 4!
+
+🔢 Reading NFC_CNT counter...
+❌ Cannot read NTAG counter!
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "MIFARE_ULTRALIGHT",
+  "name": "ESP32 Auto-Scan #1",
+  "metadata": {
+    "scanStatus": "READ_ERROR",
+    "message": "Cannot read NFC counter",
+    "counter": "ERROR",
+    "counterType": "NFC_CNT",
+    "scanNumber": "1",
+    "esp32Ip": "192.168.137.26",
+    "timestamp": "18488"
+  }
+}
+[0;32m[ 23525][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 23535][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #2     🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+📖 Page 4: 0361D101
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #2",
+  "metadata": {
+    "readData": "0361D101",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Tag Already Initialized",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "2",
+    "esp32Ip": "192.168.137.26",
+    "timestamp": "25698"
+  }
+}
+[0;32m[ 30736][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 30746][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #3     🆕 NEW                ║
+║ UID:        04757C6A421890             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x83 -> MIFARE_ULTRALIGHT
+📖 Page 4: 67008300
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 8585319 (0x830067)
+
+🌐 Sending to Backend:
+{
+  "uid": "04757C6A421890",
+  "type": "MIFARE_ULTRALIGHT",
+  "name": "ESP32 Auto-Scan #3",
+  "metadata": {
+    "readData": "67008300",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Tag Already Initialized",
+    "counter": "8585319",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "3",
+    "esp32Ip": "192.168.137.26",
+    "timestamp": "40368"
+  }
+}
+[0;32m[ 45404][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 45414][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #4     🔄 RE-SCAN                ║
+║ UID:        04757C6A421890             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x83 -> MIFARE_ULTRALIGHT
+📖 Page 4: 67008300
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 8585319 (0x830067)
+
+🌐 Sending to Backend:
+{
+  "uid": "04757C6A421890",
+  "type": "MIFARE_ULTRALIGHT",
+  "name": "ESP32 Auto-Scan #4",
+  "metadata": {
+    "readData": "67008300",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Tag Already Initialized",
+    "counter": "8585319",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "4",
+    "esp32Ip": "192.168.137.26",
+    "timestamp": "54114"
+  }
+}
+[0;32m[ 59150][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 59160][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready

@@ -1,0 +1,629 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   NFC READER - FLASK BACKEND v1        ║
+║          SPI MODE - UPDATED            ║
+╚════════════════════════════════════════╝
+✅ PN532: v50.1
+✅ PN532 Ready
+🔄 WiFi Connecting..[0;33m[  2238][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 2 - AUTH_EXPIRE[0m
+....[0;33m[  4669][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  7099][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  9528][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.
+✅ WiFi: 192.168.137.190
+🌐 API: http://10.102.244.107:5002/api/v1/nfc-chips
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 Page 4: 032AD101
+
+🔢 Reading NFC_CNT counter...
+❌ Cannot read NTAG counter!
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "MIFARE_ULTRALIGHT",
+  "name": "ESP32 Auto-Scan #1",
+  "metadata": {
+    "readData": "032AD101",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Cannot read NFC counter",
+    "counter": "ERROR",
+    "counterType": "NFC_CNT",
+    "scanNumber": "1",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "17931"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '049EB06B110189' already exists",
+  "requestId": "954d3dff-9dbc-4b0e-b51a-45c2216fc1a9",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #2     🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+❌ Không đọc được Page 4!
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "MIFARE_ULTRALIGHT",
+  "name": "ESP32 Auto-Scan #2",
+  "metadata": {
+    "scanStatus": "READ_ERROR",
+    "message": "Cannot read Page 4",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "2",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "1120542"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '049EB06B110189' already exists",
+  "requestId": "db1bb54d-4898-4fe1-96eb-cc66bcedf181",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #3     🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+📖 Page 4: 032AD101
+
+🔢 Reading NFC_CNT counter...
+❌ Cannot read NTAG counter!
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #3",
+  "metadata": {
+    "readData": "032AD101",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Cannot read NFC counter",
+    "counter": "ERROR",
+    "counterType": "NFC_CNT",
+    "scanNumber": "3",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "1131743"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '049EB06B110189' already exists",
+  "requestId": "6b909889-a262-4b32-917f-9b8d800e7afd",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #4     🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+❌ Không đọc được Page 4!
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #4",
+  "metadata": {
+    "scanStatus": "READ_ERROR",
+    "message": "Cannot read Page 4",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "4",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "1135786"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '049EB06B110189' already exists",
+  "requestId": "58027e35-edd2-46fb-87ac-c50872c2a68d",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #5     🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+📖 Page 4: 032AD101
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #5",
+  "metadata": {
+    "readData": "032AD101",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Tag Already Initialized",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "5",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "1141097"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '049EB06B110189' already exists",
+  "requestId": "83985209-3b82-4d8b-96ec-3ba5ebbab8bf",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #6     🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+📖 Page 4: 032AD101
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #6",
+  "metadata": {
+    "readData": "032AD101",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Tag Already Initialized",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "6",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "1146870"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '049EB06B110189' already exists",
+  "requestId": "ce6c14fb-c33a-47ad-bdb4-165c754eb04e",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #7     🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+📖 Page 4: 032AD101
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #7",
+  "metadata": {
+    "readData": "032AD101",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Tag Already Initialized",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "7",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "1153188"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '049EB06B110189' already exists",
+  "requestId": "aa22e9e0-505f-4fb9-ab22-3d20e4331629",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #8     🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+📖 Page 4: 032AD101
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #8",
+  "metadata": {
+    "readData": "032AD101",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Tag Already Initialized",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "8",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "1154888"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '049EB06B110189' already exists",
+  "requestId": "ab801c03-dc75-4c18-8b8e-1c54bc3de42c",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #9     🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+📖 Page 4: 032AD101
+
+🔢 Reading NFC_CNT counter...
+❌ Cannot read NTAG counter!
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #9",
+  "metadata": {
+    "readData": "032AD101",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Cannot read NFC counter",
+    "counter": "ERROR",
+    "counterType": "NFC_CNT",
+    "scanNumber": "9",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "1156428"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '049EB06B110189' already exists",
+  "requestId": "92837c82-8bf7-4fa9-a474-128073c9c72e",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #10    🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+❌ Không đọc được Page 4!
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #10",
+  "metadata": {
+    "scanStatus": "READ_ERROR",
+    "message": "Cannot read Page 4",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "10",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "1158369"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '049EB06B110189' already exists",
+  "requestId": "0acff383-6223-4c56-bd25-0df9d966897d",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #11    🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+📖 Page 4: 032AD101
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #11",
+  "metadata": {
+    "readData": "032AD101",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Tag Already Initialized",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "11",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "1160336"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '049EB06B110189' already exists",
+  "requestId": "6cd95d81-1dbf-4af6-8991-da568c6e2d38",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #12    🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+❌ Không đọc được Page 4!
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #12",
+  "metadata": {
+    "scanStatus": "READ_ERROR",
+    "message": "Cannot read Page 4",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "12",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "1166975"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '049EB06B110189' already exists",
+  "requestId": "3e328134-d559-412d-995f-51e6978106bf",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #13    🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+📖 Page 4: 032AD101
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #13",
+  "metadata": {
+    "readData": "032AD101",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Tag Already Initialized",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "13",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "1168508"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '049EB06B110189' already exists",
+  "requestId": "e2e8de73-9caa-4c90-a259-92802309c403",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #14    🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+❌ Không đọc được Page 4!
+
+🔢 Reading NFC_CNT counter...
+❌ Cannot read NTAG counter!
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #14",
+  "metadata": {
+    "scanStatus": "READ_ERROR",
+    "message": "Cannot read NFC counter",
+    "counter": "ERROR",
+    "counterType": "NFC_CNT",
+    "scanNumber": "14",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "1175958"
+  }
+}
+✅ Server Response (409):
+📨 Backend Response:
+{
+  "code": "CONFLICT",
+  "message": "Chip with UID '049EB06B110189' already exists",
+  "requestId": "b015fdf8-5ded-4477-9cac-71081fa832c9",
+  "status": 409
+}
+⚠️  Chip already exists (duplicate UID)
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready

@@ -1,6 +1,6 @@
-# 📡 ESP32 NFC Reader - Multi-Chip Scanner System
+# 📡 ESP32 NFC Chip Provisioning System
 
-Hệ thống đọc thẻ NFC/RFID chuyên nghiệp sử dụng ESP32 và PN532, hỗ trợ nhiều loại chip với tích hợp counter và backend API.
+Hệ thống cấu hình chip NFC chuyên nghiệp để tạo trải nghiệm Phygital - khi tap điện thoại vào chip sẽ tự động redirect đến web application với authentication flow.
 
 ---
 

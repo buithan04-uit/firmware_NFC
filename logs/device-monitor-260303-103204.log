@@ -1,0 +1,210 @@
+ 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║ NFC URL WRITER - TAP-TO-WEB            ║
+╠════════════════════════════════════════╣
+║ PlatformIO ESP32 Project              ║
+╚════════════════════════════════════════╝
+
+🔧 Initializing PN532...
+✅ PN532 Firmware v50.1
+✅ PN532 Ready
+
+🔧 Connecting to WiFi...
+   SSID: C
+....[0;33m[  3657][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  6088][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  8518][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.
+✅ WiFi Connected
+   IP: 192.168.137.190
+
+📋 Configuration:
+   Protocol: http://
+   Domain: 172.28.160.1:3000
+   Scan URL: http://172.28.160.1:3000/scan/{UID}
+
+========================================
+✅ Ready! Place a chip on the reader...
+========================================
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring MIFARE Classic chip...
+🔗 URL: http://172.28.160.1:3000/scan/42387006
+📝 Writing NDEF record...
+  NDEF Message: 36 bytes
+  TLV Total: 39 bytes
+  ✅ Block 4: 16 bytes written
+  ✅ Block 5: 16 bytes written
+  ✅ Block 6: 7 bytes written
+✅ NDEF written successfully (39 bytes)
+✅ Chip configured successfully!
+📱 Tap with your phone to test
+⚠️  Note: Some phones may not support NDEF on MIFARE Classic
+========================================
+
+ℹ️  Chip removed - Ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        0889B9AD                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring MIFARE Classic chip...
+🔗 URL: http://172.28.160.1:3000/scan/0889B9AD
+📝 Writing NDEF record...
+  NDEF Message: 36 bytes
+  TLV Total: 39 bytes
+  ✅ Block 4: 16 bytes written
+  ✅ Block 5: 16 bytes written
+  ✅ Block 6: 7 bytes written
+✅ NDEF written successfully (39 bytes)
+✅ Chip configured successfully!
+📱 Tap with your phone to test
+⚠️  Note: Some phones may not support NDEF on MIFARE Classic
+========================================
+
+ℹ️  Chip removed - Ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        0832171A                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring MIFARE Classic chip...
+🔗 URL: http://172.28.160.1:3000/scan/0832171A
+📝 Writing NDEF record...
+  NDEF Message: 36 bytes
+  TLV Total: 39 bytes
+  ✅ Block 4: 16 bytes written
+  ✅ Block 5: 16 bytes written
+  ✅ Block 6: 7 bytes written
+✅ NDEF written successfully (39 bytes)
+✅ Chip configured successfully!
+📱 Tap with your phone to test
+⚠️  Note: Some phones may not support NDEF on MIFARE Classic
+========================================
+
+ℹ️  Chip removed - Ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        08F293F6                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring MIFARE Classic chip...
+🔗 URL: http://172.28.160.1:3000/scan/08F293F6
+📝 Writing NDEF record...
+  NDEF Message: 36 bytes
+  TLV Total: 39 bytes
+  ✅ Block 4: 16 bytes written
+  ✅ Block 5: 16 bytes written
+  ✅ Block 6: 7 bytes written
+✅ NDEF written successfully (39 bytes)
+✅ Chip configured successfully!
+📱 Tap with your phone to test
+⚠️  Note: Some phones may not support NDEF on MIFARE Classic
+========================================
+
+ℹ️  Chip removed - Ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        08C5517B                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring MIFARE Classic chip...
+🔗 URL: http://172.28.160.1:3000/scan/08C5517B
+📝 Writing NDEF record...
+  NDEF Message: 36 bytes
+  TLV Total: 39 bytes
+  ❌ Auth failed for block 4
+❌ Configuration failed!
+========================================
+
+ℹ️  Chip removed - Ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        08BBCCA3                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring MIFARE Classic chip...
+🔗 URL: http://172.28.160.1:3000/scan/08BBCCA3
+📝 Writing NDEF record...
+  NDEF Message: 36 bytes
+  TLV Total: 39 bytes
+  ❌ Auth failed for block 4
+❌ Configuration failed!
+========================================
+
+ℹ️  Chip removed - Ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring MIFARE Classic chip...
+🔗 URL: http://172.28.160.1:3000/scan/42387006
+📝 Writing NDEF record...
+  NDEF Message: 36 bytes
+  TLV Total: 39 bytes
+  ✅ Block 4: 16 bytes written
+  ✅ Block 5: 16 bytes written
+  ✅ Block 6: 7 bytes written
+✅ NDEF written successfully (39 bytes)
+✅ Chip configured successfully!
+📱 Tap with your phone to test
+⚠️  Note: Some phones may not support NDEF on MIFARE Classic
+========================================
+
+ℹ️  Chip removed - Ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        0840CAB5                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring MIFARE Classic chip...
+🔗 URL: http://172.28.160.1:3000/scan/0840CAB5
+📝 Writing NDEF record...
+  NDEF Message: 36 bytes
+  TLV Total: 39 bytes
+  ✅ Block 4: 16 bytes written
+  ✅ Block 5: 16 bytes written
+  ✅ Block 6: 7 bytes written
+✅ NDEF written successfully (39 bytes)
+✅ Chip configured successfully!
+📱 Tap with your phone to test
+⚠️  Note: Some phones may not support NDEF on MIFARE Classic
+========================================
+
+ℹ️  Chip removed - Ready for next chip
+

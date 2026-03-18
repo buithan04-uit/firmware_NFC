@@ -1,0 +1,311 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║ NFC PROVISIONER  —  MULTI CHIP       ║
+╠════════════════════════════════════════╣
+║ ESP32 + PN532 (SPI)                   ║
+╚════════════════════════════════════════╝
+
+🔧 Initializing PN532...
+✅ PN532 firmware v50.1
+✅ PN532 ready
+
+🔧 Connecting to WiFi...
+   SSID: C
+.
+✅ WiFi connected  →  192.168.137.26
+
+📋 Active configuration:
+   Protocol : https://
+   Domain   : unuseable-brysen-kittenishly.ngrok-free.dev
+   Register : http://192.168.137.1:5002/api/v1/verify/provision
+   Key API  : http://192.168.137.1:5002/api/v1/verify/provision-keys
+   SUN URL  : https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u={UID}&c={CTR}&s={MAC}&ngrok-skip-browser-warning=1
+   Scan URL : https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/{UID}?ngrok-skip-browser-warning=1
+   Ngrok bypass: enabled (?ngrok-skip-browser-warning=1)
+
+════════════════════════════════════════
+✅ Ready — place a chip on the reader...
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 049EB06B110189            ║
+║ UID length : 7 bytes                    ║
+║ Type       : NTAG215                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  📊 Chip Information:
+      CC Byte 0: 0xE1 (Valid NDEF)
+      CC Byte 1: 0x10 (Version 1.0)
+      Memory Size: 496 bytes (NTAG215 (504 bytes))
+      Access: 0x00 (R/W)
+  🧩 Detected card profile: NTAG215
+  🧩 Registration chip_type: NTAG215
+  ⚠️  Register API attempt 1 failed: HTTP 422
+  ⚠️  Register API attempt 2 failed: HTTP 422
+  ❌ Register API failed: HTTP 422
+  ⚠️  Registration failed, fallback to local URL writing
+  ℹ️  Non-NTAG424 card: using scan URL (no SUN/CMAC)
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/049EB06B110189?ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ℹ️  Using NTAG2xx page writer (legacy Type 2)
+  🔍 Reading current Capability Container...
+  📄 Current CC: E1 10 3E 00
+  ✅ Valid CC already exists, using existing
+  NDEF Message: 97 bytes
+  TLV Total: 100 bytes
+  ✅ Page 4: 03 61 D1 01
+  ✅ Page 5: 5D 55 04 75
+  ✅ Page 6: 6E 75 73 65
+  ✅ Page 7: 61 62 6C 65
+  ✅ Page 8: 2D 62 72 79
+  ✅ Page 9: 73 65 6E 2D
+  ✅ Page 10: 6B 69 74 74
+  ✅ Page 11: 65 6E 69 73
+  ✅ Page 12: 68 6C 79 2E
+  ✅ Page 13: 6E 67 72 6F
+  ✅ Page 14: 6B 2D 66 72
+  ✅ Page 15: 65 65 2E 64
+  ✅ Page 16: 65 76 2F 73
+  ✅ Page 17: 63 61 6E 2F
+  ✅ Page 18: 30 34 39 45
+  ✅ Page 19: 42 30 36 42
+  ✅ Page 20: 31 31 30 31
+  ✅ Page 21: 38 39 3F 6E
+  ✅ Page 22: 67 72 6F 6B
+  ✅ Page 23: 2D 73 6B 69
+  ✅ Page 24: 70 2D 62 72
+  ✅ Page 25: 6F 77 73 65
+  ✅ Page 26: 72 2D 77 61
+  ✅ Page 27: 72 6E 69 6E
+  ✅ Page 28: 67 3D 31 FE
+✅ NDEF written successfully (100 bytes)
+✅ Chip configured successfully!
+📱 Tap with your phone to test
+✅ Flow complete: scanned blank card -> registered -> configured
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 049EB06B110189            ║
+║ UID length : 7 bytes                    ║
+║ Type       : ISO14443A_7B_UNKNOWN       ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  📊 Chip Information:
+      CC Byte 0: 0xE1 (Valid NDEF)
+      CC Byte 1: 0x10 (Version 1.0)
+      Memory Size: 496 bytes (NTAG215 (504 bytes))
+      Access: 0x00 (R/W)
+  🧩 Detected card profile: NTAG215
+  🧩 Registration chip_type: NTAG215
+  ⚠️  Register API attempt 1 failed: HTTP 422
+  ⚠️  Register API attempt 2 failed: HTTP 422
+  ❌ Register API failed: HTTP 422
+  ⚠️  Registration failed, fallback to local URL writing
+  ℹ️  Non-NTAG424 card: using scan URL (no SUN/CMAC)
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/049EB06B110189?ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ℹ️  Using NTAG2xx page writer (legacy Type 2)
+  🔍 Reading current Capability Container...
+  ⚠️  Cannot read CC page - possible communication issue
+  ℹ️  Attempting to write anyway...
+  ❌ Failed to write CC - chip may be damaged or locked
+❌ Configuration failed!
+   → Try placing the chip again
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 049EB06B110189            ║
+║ UID length : 7 bytes                    ║
+║ Type       : NTAG215                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  📊 Chip Information:
+      CC Byte 0: 0xE1 (Valid NDEF)
+      CC Byte 1: 0x10 (Version 1.0)
+      Memory Size: 496 bytes (NTAG215 (504 bytes))
+      Access: 0x00 (R/W)
+  🧩 Detected card profile: NTAG215
+  🧩 Registration chip_type: NTAG215
+  ⚠️  Register API attempt 1 failed: HTTP 422
+  ⚠️  Register API attempt 2 failed: HTTP 422
+  ❌ Register API failed: HTTP 422
+  ⚠️  Registration failed, fallback to local URL writing
+  ℹ️  Non-NTAG424 card: using scan URL (no SUN/CMAC)
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/049EB06B110189?ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ℹ️  Using NTAG2xx page writer (legacy Type 2)
+  🔍 Reading current Capability Container...
+  📄 Current CC: E1 10 3E 00
+  ✅ Valid CC already exists, using existing
+  NDEF Message: 97 bytes
+  TLV Total: 100 bytes
+  ✅ Page 4: 03 61 D1 01
+  ✅ Page 5: 5D 55 04 75
+  ✅ Page 6: 6E 75 73 65
+  ✅ Page 7: 61 62 6C 65
+  ✅ Page 8: 2D 62 72 79
+  ✅ Page 9: 73 65 6E 2D
+  ✅ Page 10: 6B 69 74 74
+  ✅ Page 11: 65 6E 69 73
+  ✅ Page 12: 68 6C 79 2E
+  ✅ Page 13: 6E 67 72 6F
+  ✅ Page 14: 6B 2D 66 72
+  ✅ Page 15: 65 65 2E 64
+  ✅ Page 16: 65 76 2F 73
+  ✅ Page 17: 63 61 6E 2F
+  ✅ Page 18: 30 34 39 45
+  ✅ Page 19: 42 30 36 42
+  ✅ Page 20: 31 31 30 31
+  ✅ Page 21: 38 39 3F 6E
+  ✅ Page 22: 67 72 6F 6B
+  ✅ Page 23: 2D 73 6B 69
+  ✅ Page 24: 70 2D 62 72
+  ✅ Page 25: 6F 77 73 65
+  ✅ Page 26: 72 2D 77 61
+  ✅ Page 27: 72 6E 69 6E
+  ✅ Page 28: 67 3D 31 FE
+✅ NDEF written successfully (100 bytes)
+✅ Chip configured successfully!
+📱 Tap with your phone to test
+✅ Flow complete: scanned blank card -> registered -> configured
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 04757C6A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : NTAG424_DNA                ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  📊 Chip Information:
+      CC Byte 0: 0x67 (Blank/Invalid)
+      CC Byte 1: 0x00 (Version 0.0)
+      Memory Size: 1048 bytes (Unknown)
+      Access: 0x00 (R/W)
+  🧩 Detected card profile: NTAG424_DNA
+  🧩 Registration chip_type: NTAG424_DNA
+  ⚠️  Register API attempt 1 failed: HTTP 401
+  ⚠️  Register API attempt 2 failed: HTTP 401
+  ❌ Register API failed: HTTP 401
+  ⚠️  Registration failed, fallback to local URL writing
+  ⚠️  Using local SUN URL template (no key handshake)
+  ⚠️  NTAG424 detected but Type 4 NDEF app is not accessible.
+  ✅ Server registration/key sync completed.
+  ⚠️  Skip legacy NTAG2xx writing to avoid corrupting secure card layout.
+  ℹ️  Complete APDU personalization, then retry URL write.
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 04757C6A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : NTAG424_DNA                ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  📊 Chip Information:
+      CC Byte 0: 0x67 (Blank/Invalid)
+      CC Byte 1: 0x00 (Version 0.0)
+      Memory Size: 1048 bytes (Unknown)
+      Access: 0x00 (R/W)
+  🧩 Detected card profile: NTAG424_DNA
+  🧩 Registration chip_type: NTAG424_DNA
+  ⚠️  Register API attempt 1 failed: HTTP 401
+  ⚠️  Register API attempt 2 failed: HTTP 401
+  ❌ Register API failed: HTTP 401
+  ⚠️  Registration failed, fallback to local URL writing
+  ⚠️  Using local SUN URL template (no key handshake)
+  ⚠️  NTAG424 detected but Type 4 NDEF app is not accessible.
+  ✅ Server registration/key sync completed.
+  ⚠️  Skip legacy NTAG2xx writing to avoid corrupting secure card layout.
+  ℹ️  Complete APDU personalization, then retry URL write.
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 04757C6A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : NTAG424_DNA                ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  📊 Chip Information:
+      CC Byte 0: 0x67 (Blank/Invalid)
+      CC Byte 1: 0x00 (Version 0.0)
+      Memory Size: 1048 bytes (Unknown)
+      Access: 0x00 (R/W)
+  🧩 Detected card profile: NTAG424_DNA
+  🧩 Registration chip_type: NTAG424_DNA
+  ⚠️  Register API attempt 1 failed: HTTP 401
+  ⚠️  Register API attempt 2 failed: HTTP 401
+  ❌ Register API failed: HTTP 401
+  ⚠️  Registration failed, fallback to local URL writing
+  ⚠️  Using local SUN URL template (no key handshake)
+  ⚠️  NTAG424 detected but Type 4 NDEF app is not accessible.
+  ✅ Server registration/key sync completed.
+  ⚠️  Skip legacy NTAG2xx writing to avoid corrupting secure card layout.
+  ℹ️  Complete APDU personalization, then retry URL write.
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 04757C6A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : NTAG424_DNA                ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  📊 Chip Information:
+      CC Byte 0: 0x67 (Blank/Invalid)
+      CC Byte 1: 0x00 (Version 0.0)
+      Memory Size: 1048 bytes (Unknown)
+      Access: 0x00 (R/W)
+  🧩 Detected card profile: NTAG424_DNA
+  🧩 Registration chip_type: NTAG424_DNA
+  ⚠️  Register API attempt 1 failed: HTTP 401
+  ⚠️  Register API attempt 2 failed: HTTP 401
+  ❌ Register API failed: HTTP 401
+  ⚠️  Registration failed, fallback to local URL writing
+  ⚠️  Using local SUN URL template (no key handshake)
+  ⚠️  NTAG424 detected but Type 4 NDEF app is not accessible.
+  ✅ Server registration/key sync completed.
+  ⚠️  Skip legacy NTAG2xx writing to avoid corrupting secure card layout.
+  ℹ️  Complete APDU personalization, then retry URL write.
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+

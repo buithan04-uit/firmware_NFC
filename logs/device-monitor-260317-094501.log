@@ -1,0 +1,113 @@
+0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   NFC READER - FLASK BACKEND v1        ║
+║          SPI MODE - UPDATED            ║
+╚════════════════════════════════════════╝
+✅ PN532: v50.1
+✅ PN532 Ready
+🧪 Offline Mode: SUN/CMAC/Counter/Link (no backend)
+
+🧪 SUN Parser Self-Test:
+{
+  "sunHasPICCData": "true",
+  "sunHasCMAC": "true",
+  "sunHasCounter": "true",
+  "sunPICCData": "A1B2C3D4E5F6A7B8",
+  "sunCMAC": "1122334455667788",
+  "sunCounter": "0000002A",
+  "sunCmacValidation": "VERIFY_WITH_SHARED_KEY",
+  "sunVerifyUrl": "http://ntag.local/verify?uid=DEMO_UID&picc_data=A1B2C3D4E5F6A7B8&cmac=1122334455667788&ctr=0000002A&src=esp32",
+  "dynamicLink": "https://ntag.local/scan?uid=DEMO_UID&cmac=1122334455667788&ctr=0000002A",
+  "sampleSunUrl": "https://demo.local/s?picc_data=A1B2C3D4E5F6A7B8&cmac=1122334455667788&ctr=0000002A",
+  "selfTest": "SUN_URL_PARSER"
+}
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        04757C6A421890             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+🔎 Detection Path: HEURISTIC_PAGE4_XX83_00 -> NTAG424
+⚡ Handler: NTAG424 (TYPE 4 / SUN)...
+
+📦 Local Feature Report (No Backend):
+{
+  "uid": "04757C6A421890",
+  "type": "NTAG424",
+  "name": "ESP32 Auto-Scan #1",
+  "metadata": {
+    "protocol": "ISO_DEP",
+    "tagFamily": "NTAG424",
+    "featureSet": "SUN,CMAC,COUNTER,DYNAMIC_LINK",
+    "diag_ratsOk": "false",
+    "diag_desfireGetVersionOk": "false",
+    "diag_desfireStatus": "0",
+    "diag_ndefAppSelectOk": "false",
+    "diag_page4ReadOk": "true",
+    "diag_page4Hex": "67008300",
+    "scanStatus": "NTAG424_READ_PARTIAL",
+    "message": "Detected NTAG424 but cannot read SUN NDEF URL",
+    "ndefDiag": "NDEF_APP_SELECT_FAILED",
+    "sunMode": "UNKNOWN_OR_PROTECTED",
+    "sunVerification": "NEED_KEYS_AND_FILE_ACCESS",
+    "dynamicLink": "https://ntag.local/scan?uid=04757C6A421890",
+    "scanNumber": "1",
+    "esp32Ip": "OFFLINE_MODE",
+    "timestamp": "52035",
+    "transport": "SERIAL_ONLY"
+  }
+}
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #2     🔄 RE-SCAN                ║
+║ UID:        04757C6A421890             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+🔎 Detection Path: HEURISTIC_PAGE4_XX83_00 -> NTAG424
+⚡ Handler: NTAG424 (TYPE 4 / SUN)...
+
+📦 Local Feature Report (No Backend):
+{
+  "uid": "04757C6A421890",
+  "type": "NTAG424",
+  "name": "ESP32 Auto-Scan #2",
+  "metadata": {
+    "protocol": "ISO_DEP",
+    "tagFamily": "NTAG424",
+    "featureSet": "SUN,CMAC,COUNTER,DYNAMIC_LINK",
+    "diag_ratsOk": "false",
+    "diag_desfireGetVersionOk": "false",
+    "diag_desfireStatus": "0",
+    "diag_ndefAppSelectOk": "false",
+    "diag_page4ReadOk": "true",
+    "diag_page4Hex": "67008300",
+    "scanStatus": "NTAG424_READ_PARTIAL",
+    "message": "Detected NTAG424 but cannot read SUN NDEF URL",
+    "ndefDiag": "NDEF_APP_SELECT_FAILED",
+    "sunMode": "UNKNOWN_OR_PROTECTED",
+    "sunVerification": "NEED_KEYS_AND_FILE_ACCESS",
+    "dynamicLink": "https://ntag.local/scan?uid=04757C6A421890",
+    "scanNumber": "2",
+    "esp32Ip": "OFFLINE_MODE",
+    "timestamp": "67518",
+    "transport": "SERIAL_ONLY"
+  }
+}
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready

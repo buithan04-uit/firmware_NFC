@@ -11,6 +11,9 @@ const char *password = "18102001";
 // ⚠️ CẬP NHẬT: Endpoint mới theo Flask API v1
 const char *serverUrl = "http://10.102.244.107:5002/api/v1/nfc-chips";
 
+// 🔐 API Authentication
+const char *apiKey = "1TcZkAk0aLr24dr6BcxSbRryzUYiJeDBD4-PQfJDQwk";
+
 // SPI Pins (Hardware SPI cho ESP32)
 #define PN532_SCK 18
 #define PN532_MISO 19
@@ -31,6 +34,235 @@ bool alreadyScanned = false;
 void clearPN532Cache()
 {
     delay(100);
+}
+
+// ================= PN532 ISO-DEP/APDU HELPERS =================
+bool sendIsoDepApdu(const uint8_t *apdu, uint8_t apduLen, uint8_t *response, uint8_t &responseLen)
+{
+    uint8_t rxLen = responseLen;
+    if (!nfc.inDataExchange((uint8_t *)apdu, apduLen, response, &rxLen))
+    {
+        return false;
+    }
+
+    responseLen = rxLen;
+    return true;
+}
+
+bool selectNdefType4Application()
+{
+    // NFC Forum Type 4 Tag application AID: D2760000850101
+    const uint8_t apduSelectNdefApp[] = {
+        0x00, 0xA4, 0x04, 0x00, 0x07,
+        0xD2, 0x76, 0x00, 0x00, 0x85, 0x01, 0x01,
+        0x00};
+
+    uint8_t resp[32];
+    uint8_t respLen = sizeof(resp);
+    if (!sendIsoDepApdu(apduSelectNdefApp, sizeof(apduSelectNdefApp), resp, respLen))
+    {
+        return false;
+    }
+
+    // Expect ISO7816 status word 0x9000 at the end of response
+    if (respLen < 2)
+    {
+        return false;
+    }
+    return (resp[respLen - 2] == 0x90 && resp[respLen - 1] == 0x00);
+}
+
+bool probeIsoDepByRats(String &atsHex)
+{
+    // RATS command for ISO14443-4A (FSDI=5, CID=0)
+    const uint8_t rats[] = {0xE0, 0x50};
+    uint8_t resp[32] = {0};
+    uint8_t respLen = sizeof(resp);
+
+    if (!nfc.inDataExchange((uint8_t *)rats, sizeof(rats), resp, &respLen))
+    {
+        return false;
+    }
+
+    if (respLen == 0)
+    {
+        return false;
+    }
+
+    atsHex = "";
+    for (uint8_t i = 0; i < respLen; i++)
+    {
+        if (resp[i] < 0x10)
+            atsHex += "0";
+        atsHex += String(resp[i], HEX);
+    }
+    atsHex.toUpperCase();
+    return true;
+}
+
+bool probeDesfireFamilyGetVersion(uint8_t &statusCode)
+{
+    // ISO7816-wrapped DESFire/NTAG424 GET_VERSION command
+    const uint8_t apduGetVersion[] = {0x90, 0x60, 0x00, 0x00, 0x00};
+    uint8_t resp[32] = {0};
+    uint8_t respLen = sizeof(resp);
+
+    if (!sendIsoDepApdu(apduGetVersion, sizeof(apduGetVersion), resp, respLen))
+    {
+        return false;
+    }
+
+    if (respLen < 2)
+    {
+        return false;
+    }
+
+    uint8_t sw1 = resp[respLen - 2];
+    uint8_t sw2 = resp[respLen - 1];
+    statusCode = sw2;
+
+    // DESFire family commonly returns 0x91AF (more frames) or 0x9100 (complete)
+    if (sw1 == 0x91 && (sw2 == 0xAF || sw2 == 0x00))
+    {
+        return true;
+    }
+
+    return false;
+}
+
+bool detectNtag424Heuristic(String &chipType, String &detectionPath)
+{
+    // Fallback heuristic for cards that block standard Type 4 probing in current security state.
+    // We only use this after strict Type 2/Type 4 checks failed.
+    uint8_t page4[4] = {0};
+    if (!nfc.ntag2xx_ReadPage(4, page4))
+    {
+        return false;
+    }
+
+    // Observed stable pattern from secured NTAG424 in this setup.
+    // Keep conditions strict to avoid false positives on NTAG21x.
+    if (page4[2] == 0x83 && page4[3] == 0x00)
+    {
+        chipType = "NTAG424";
+        detectionPath = "HEURISTIC_PAGE4_XX83_00";
+        return true;
+    }
+
+    return false;
+}
+
+String mapType2SizeToChipType(uint8_t sizeByte)
+{
+    if (sizeByte == 0x12)
+        return "NTAG213";
+    if (sizeByte == 0x3E)
+        return "NTAG215";
+    if (sizeByte == 0x6D)
+        return "NTAG216";
+    return "";
+}
+
+bool detectType2ByCC(String &chipType)
+{
+    uint8_t page3[4] = {0};
+    if (!nfc.ntag2xx_ReadPage(3, page3))
+    {
+        return false;
+    }
+
+    // Type 2 CC bytes thường có dạng E1 10 <size> 00
+    if (page3[0] == 0xE1 && page3[1] == 0x10)
+    {
+        String mapped = mapType2SizeToChipType(page3[2]);
+        if (mapped.length() > 0)
+        {
+            chipType = mapped;
+            return true;
+        }
+    }
+
+    return false;
+}
+
+bool detectType2ByGetVersion(String &chipType)
+{
+    // Native Type 2 command GET_VERSION (0x60)
+    const uint8_t cmd[] = {0x60};
+    uint8_t resp[16] = {0};
+    uint8_t respLen = sizeof(resp);
+
+    if (!nfc.inDataExchange((uint8_t *)cmd, sizeof(cmd), resp, &respLen))
+    {
+        return false;
+    }
+
+    if (respLen < 8)
+    {
+        return false;
+    }
+
+    // Với NTAG21x, byte[6] chứa mã dung lượng phân biệt 213/215/216
+    String mapped = mapType2SizeToChipType(resp[6]);
+    if (mapped.length() == 0)
+    {
+        return false;
+    }
+
+    chipType = mapped;
+    return true;
+}
+
+bool detectTagType7Byte(String &chipType, String &detectionPath)
+{
+    // Step 1: Ưu tiên nhận diện Type 2 bằng CC bytes (nhanh và ổn định cho NTAG21x).
+    if (detectType2ByCC(chipType))
+    {
+        detectionPath = "TYPE2_CC";
+        return true;
+    }
+
+    // Step 2: Fallback bằng GET_VERSION native command cho Type 2.
+    if (detectType2ByGetVersion(chipType))
+    {
+        detectionPath = "TYPE2_GET_VERSION";
+        return true;
+    }
+
+    // Step 3: Probe Type 4 bằng RATS để xác định có ISO-DEP hay không.
+    String atsHex = "";
+    if (probeIsoDepByRats(atsHex))
+    {
+        uint8_t desfireStatus = 0;
+        if (probeDesfireFamilyGetVersion(desfireStatus))
+        {
+            chipType = "NTAG424";
+            detectionPath = "TYPE4_RATS_DESFIRE_GET_VERSION";
+            return true;
+        }
+
+        // Fallback: nếu select NDEF app được thì vẫn xem là Type 4 NDEF-capable.
+        if (selectNdefType4Application())
+        {
+            chipType = "NTAG424";
+            detectionPath = "TYPE4_RATS_NDEF_SELECT";
+            return true;
+        }
+
+        chipType = "ISO14443_4A_GENERIC";
+        detectionPath = "TYPE4_RATS_ONLY";
+        return true;
+    }
+
+    // Step 4: Heuristic fallback for secured NTAG424 (when standards probes are blocked).
+    if (detectNtag424Heuristic(chipType, detectionPath))
+    {
+        return true;
+    }
+
+    chipType = "ISO14443A_UNKNOWN";
+    detectionPath = "UNDETERMINED";
+    return false;
 }
 
 // ================= MODULE 0: COUNTER UTILITIES =================
@@ -188,8 +420,9 @@ void sendToBackend(String uid, String chipType, JsonObject metadataObj)
     HTTPClient http;
     http.begin(serverUrl);
     http.addHeader("Content-Type", "application/json");
+    http.addHeader("X-API-Key", apiKey); // 🔐 Authentication
 
-    JsonDocument doc;
+    StaticJsonDocument<2048> doc;
 
     doc["uid"] = uid;
     doc["type"] = chipType;
@@ -237,7 +470,7 @@ void sendToBackend(String uid, String chipType, JsonObject metadataObj)
         String response = http.getString();
         Serial.printf("✅ Server Response (%d):\n", httpCode);
 
-        JsonDocument resDoc;
+        StaticJsonDocument<1024> resDoc;
         DeserializationError err = deserializeJson(resDoc, response);
         if (!err)
         {
@@ -279,7 +512,7 @@ void handleMifareClassic(uint8_t *uid, uint8_t uidLen)
     String chipType = "MIFARE_CLASSIC"; // ← Enum value từ backend
 
     // ⚠️ THAY ĐỔI: Dùng JsonObject thay vì JsonDocument
-    JsonDocument tempDoc;
+    StaticJsonDocument<512> tempDoc;
     JsonObject metadata = tempDoc.to<JsonObject>();
 
     // 1. Xác thực Block 4
@@ -409,25 +642,22 @@ void handleMifareClassic(uint8_t *uid, uint8_t uidLen)
 }
 
 // ================= MODULE 3: XỬ LÝ NTAG/ULTRALIGHT =================
-void handleNTAG(uint8_t *uid, uint8_t uidLen)
+void handleNTAG(uint8_t *uid, uint8_t uidLen, String detectedType = "")
 {
     Serial.println("⚡ Handler: NTAG / ULTRALIGHT...");
 
     // 1. Detect loại NTAG chi tiết
-    String chipType = "MIFARE_ULTRALIGHT"; // ← Default
+    String chipType = detectedType.length() > 0 ? detectedType : "MIFARE_ULTRALIGHT";
     uint8_t page3[4];
     if (nfc.ntag2xx_ReadPage(3, page3))
     {
-        if (page3[2] == 0x12)
-            chipType = "NTAG213";
-        else if (page3[2] == 0x3E)
-            chipType = "NTAG215";
-        else if (page3[2] == 0x6D)
-            chipType = "NTAG216";
+        String ccMapped = mapType2SizeToChipType(page3[2]);
+        if (ccMapped.length() > 0)
+            chipType = ccMapped;
         Serial.println("📖 CC Byte: 0x" + String(page3[2], HEX) + " -> " + chipType);
     }
 
-    JsonDocument tempDoc;
+    StaticJsonDocument<512> tempDoc;
     JsonObject metadata = tempDoc.to<JsonObject>();
 
     // 2. Đọc Page 4
@@ -508,6 +738,164 @@ void handleNTAG(uint8_t *uid, uint8_t uidLen)
     uidStr.toUpperCase();
 
     sendToBackend(uidStr, chipType, metadata);
+}
+
+// ================= MODULE 4: XỬ LÝ NTAG424 (TYPE 4) =================
+void handleNTAG424(uint8_t *uid, uint8_t uidLen)
+{
+    Serial.println("⚡ Handler: NTAG424 (TYPE 4 / ISO-DEP)...");
+
+    String chipType = "NTAG424";
+    StaticJsonDocument<768> tempDoc;
+    JsonObject metadata = tempDoc.to<JsonObject>();
+
+    // B1: Select NDEF Type 4 application
+    if (!selectNdefType4Application())
+    {
+        metadata["scanStatus"] = "ISO_DEP_SELECT_FAILED";
+        metadata["message"] = "Cannot select NFC Type 4 NDEF application";
+        metadata["protocol"] = "ISO_DEP";
+        metadata["tagFamily"] = "NTAG424";
+
+        String uidStr = "";
+        for (int i = 0; i < uidLen; i++)
+        {
+            if (uid[i] < 0x10)
+                uidStr += "0";
+            uidStr += String(uid[i], HEX);
+        }
+        uidStr.toUpperCase();
+
+        sendToBackend(uidStr, chipType, metadata);
+        return;
+    }
+
+    metadata["protocol"] = "ISO_DEP";
+    metadata["tagFamily"] = "NTAG424";
+    metadata["scanStatus"] = "SELECT_OK";
+
+    // B2: Select CC file (E103)
+    const uint8_t apduSelectCC[] = {0x00, 0xA4, 0x00, 0x0C, 0x02, 0xE1, 0x03};
+    uint8_t ccSelResp[24];
+    uint8_t ccSelRespLen = sizeof(ccSelResp);
+    if (!sendIsoDepApdu(apduSelectCC, sizeof(apduSelectCC), ccSelResp, ccSelRespLen) ||
+        ccSelRespLen < 2 || ccSelResp[ccSelRespLen - 2] != 0x90 || ccSelResp[ccSelRespLen - 1] != 0x00)
+    {
+        metadata["scanStatus"] = "CC_SELECT_FAILED";
+        metadata["message"] = "Cannot select CC file E103";
+    }
+    else
+    {
+        // B3: Read first 15 bytes of CC file
+        const uint8_t apduReadCC[] = {0x00, 0xB0, 0x00, 0x00, 0x0F};
+        uint8_t ccResp[64];
+        uint8_t ccRespLen = sizeof(ccResp);
+
+        if (sendIsoDepApdu(apduReadCC, sizeof(apduReadCC), ccResp, ccRespLen) &&
+            ccRespLen >= 17 && ccResp[ccRespLen - 2] == 0x90 && ccResp[ccRespLen - 1] == 0x00)
+        {
+            // CC format: CCLEN(2), Mapping Version(1), MLe(2), MLc(2), NDEF TLV...
+            uint16_t ndefFileId = ((uint16_t)ccResp[9] << 8) | ccResp[10];
+            uint16_t maxNdef = ((uint16_t)ccResp[11] << 8) | ccResp[12];
+
+            metadata["scanStatus"] = "CC_READ_OK";
+            metadata["ccFileId"] = "E103";
+            metadata["ndefFileId"] = String(ndefFileId, HEX);
+            metadata["maxNdefBytes"] = String(maxNdef);
+
+            // B4: Select NDEF file từ CC
+            uint8_t apduSelectNdefFile[] = {0x00, 0xA4, 0x00, 0x0C, 0x02,
+                                            (uint8_t)(ndefFileId >> 8), (uint8_t)(ndefFileId & 0xFF)};
+            uint8_t ndefSelResp[24];
+            uint8_t ndefSelRespLen = sizeof(ndefSelResp);
+
+            if (sendIsoDepApdu(apduSelectNdefFile, sizeof(apduSelectNdefFile), ndefSelResp, ndefSelRespLen) &&
+                ndefSelRespLen >= 2 && ndefSelResp[ndefSelRespLen - 2] == 0x90 && ndefSelResp[ndefSelRespLen - 1] == 0x00)
+            {
+                // B5: Read NDEF length (2 bytes)
+                const uint8_t apduReadNdefLen[] = {0x00, 0xB0, 0x00, 0x00, 0x02};
+                uint8_t ndefLenResp[16];
+                uint8_t ndefLenRespLen = sizeof(ndefLenResp);
+
+                if (sendIsoDepApdu(apduReadNdefLen, sizeof(apduReadNdefLen), ndefLenResp, ndefLenRespLen) &&
+                    ndefLenRespLen >= 4 && ndefLenResp[ndefLenRespLen - 2] == 0x90 && ndefLenResp[ndefLenRespLen - 1] == 0x00)
+                {
+                    uint16_t ndefLen = ((uint16_t)ndefLenResp[0] << 8) | ndefLenResp[1];
+                    metadata["ndefLength"] = String(ndefLen);
+                    metadata["message"] = "NTAG424 NDEF session OK";
+                }
+                else
+                {
+                    metadata["message"] = "NDEF file selected but cannot read NDEF length";
+                }
+            }
+            else
+            {
+                metadata["message"] = "Cannot select NDEF file from CC";
+            }
+        }
+        else
+        {
+            metadata["scanStatus"] = "CC_READ_FAILED";
+            metadata["message"] = "Cannot read CC file";
+        }
+    }
+
+    String uidStr = "";
+    for (int i = 0; i < uidLen; i++)
+    {
+        if (uid[i] < 0x10)
+            uidStr += "0";
+        uidStr += String(uid[i], HEX);
+    }
+    uidStr.toUpperCase();
+
+    sendToBackend(uidStr, chipType, metadata);
+}
+
+void handleType4Generic(uint8_t *uid, uint8_t uidLen, const String &detectionPath)
+{
+    Serial.println("⚠️  Handler: ISO14443-4A GENERIC...");
+
+    StaticJsonDocument<384> tempDoc;
+    JsonObject metadata = tempDoc.to<JsonObject>();
+    metadata["scanStatus"] = "TYPE4_DETECTED_GENERIC";
+    metadata["message"] = "ISO-DEP card detected but not confirmed as NTAG424";
+    metadata["detectionPath"] = detectionPath;
+
+    String uidStr = "";
+    for (int i = 0; i < uidLen; i++)
+    {
+        if (uid[i] < 0x10)
+            uidStr += "0";
+        uidStr += String(uid[i], HEX);
+    }
+    uidStr.toUpperCase();
+
+    sendToBackend(uidStr, "ISO14443_4A_GENERIC", metadata);
+}
+
+void handleUnknown7ByteCard(uint8_t *uid, uint8_t uidLen, const String &detectionPath)
+{
+    Serial.println("⚠️  Handler: UNKNOWN ISO14443A (7-byte UID)...");
+
+    StaticJsonDocument<384> tempDoc;
+    JsonObject metadata = tempDoc.to<JsonObject>();
+    metadata["scanStatus"] = "TYPE_DETECTION_FAILED";
+    metadata["message"] = "Cannot determine exact chip family";
+    metadata["detectionPath"] = detectionPath;
+    metadata["uidLength"] = String(uidLen);
+
+    String uidStr = "";
+    for (int i = 0; i < uidLen; i++)
+    {
+        if (uid[i] < 0x10)
+            uidStr += "0";
+        uidStr += String(uid[i], HEX);
+    }
+    uidStr.toUpperCase();
+
+    sendToBackend(uidStr, "ISO14443A_UNKNOWN", metadata);
 }
 
 // ================= SETUP & MAIN LOOP =================
@@ -595,7 +983,28 @@ void loop()
             }
             else if (uidLength == 7)
             {
-                handleNTAG(uid, uidLength);
+                String detectedType = "";
+                String detectionPath = "";
+                bool detected = detectTagType7Byte(detectedType, detectionPath);
+
+                Serial.println("🔎 Detection Path: " + detectionPath + " -> " + detectedType);
+
+                if (detectedType == "NTAG424")
+                {
+                    handleNTAG424(uid, uidLength);
+                }
+                else if (detectedType == "ISO14443_4A_GENERIC")
+                {
+                    handleType4Generic(uid, uidLength, detectionPath);
+                }
+                else if (detected)
+                {
+                    handleNTAG(uid, uidLength, detectedType);
+                }
+                else
+                {
+                    handleUnknown7ByteCard(uid, uidLength, detectionPath);
+                }
             }
             else
             {

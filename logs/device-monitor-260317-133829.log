@@ -1,0 +1,143 @@
+v:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║ NFC PROVISIONER  —  MULTI CHIP       ║
+╠════════════════════════════════════════╣
+║ ESP32 + PN532 (SPI)                   ║
+╚════════════════════════════════════════╝
+
+🔧 Initializing PN532...
+✅ PN532 firmware v50.1
+✅ PN532 ready
+
+🔧 Connecting to WiFi...
+   SSID: C
+.
+✅ WiFi connected  →  192.168.137.26
+
+📋 Active configuration:
+   Protocol : https://
+   Domain   : unuseable-brysen-kittenishly.ngrok-free.dev
+   Register : https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify/provision
+   Key API  : https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify/provision-keys
+   SUN URL  : https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u={UID}&c={CTR}&s={MAC}&ngrok-skip-browser-warning=1
+   Scan URL : https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/{UID}?ngrok-skip-browser-warning=1
+   Ngrok bypass: enabled (?ngrok-skip-browser-warning=1)
+
+════════════════════════════════════════
+✅ Ready — place a chip on the reader...
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 049EB06B110189            ║
+║ UID length : 7 bytes                    ║
+║ Type       : NTAG215                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  📊 Chip Information:
+      CC Byte 0: 0xE1 (Valid NDEF)
+      CC Byte 1: 0x10 (Version 1.0)
+      Memory Size: 496 bytes (NTAG215 (504 bytes))
+      Access: 0x00 (R/W)
+  🧩 Detected card profile: NTAG215
+  🧩 Registration chip_type: NTAG215
+[0;31m[ 10705][E][ssl_client.cpp:37] _handle_error(): [start_ssl_client():273]: (-29312) SSL - The connection indicated an EOF[0m
+[0;31m[ 10717][E][WiFiClientSecure.cpp:144] connect(): start_ssl_client: -29312[0m
+[0;33m[ 10728][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+[0;33m[ 10736][W][HTTPClient.cpp:1483] returnError(): error(-4): not connected[0m
+  ⚠️  Register API attempt 1 failed: HTTP -1
+[0;31m[ 13879][E][ssl_client.cpp:37] _handle_error(): [start_ssl_client():273]: (-29312) SSL - The connection indicated an EOF[0m
+[0;31m[ 13891][E][WiFiClientSecure.cpp:144] connect(): start_ssl_client: -29312[0m
+[0;33m[ 13901][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+[0;33m[ 13910][W][HTTPClient.cpp:1483] returnError(): error(-4): not connected[0m
+  ⚠️  Register API attempt 2 failed: HTTP -1
+  ❌ Register API failed: HTTP -1
+  ⚠️  Registration failed, fallback to local URL writing
+  ⚠️  Using local SUN URL template (no key handshake)
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u=049EB06B110189&c={CTR}&s={MAC}&ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ℹ️  Using NTAG2xx page writer (legacy Type 2)
+  🔍 Reading current Capability Container...
+  📄 Current CC: E1 10 3E 00
+  ✅ Valid CC already exists, using existing
+  NDEF Message: 124 bytes
+  TLV Total: 127 bytes
+  ✅ Page 4: 03 7C D1 01
+  ✅ Page 5: 78 55 04 75
+  ✅ Page 6: 6E 75 73 65
+  ✅ Page 7: 61 62 6C 65
+  ✅ Page 8: 2D 62 72 79
+  ✅ Page 9: 73 65 6E 2D
+  ✅ Page 10: 6B 69 74 74
+  ✅ Page 11: 65 6E 69 73
+  ✅ Page 12: 68 6C 79 2E
+  ✅ Page 13: 6E 67 72 6F
+  ✅ Page 14: 6B 2D 66 72
+  ✅ Page 15: 65 65 2E 64
+  ✅ Page 16: 65 76 2F 61
+  ✅ Page 17: 70 69 2F 76
+  ✅ Page 18: 31 2F 76 65
+  ✅ Page 19: 72 69 66 79
+  ✅ Page 20: 3F 75 3D 30
+  ✅ Page 21: 34 39 45 42
+  ✅ Page 22: 30 36 42 31
+  ✅ Page 23: 31 30 31 38
+  ✅ Page 24: 39 26 63 3D
+  ✅ Page 25: 7B 43 54 52
+  ✅ Page 26: 7D 26 73 3D
+  ✅ Page 27: 7B 4D 41 43
+  ✅ Page 28: 7D 26 6E 67
+  ✅ Page 29: 72 6F 6B 2D
+  ✅ Page 30: 73 6B 69 70
+  ✅ Page 31: 2D 62 72 6F
+  ✅ Page 32: 77 73 65 72
+  ✅ Page 33: 2D 77 61 72
+  ✅ Page 34: 6E 69 6E 67
+  ✅ Page 35: 3D 31 FE 00
+✅ NDEF written successfully (127 bytes)
+✅ Chip configured successfully!
+📱 Tap with your phone to test
+✅ Flow complete: scanned blank card -> registered -> configured
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 42387006                  ║
+║ UID length : 4 bytes                    ║
+║ Type       : MIFARE Classic           ║
+╚════════════════════════════════════════╝
+⚡ Configuring MIFARE Classic chip...
+[0;31m[ 43482][E][ssl_client.cpp:37] _handle_error(): [start_ssl_client():273]: (-29312) SSL - The connection indicated an EOF[0m
+[0;31m[ 43494][E][WiFiClientSecure.cpp:144] connect(): start_ssl_client: -29312[0m
+[0;33m[ 43504][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+[0;33m[ 43513][W][HTTPClient.cpp:1483] returnError(): error(-4): not connected[0m
+  ⚠️  Register API attempt 1 failed: HTTP -1
+[0;31m[ 46570][E][ssl_client.cpp:37] _handle_error(): [start_ssl_client():273]: (-29312) SSL - The connection indicated an EOF[0m
+[0;31m[ 46582][E][WiFiClientSecure.cpp:144] connect(): start_ssl_client: -29312[0m
+[0;33m[ 46593][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+[0;33m[ 46601][W][HTTPClient.cpp:1483] returnError(): error(-4): not connected[0m
+  ⚠️  Register API attempt 2 failed: HTTP -1
+  ❌ Register API failed: HTTP -1
+  ⚠️  Registration failed, fallback to local scan URL writing
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/42387006?ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  📝 Writing MAD (MIFARE Application Directory)...
+  ❌ MAD Auth failed for block 1
+❌ MIFARE configuration failed!
+   → Card may be locked or non-default key
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+

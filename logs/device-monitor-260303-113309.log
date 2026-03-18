@@ -1,0 +1,162 @@
+0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   NFC READER - FLASK BACKEND v1        ║
+║          SPI MODE - UPDATED            ║
+╚════════════════════════════════════════╝
+✅ PN532: v50.1
+✅ PN532 Ready
+🔄 WiFi Connecting.
+✅ WiFi: 192.168.137.190
+🌐 API: http://10.102.244.107:5002/api/v1/nfc-chips
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+📖 Page 4: 032AD101
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #1",
+  "metadata": {
+    "readData": "032AD101",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Tag Already Initialized",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "1",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "8714"
+  }
+}
+✅ Server Response (500):
+📨 Backend Response:
+{
+  "code": "INTERNAL_ERROR",
+  "message": "An unexpected error occurred",
+  "requestId": "0f918bc8-45a1-4dbb-bb6d-905cfbc61563",
+  "status": 500
+}
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #2     🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+❌ Không đọc được Page 4!
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "MIFARE_ULTRALIGHT",
+  "name": "ESP32 Auto-Scan #2",
+  "metadata": {
+    "scanStatus": "READ_ERROR",
+    "message": "Cannot read Page 4",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "2",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "24334"
+  }
+}
+✅ Server Response (500):
+📨 Backend Response:
+{
+  "code": "INTERNAL_ERROR",
+  "message": "An unexpected error occurred",
+  "requestId": "9ce61211-563c-4d6b-97cf-f022a13f9ce0",
+  "status": 500
+}
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #3     🔄 RE-SCAN                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: NTAG / ULTRALIGHT...
+📖 CC Byte: 0x3e -> NTAG215
+📖 Page 4: 032AD101
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+🌐 Sending to Backend:
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #3",
+  "metadata": {
+    "readData": "032AD101",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Tag Already Initialized",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "3",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "661841"
+  }
+}
+✅ Server Response (201):
+📨 Backend Response:
+{
+  "createdAt": "2026-03-03T04:44:12.163929+00:00",
+  "id": "7bbe3be6-883b-456c-b901-e3fe288e1919",
+  "linkedAssetId": null,
+  "linkedAssetName": null,
+  "metadata": {
+    "counter": "0",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "counterType": "NFC_CNT",
+    "esp32Ip": "192.168.137.190",
+    "message": "Tag Already Initialized",
+    "readData": "032AD101",
+    "scanNumber": "3",
+    "scanStatus": "READ_SUCCESS",
+    "timestamp": "661841"
+  },
+  "name": "ESP32 Auto-Scan #3",
+  "status": "inactive",
+  "type": "NTAG215",
+  "uid": "049EB06B110189",
+  "updatedAt": "2026-03-03T04:44:12.163929+00:00"
+}
+✅ Chip registered successfully!
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready

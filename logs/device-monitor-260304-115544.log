@@ -1,0 +1,139 @@
+0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║ NFC URL WRITER - TAP-TO-WEB            ║
+╠════════════════════════════════════════╣
+║ PlatformIO ESP32 Project              ║
+╚════════════════════════════════════════╝
+
+🔧 Initializing PN532...
+✅ PN532 Firmware v50.1
+✅ PN532 Ready
+
+🔧 Connecting to WiFi...
+   SSID: C
+....[0;33m[  3655][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  6085][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  8515][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+✅ WiFi Connected
+   IP: 192.168.137.117
+
+📋 Configuration:
+   Protocol: http://
+   Domain: 172.28.160.1:3000
+   Scan URL: http://172.28.160.1:3000/scan/{UID}
+
+========================================
+✅ Ready! Place a chip on the reader...
+========================================
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  📊 Chip Information:
+      CC Byte 0: 0xE1 (Valid NDEF)
+      CC Byte 1: 0x10 (Version 1.0)
+      Memory Size: 496 bytes (NTAG215 (504 bytes))
+      Access: 0x00 (R/W)
+🔗 URL: http://172.28.160.1:3000/scan/049EB06B110189
+📝 Writing NDEF record...
+  🔍 Reading current Capability Container...
+  📄 Current CC: E1 10 3E 00
+  ✅ Valid CC already exists, using existing
+  NDEF Message: 42 bytes
+  TLV Total: 45 bytes
+  ✅ Page 4: 03 2A D1 01
+  ✅ Page 5: 26 55 03 31
+  ✅ Page 6: 37 32 2E 32
+  ✅ Page 7: 38 2E 31 36
+  ✅ Page 8: 30 2E 31 3A
+  ✅ Page 9: 33 30 30 30
+  ✅ Page 10: 2F 73 63 61
+  ✅ Page 11: 6E 2F 30 34
+  ✅ Page 12: 39 45 42 30
+  ✅ Page 13: 36 42 31 31
+  ✅ Page 14: 30 31 38 39
+  ✅ Page 15: FE 00 00 00
+✅ NDEF written successfully (45 bytes)
+✅ Chip configured successfully!
+📱 Tap with your phone to test
+========================================
+
+ℹ️  Chip removed - Ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        08891647                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring MIFARE Classic chip...
+🔗 URL: http://172.28.160.1:3000/scan/08891647
+📝 Writing NDEF record...
+  📝 Writing MAD (MIFARE Application Directory)...
+  ✅ MAD Block 1 written
+  ✅ MAD Block 2 written
+  NDEF Message: 36 bytes
+  TLV Total: 39 bytes
+  📝 Writing Sector 1 Trailer (access control)...
+  ❌ Failed to auth sector 1 trailer
+❌ Configuration failed!
+========================================
+
+ℹ️  Chip removed - Ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        08110F0C                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring MIFARE Classic chip...
+🔗 URL: http://172.28.160.1:3000/scan/08110F0C
+📝 Writing NDEF record...
+  📝 Writing MAD (MIFARE Application Directory)...
+  ✅ MAD Block 1 written
+  ✅ MAD Block 2 written
+  NDEF Message: 36 bytes
+  TLV Total: 39 bytes
+  📝 Writing Sector 1 Trailer (access control)...
+  ✅ Sector 1 Trailer written (NFC access bits)
+  ✅ Block 4: 16 bytes written
+  ✅ Block 5: 16 bytes written
+  ✅ Block 6: 7 bytes written
+✅ NDEF written successfully (39 bytes)
+✅ Chip configured successfully!
+📱 Tap with your phone to test
+⚠️  Note: Some phones may not support NDEF on MIFARE Classic
+========================================
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID:        086AE33F                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Configuring MIFARE Classic chip...
+🔗 URL: http://172.28.160.1:3000/scan/086AE33F
+📝 Writing NDEF record...
+  📝 Writing MAD (MIFARE Application Directory)...
+  ❌ MAD Auth failed for block 1
+❌ Configuration failed!
+========================================
+
+ℹ️  Chip removed - Ready for next chip
+

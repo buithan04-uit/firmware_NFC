@@ -1,0 +1,63 @@
+0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   NFC READER - FLASK BACKEND v1        ║
+║          SPI MODE - UPDATED            ║
+╚════════════════════════════════════════╝
+✅ PN532: v50.1
+✅ PN532 Ready
+🔄 WiFi Connecting....[0;33m[  3631][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  6061][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+✅ WiFi: 192.168.137.190
+🌐 API: http://192.168.137.1:5002/api/v1/nfc-chips
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 4850542D415353455400000000000000
+
+🔢 Reading counter from Value Block...
+📊 MIFARE Value Block 5: 18
+✅ Current counter: 18 -> Incrementing...
+📊 MIFARE Value Block 5: 18
+✅ Block 5 initialized as Value Block (counter = 19)
+✅ Counter updated: 18 -> 19
+
+🌐 Sending to Backend:
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #1",
+  "metadata": {
+    "readData": "4850542D415353455400000000000000",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "counter": "19",
+    "counterType": "VALUE_BLOCK",
+    "counterBlock": "5",
+    "counterAction": "INCREMENTED",
+    "scanNumber": "1",
+    "esp32Ip": "192.168.137.190",
+    "timestamp": "11106"
+  }
+}
+[0;32m[ 16153][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 16163][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ HTTP Error: -1
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready

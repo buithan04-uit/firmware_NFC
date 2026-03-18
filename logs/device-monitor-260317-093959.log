@@ -1,0 +1,185 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   NFC READER - FLASK BACKEND v1        ║
+║          SPI MODE - UPDATED            ║
+╚════════════════════════════════════════╝
+✅ PN532: v50.1
+✅ PN532 Ready
+🧪 Offline Mode: SUN/CMAC/Counter/Link (no backend)
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        04757C6A421890             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+🔎 Detection Path: HEURISTIC_PAGE4_XX83_00 -> NTAG424
+⚡ Handler: NTAG424 (TYPE 4 / SUN)...
+
+📦 Local Feature Report (No Backend):
+{
+  "uid": "04757C6A421890",
+  "type": "NTAG424",
+  "name": "ESP32 Auto-Scan #1",
+  "metadata": {
+    "protocol": "ISO_DEP",
+    "tagFamily": "NTAG424",
+    "featureSet": "SUN,CMAC,COUNTER,DYNAMIC_LINK",
+    "scanStatus": "NTAG424_READ_PARTIAL",
+    "message": "Detected NTAG424 but cannot read SUN NDEF URL",
+    "ndefDiag": "NDEF_APP_SELECT_FAILED",
+    "sunMode": "UNKNOWN_OR_PROTECTED",
+    "sunVerification": "BACKEND_REQUIRED",
+    "scanNumber": "1",
+    "esp32Ip": "OFFLINE_MODE",
+    "timestamp": "1255",
+    "transport": "SERIAL_ONLY"
+  }
+}
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #2     🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 0324D1012055033137322E32382E3136
+
+📦 Local Feature Report (No Backend):
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #2",
+  "metadata": {
+    "readData": "0324D1012055033137322E32382E3136",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "2",
+    "esp32Ip": "OFFLINE_MODE",
+    "timestamp": "23248",
+    "transport": "SERIAL_ONLY"
+  }
+}
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #3     🆕 NEW                ║
+║ UID:        049EB06B110189             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+🔎 Detection Path: TYPE2_CC -> NTAG215
+⚡ Handler: NTAG / ULTRALIGHT...
+❌ Không đọc được Page 4!
+
+🔢 Reading NFC_CNT counter...
+📊 NTAG Counter: 0 (0x000000)
+
+📦 Local Feature Report (No Backend):
+{
+  "uid": "049EB06B110189",
+  "type": "NTAG215",
+  "name": "ESP32 Auto-Scan #3",
+  "metadata": {
+    "scanStatus": "READ_ERROR",
+    "message": "Cannot read Page 4",
+    "counter": "0",
+    "counterType": "NFC_CNT",
+    "counterInfo": "Auto-increments on each read (read-only)",
+    "scanNumber": "3",
+    "esp32Ip": "OFFLINE_MODE",
+    "timestamp": "32130",
+    "transport": "SERIAL_ONLY"
+  }
+}
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #4     🆕 NEW                ║
+║ UID:        04757C6A421890             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+🔎 Detection Path: HEURISTIC_PAGE4_XX83_00 -> NTAG424
+⚡ Handler: NTAG424 (TYPE 4 / SUN)...
+
+📦 Local Feature Report (No Backend):
+{
+  "uid": "04757C6A421890",
+  "type": "NTAG424",
+  "name": "ESP32 Auto-Scan #4",
+  "metadata": {
+    "protocol": "ISO_DEP",
+    "tagFamily": "NTAG424",
+    "featureSet": "SUN,CMAC,COUNTER,DYNAMIC_LINK",
+    "scanStatus": "NTAG424_READ_PARTIAL",
+    "message": "Detected NTAG424 but cannot read SUN NDEF URL",
+    "ndefDiag": "NDEF_APP_SELECT_FAILED",
+    "sunMode": "UNKNOWN_OR_PROTECTED",
+    "sunVerification": "BACKEND_REQUIRED",
+    "scanNumber": "4",
+    "esp32Ip": "OFFLINE_MODE",
+    "timestamp": "37427",
+    "transport": "SERIAL_ONLY"
+  }
+}
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #5     🔄 RE-SCAN                ║
+║ UID:        04757C6A421890             ║
+║ UID Length: 7  bytes                    ║
+╚════════════════════════════════════════╝
+🔎 Detection Path: HEURISTIC_PAGE4_XX83_00 -> NTAG424
+⚡ Handler: NTAG424 (TYPE 4 / SUN)...
+
+📦 Local Feature Report (No Backend):
+{
+  "uid": "04757C6A421890",
+  "type": "NTAG424",
+  "name": "ESP32 Auto-Scan #5",
+  "metadata": {
+    "protocol": "ISO_DEP",
+    "tagFamily": "NTAG424",
+    "featureSet": "SUN,CMAC,COUNTER,DYNAMIC_LINK",
+    "scanStatus": "NTAG424_READ_PARTIAL",
+    "message": "Detected NTAG424 but cannot read SUN NDEF URL",
+    "ndefDiag": "NDEF_APP_SELECT_FAILED",
+    "sunMode": "UNKNOWN_OR_PROTECTED",
+    "sunVerification": "BACKEND_REQUIRED",
+    "scanNumber": "5",
+    "esp32Ip": "OFFLINE_MODE",
+    "timestamp": "40570",
+    "transport": "SERIAL_ONLY"
+  }
+}
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready

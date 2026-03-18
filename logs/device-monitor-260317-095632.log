@@ -1,0 +1,81 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║   NFC READER - FLASK BACKEND v1        ║
+║          SPI MODE - UPDATED            ║
+╚════════════════════════════════════════╝
+✅ PN532: v50.1
+✅ PN532 Ready
+🧪 Offline Mode: SUN/CMAC/Counter/Link (no backend)
+
+⌨️  Commands:
+  h : help
+  p : print safety profile
+  1 : set profile DEV
+  2 : set profile STAGING
+  3 : set profile PROD
+  t : run SUN parser self-test
+  a : arm dangerous ops for 30s (simulated only)
+  x : execute dangerous op dry-run
+
+🔐 Safety Profile: DEV
+🔒 Dangerous Ops Armed: NO
+   - Key change: BLOCKED in firmware test mode
+   - Permanent lock: BLOCKED in firmware test mode
+   - NDEF read / SUN parse: ENABLED
+
+🧪 SUN Parser Self-Test:
+{
+  "sunHasPICCData": "true",
+  "sunHasCMAC": "true",
+  "sunHasCounter": "true",
+  "sunPICCData": "A1B2C3D4E5F6A7B8",
+  "sunCMAC": "1122334455667788",
+  "sunCounter": "0000002A",
+  "sunCmacValidation": "VERIFY_WITH_SHARED_KEY",
+  "sunVerifyUrl": "http://ntag.local/verify?uid=DEMO_UID&picc_data=A1B2C3D4E5F6A7B8&cmac=1122334455667788&ctr=0000002A&src=esp32",
+  "dynamicLink": "https://ntag.local/scan?uid=DEMO_UID&cmac=1122334455667788&ctr=0000002A",
+  "sampleSunUrl": "https://demo.local/s?picc_data=A1B2C3D4E5F6A7B8&cmac=1122334455667788&ctr=0000002A",
+  "selfTest": "SUN_URL_PARSER"
+}
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║         📡 CARD DETECTED               ║
+╠════════════════════════════════════════╣
+║ Scan #1     🆕 NEW                ║
+║ UID:        42387006                   ║
+║ UID Length: 4  bytes                    ║
+╚════════════════════════════════════════╝
+⚡ Handler: MIFARE CLASSIC...
+🔑 Auth KeyA: OK
+📖 Block 4: 0324D1012055033137322E32382E3136
+
+📦 Local Feature Report (No Backend):
+{
+  "uid": "42387006",
+  "type": "MIFARE_CLASSIC",
+  "name": "ESP32 Auto-Scan #1",
+  "metadata": {
+    "readData": "0324D1012055033137322E32382E3136",
+    "scanStatus": "READ_SUCCESS",
+    "message": "Existing Asset Found",
+    "scanNumber": "1",
+    "esp32Ip": "OFFLINE_MODE",
+    "timestamp": "1300",
+    "transport": "SERIAL_ONLY",
+    "profile": "DEV",
+    "dangerousOpsArmed": "false"
+  }
+}
+════════════════════════════════════════
+
+ℹ️  Card removed - Ready
