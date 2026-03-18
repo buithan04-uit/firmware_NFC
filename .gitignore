@@ -6,3 +6,5 @@
 
 # Local credential/export files
 tool-scan-*.json
+scan_deep.py
+test.py
