@@ -1,0 +1,131 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+PN532
+Firmware: 1.6
+WiFi connecting: C
+....[0;33m[  2655][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+WiFi OK: 192.168.137.15
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+Register failed HTTP 404
+{
+  "code": "NOT_FOUND",
+  "message": "The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.",
+  "requestId": "6bd517f7-c253-4471-a1d8-b5c48eb920fb",
+  "status": 404
+}
+
+API sync failed, fallback local test values are used.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E7 02 BA 1B 19 7F AB 21 C6 52 A4 58 71 20 AB F0 06 97 27 47 21 D1 B5 E5 F5 15 4F FB DC 72 D4 D6 00  @.��.. �.�..�!�R�Xq ��.�'G!ѵ��.O��r��.
+Received: 00 00 FF 25 DB D5 41 00 A6 DC 74 16 6D C1 FC 55 97 48 E9 C0 F2 3F 3A 4D 02 C1 9C 88 E9 04 9A E3 4E 69 A3 F5 69 5E EB 04 91 00  ..�%��A.��t.m��U�H���?:M.����.��Ni��i^�.�.
+Detected auth key0 cmd=0x71
+Authenticate key0 for key change
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ❌ FAIL
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+Register failed HTTP 404
+{
+  "code": "NOT_FOUND",
+  "message": "The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.",
+  "requestId": "e26a453c-6263-48e1-a0cf-ce8980e360a9",
+  "status": 404
+}
+
+API sync failed, fallback local test values are used.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 5E B1 60 37 F7 E4 E6 9C 7B CD D1 C8 48 40 35 BC 3C 19 CE E1 C5 5C 88 6A 0E 6B 46 9C C4 97 B5 D1 00  @.��.. ^�`7���{���H@5�<.���\�j.kF�ė��.
+Received: 00 00 FF 25 DB D5 41 00 24 14 93 12 EF 7E 38 EB 63 82 C8 0F FB 6F 64 33 C2 86 41 DB 9F 20 D8 92 DD E2 6A F3 84 99 84 EF 91 00  ..�%��A.$.�.�~8�c��.�od3A۟ ؒ��j󄙄�.
+Detected auth key0 cmd=0x71
+Authenticate key0 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 C1 F2 1B CB 9F 91 02 AE BE FF E8 FC 27 92 8E 0D 6F 18 E7 92 75 16 18 58 11 C9 4C 96 75 0C 55 12 00  @.��.. ��.˟�.�����'��.o.�u..X.�L�u.U..
+Received: 00 00 FF 03 FD D5 41 0B DF 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ❌ FAIL
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+Register failed HTTP 404
+{
+  "code": "NOT_FOUND",
+  "message": "The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.",
+  "requestId": "5fbd395e-63cd-4574-99b6-7eddd4550122",
+  "status": 404
+}
+
+API sync failed, fallback local test values are used.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 38 74 66 77 92 1A 17 C3 3A 02 9B E8 62 D7 71 EB EA B5 93 97 D9 E4 9F FE 1B ED 99 2A 34 92 26 F5 00  @.��.. 8tfw�..�:.��b�q�굓����.�*4�&�.
+Received: 00 00 FF 25 DB D5 41 00 38 E9 0B 38 DA D8 EC AE EC 9D 3A 70 2D A0 96 A9 73 6E C1 75 25 EC 8D B0 F0 2E 7B A1 A4 C6 A2 17 91 00  ..�%��A.8�.8����:p-���sn�u%썰�.{��Ƣ.�.
+Detected auth key0 cmd=0x71
+Authenticate key0 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E2 CB D9 6B 8D AE BA 57 20 0D 98 64 02 F2 72 A1 21 1C A8 DB 8F AC 4D 0B EC 26 C2 2E EB 0F 7B A5 00  @.��.. ���k���W .�d.�r�!.�ۏ�M.�&�.�.{�.
+Received: 00 00 FF 03 FD D5 41 0B DF 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ❌ FAIL
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+Register failed HTTP 404
+{
+  "code": "NOT_FOUND",
+  "message": "The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.",
+  "requestId": "1017290e-2213-4017-983b-b0f774b42aff",
+  "status": 404
+}
+
+API sync failed, fallback local test values are used.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 20 28 08 6B 2C 96 F8 FD EE C9 6A 49 AD 8D 2D 4B 59 4B 5F 94 11 CF B3 08 26 C9 93 F2 01 AA A8 75 00  @.��..  (.k,�����jI��-KYK_�.ϳ.&ɓ�.��u.
+Received: 00 00 FF 25 DB D5 41 00 D3 2B BE 5B 99 D2 90 AF 2C 99 E8 23 AF 79 DC 93 7A 48 66 96 CD 55 40 2D 5C 4B 28 4B 06 29 9A 18 91 00  ..�%��A.�+�[�Ґ�,��#�yܓzHf��U@-\K(K.)�.�.
+Detected auth key0 cmd=0x71
+Authenticate key0 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 61 73 39 E8 83 18 66 C8 C5 B4 CC DD 89 65 2A D9 7D 55 46 77 89 AA 56 B5 13 1E C7 E5 12 29 A4 74 00  @.��.. as9�.f�Ŵ�݉e*�}UFw��V�..��.)�t.
+Received: 00 00 FF 03 FD D5 41 0B DF 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ❌ FAIL
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================

@@ -1,0 +1,398 @@
+0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+WiFi configured: YES
+API base configured: YES
+API key configured: YES
+PN532
+Firmware: 1.6
+WiFi connecting: C
+.
+WiFi OK: 192.168.137.124
+Tap NTAG424 to start...
+Tag is not NTAG424.
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+API sync OK: loaded 4 keys.
+
+Current target keys in use (source: API)
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 23 09 01 BF 73 A8 98 28 99 8F CF EF 0A 74 01 C5 E9 0A 5C 21 BD 15 CE 1C 20 45 D2 BD B3 1F 9C 7C 00  @.��.. #..�s��(����.t.��.\!�.�. Eҽ�.�|.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 CE 5E D2 9B 6E E7 78 07 32 A4 80 6F C2 11 B9 D3 8F 93 02 DC E5 62 32 02 61 A0 D4 6B DE 12 F9 7A 00  @.��.. �^қn�x.2��o�.�ӏ�.��b2.a��k�.�z.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E0 1F 2A 55 BD 0E AD 80 F1 9F C8 CE D8 86 D1 CC B2 4A 15 9D 57 00 9D A8 8D 56 24 CB 02 91 6F 70 00  @.��.. �.*U�.�����؆�̲J.�W.���V$�.�op.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 A1 BA D1 FA C6 B8 EF 88 55 56 41 BE 6E 05 64 BB 85 E8 2C C6 F1 9C 10 AB E0 5B 5A C7 38 24 FC 0E 00  @.��.. ����Ƹ�UVA�n.d���,��.��[Z�8$�..
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D0 EB 4E 6A F3 98 A0 45 0F E6 1E 20 32 80 AF EB EE 01 FF 38 A2 F8 F1 F3 26 DA D5 C1 50 65 13 44 00  @.��.. ��Nj�E.�. 2����.�8����&���Pe.D.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 AA 82 AA 1E E6 28 EA 2D F1 1C 00 F1 58 C2 55 40 D6 05 23 DE C0 D4 ED 1F F3 DF BA 0B 4E E7 3E 20 00  @.��.. ���.�(�-�..�X�U@�.#����.�ߺ.N�> .
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 7A 48 03 56 02 8C BF D4 91 9C E1 5E BB 0B A3 89 01 1C 21 71 9E 26 2F F9 05 2F 5C DA 1C 31 29 EB 00  @.��.. zH.V.��ԑ��^�.��..!q�&/�./\�.1)�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 08 E3 8F 86 8B 3A 6E 60 46 BB 05 67 9F 37 03 6A 8F 9D 83 20 C0 50 EF A7 2C 3A C4 FC E8 78 AE 94 00  @.��.. .㏆�:n`F�.g�7.j��� �P�,:���x��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 32 31 33 65 E9 8E 9A 8B 8F 7F 79 AA 73 4F 16 81 BF 03 74 AE 76 ED 6F 5A 6A E5 EE 9C 7F 3F EC C9 00  @.��.. 213e鎚��y�sO.��.t�v�oZj��?��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 FB 18 69 F3 05 18 0A D5 7B D7 A8 9E FB 0F 6B 87 86 BB B4 18 F1 9D EE B1 61 80 F6 89 B4 1B B3 48 00  @.��.. �.i�...�{ר��.k����.��a����.�H.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 EA EF D2 4A BF 9C 57 A2 C2 4D 8E D2 70 E4 20 65 C8 7B DA 11 DE 09 3F 03 16 33 9F 83 75 5A 50 1A 00  @.��.. ���J��W��M��p� e�{�.�.?..3��uZP..
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Preferred NEW keyset failed. Try alternate keyset...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E3 00 BC 43 71 90 AE 09 0A E9 78 58 53 A5 53 BD 81 67 1B 87 8F 36 B5 73 68 72 36 08 08 A5 D7 8D 00  @.��.. �.�Cq��..�xXS�S��g.��6�shr6..�׍.
+Received: 00 00 FF 25 DB D5 41 00 49 48 98 75 77 35 8C 82 D5 86 2C B2 70 3D 62 61 93 B3 A2 E6 50 83 29 84 45 B2 54 A1 F2 95 63 D6 91 00  ..�%��A.IH�uw5��Ն,�p=ba����P�)�E�T��c֑.
+Detected auth key0 cmd=0x71 (round 1)
+Switched to OLD keyset.
+Authenticate key0 for read NDEF write access
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 02 0A A2 3D 1B 0F 84 71 63 8D 97 6F 3E 32 E3 F5 6A 20 14 EE 6C E5 C3 84 76 5C B7 71 14 3F 9C 0F 00  @.��.. ..�=..�qc��o>2��j .�l�Äv\�q.?�..
+Received: 00 00 FF 25 DB D5 41 00 1F 16 FE DC 60 06 DB 91 C3 9F 7B A6 5B C2 D6 9C BB D7 7B C5 38 F6 08 5B 33 06 6F 8A 5D 12 25 49 91 00  ..�%��A...��`.ۑß{�[�֜��{�8�.[3.o�].%I�.
+Authenticate OK with cmd 0x71 (round 1)
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 71 36 5E D7 4D AD 82 D6 00  ��....q6^�M���.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 B7 04 0A CC CB A5 31 B8 91 00  ..�#��A..@��...���F..Y..e..e..�..�˥1��.
+Response CMAC ok! (picc == pcd)
+NDEF write policy from card: FREE (W=0xE), skip auth.
+NDEF update auth skipped by runtime access policy.
+Writing NDEF bytes: 117
+cmd_counter: 1
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 2
+PCD->PICC:00 A4 00 00 02 E1 04 00  .�...�..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 3
+PCD->PICC:00 D6 84 00 02 00 00  .ք....
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 4
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 5
+PCD->PICC:00 A4 00 00 02 E1 04 00  .�...�..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 6
+PCD->PICC:00 D6 84 02 30 D1 01 6F 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D  .ք.0�.oU.https://unuseable-brysen-kittenishly.ngrok-
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 7
+PCD->PICC:00 D6 84 32 30 66 72 65 65 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72 3D 30 30 30 30 30 30 26 63 6D  .ք20free.dev/verify?uid=00000000000000&ctr=000000&cm
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 8
+PCD->PICC:00 D6 84 62 13 61 63 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .քb.ac=0000000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 9
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 10
+PCD->PICC:00 A4 00 00 02 E1 04 00  .�...�..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 11
+PCD->PICC:00 D6 84 00 02 00 73  .ք...s
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 12
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 13
+PCD->PICC:00 A4 00 00 02 E1 04 00  .�...�..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 14
+PCD->PICC:00 B0 00 00 00 02  .�....
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 67 00  ..�.��A.g.
+ISOReadBinary failed SW=67 00
+Failed to read back NLEN for verification.
+Continue without strict readback verify.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 24 F8 AB C6 30 27 74 A8 BD C3 C6 5B 12 B9 D7 4A 18 97 DC 0E 8D 47 F8 1E A8 1F 40 8E 76 2A 88 64 00  @.��.. $���0't����[.��J.��.�G�.�.@�v*�d.
+Received: 00 00 FF 25 DB D5 41 00 4F 93 90 38 6C 85 0E 7D 01 DF DD 45 70 F6 12 15 1D 7F 2E 66 23 9A 3E 4E BA 5B 30 CA 2A E3 52 3A 91 00  ..�%��A.O��8l�.}.��Ep�....f#�>N�[0�*�R:�.
+Authenticate OK with cmd 0x71 (round 1)
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 41 75 9C 8C 74 84 DD AD 00  ��....Au��t�ݭ.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 49 B0 61 23 D2 F9 05 16 91 00  ..�#��A..@��...���F..Y..e..e..I�a#��..�.
+Response CMAC ok! (picc == pcd)
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 C1 44 5A 8D F4 06 39 3F 00  ��....�DZ��.9?.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 C5 10 2E 02 9C 9D 5A DE 91 00  ..�#��A..@��...���F..Y..e..e..�...��Zޑ.
+Response CMAC ok! (picc == pcd)
+Before ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 C5 10 2E 02 9C 9D 5A DE 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Trying ChangeFileSettings variant: spec 2B F1E1 UID+CTR+CMAC (MACInput=MACOffset) + FULL
+FileSettings SDM: 40 E0 EE C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00
+cmd_counter: 2
+PCD->PICC:90 5F 00 00 29 02 84 AC D9 39 D2 83 26 03 4F 2D 86 1F F6 5C D0 29 B2 8A 08 B1 72 A3 98 FF C1 EA B3 8C 62 55 E7 7E 31 3B 60 B6 1E E7 E9 A3 00  �_..).���9҃&.O-�.�\�)��.�r����곌bU�~1;`�.��.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 66 46 29 71 1D 2F 40 A3 91 00  ..�.��A.fF)q./@��.
+Response CMAC ok! (picc == pcd)
+ChangeFileSettings response len: 2
+Authenticate key0 for verify GetFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 2B F9 B7 59 09 A5 69 2F 27 12 48 12 9D C7 09 82 84 D0 10 5F F6 1C 44 E9 51 3B 80 F2 27 B1 A8 69 00  @.��.. +��Y.�i/'.H.��.���._�.D�Q;��'��i.
+Received: 00 00 FF 25 DB D5 41 00 87 A9 C6 D3 01 42 D9 47 9C B4 03 66 47 48 64 73 50 53 DF 67 A8 4E 97 84 72 D6 2D 61 40 63 EF 25 91 00  ..�%��A.����.B�G��.fGHdsPS�g�N��r�-a@c�%�.
+Authenticate OK with cmd 0x71 (round 1)
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 84 4E 68 07 61 AF 22 DB 00  ��....�Nh.a�"�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 0A F1 BE FC BF A7 3F 98 91 00  ..�#��A..@��...���F..Y..e..e...����?��.
+Response CMAC ok! (picc == pcd)
+Verify GetFileSettings len: 32
+Verify GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 0A F1 BE FC BF A7 3F 98 91 00
+Parsed verify fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 30 A7 81 8A E0 FE 88 1B 00  ��....0������..
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 E0 24 45 3A 8A E6 6E 81 91 00  ..�#��A..@��...���F..Y..e..e..�$E:��n��.
+Response CMAC ok! (picc == pcd)
+After ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 E0 24 45 3A 8A E6 6E 81 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Enable SDM OK.
+API backup OK.
+Provision flow done. Remove and tap again for a new run.
+
+=========== PROVISION SUMMARY ===========
+  WIFI: [PASS]
+  API FETCH: [PASS]
+  KEY CHANGE: [SKIP]
+  NDEF WRITE: [PASS]
+  SDM CONFIG: [PASS]
+  API BACKUP: [PASS]
+  RESULT: SUCCESS
+=========================================
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+API sync OK: loaded 4 keys.
+
+Current target keys in use (source: API)
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 6E 7A C2 0E CC 3F 20 17 06 F4 BF B3 11 21 51 A4 7D 1B D5 EB F1 65 E8 A9 2A A8 63 6C 03 64 A3 E7 00  @.��.. nz�.�? ..���.!Q�}.���e�*�cl.d��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Preferred NEW keyset failed. Try alternate keyset...
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Both NEW and OLD keysets failed auto-detect.
+Authenticate key0 for read NDEF write access
+Auth transient fail, retry round 2
+Auth transient fail, retry round 3
+Authenticate failed.
+Authenticate failed.
+Cannot read NDEF write access. Use configured key policy.
+Authenticate key3 for NDEF update
+Auth transient fail, retry round 2
+Auth transient fail, retry round 3
+Authenticate failed.
+Authenticate failed.
+NDEF auth failed. Try unauthenticated write fallback...
+Writing NDEF bytes: 117
+cmd_counter: 2
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+ISOSelectFileByDFN failed.
+Cannot select NDEF file before ISOUpdateBinary.
+Failed to clear NLEN before NDEF update.
+Trying payload-only fallback (offset 2) because NLEN write is blocked.
+cmd_counter: 2
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+ISOSelectFileByDFN failed.
+Cannot select NDEF file before ISOReadBinary.
+Cannot read current NLEN for payload-only fallback.
+Write dynamic URL failed.
+
+=========== PROVISION SUMMARY ===========
+  WIFI: [PASS]
+  API FETCH: [PASS]
+  KEY CHANGE: [SKIP]
+  NDEF WRITE: [FAIL]
+  SDM CONFIG: [SKIP]
+  API BACKUP: [SKIP]
+  RESULT: FAILED (NDEF write)
+=========================================
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+API sync OK: loaded 4 keys.
+
+Current target keys in use (source: API)
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D3 82 7E C0 3A 30 65 79 35 5B 37 FE 9F 54 78 8F 38 8A 63 D0 C2 36 9C E9 6F 6D 1E 1F 62 90 76 A8 00  @.��.. ӂ~�:0ey5[7��Tx�8�c��6��om..b�v�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 DD A6 4E 3A 3D CF 30 53 99 CC 93 B4 73 D3 2D C1 72 99 54 F0 61 A4 48 19 7F EB 26 51 68 F0 92 C8 00  @.��.. ݦN:=�0S�̓�s�-�r�T�a�H.�&Qh��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 81 94 BF 6F D7 6D 5D B1 AE 28 77 3A 8C 14 B3 9A F2 A9 D0 EF 1A 88 AE 21 6D 0E FD 9B F1 62 B2 E3 00  @.��.. ���o�m]��(w:�.�����.��!m.���b��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 CC BD E0 57 48 F4 23 B7 02 93 82 25 5F 92 B7 ED 49 E2 EC 39 4F 30 C4 34 B1 40 24 95 1A E3 CA B7 00  @.��.. ̽�WH�#�.��%_���I��9O0�4�@$�.�ʷ.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 33 ED 59 C8 F7 EE FF 6C 84 14 58 76 6E 44 42 4B 99 D1 AC DA 16 87 D6 06 D3 06 2E 74 C9 ED 52 33 00  @.��.. 3�Y����l�.XvnDBK�Ѭ�.��.�..t��R3.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 DC 33 4F EF 00 B0 E3 E2 31 1B 89 E4 AC E1 4E 51 0D D1 DF 7A F9 88 93 34 5D F6 10 52 21 DB FD 94 00  @.��.. �3O�.���1.���NQ.��z���4]�.R!���.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 C6 60 68 2C 00 EA 93 B3 1E 5D 24 F2 C3 D1 08 FB 30 77 4F 4A B6 1C 37 E9 7D 81 7C D9 FF 28 FE D1 00  @.��.. �`h,.ꓳ.]$���.�0wOJ�.7�}�|��(��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 61 B1 8F 54 5D 0B 2A 8E 0C 0F 18 90 52 C7 2C 03 C4 D4 96 01 9B 8B DB 2C E6 94 91 0A E2 94 E0 47 00  @.��.. a��T].*�...�R�,.�Ԗ.���,攑.��G.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 AB F8 9A 00 01 58 15 6C DE 6D 32 70 F4 25 A9 98 DA 19 AE D8 CD 1F B3 02 7C 04 54 D1 7D 90 37 51 00  @.��.. ���..X.l�m2p�%���.���.�.|.T�}�7Q.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 B6 14 D1 0D 73 4B D4 1E C8 F6 03 23 DB 67 21 B2 40 92 95 47 44 9A 53 A2 89 43 39 98 9E 92 00 49 00  @.��.. �.�.sK�.��.#�g!�@��GD�S��C9���.I.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D1 B3 4E CE 0A 3D F9 DA EA E5 ED F5 84 CD 83 BC 84 9E B4 D6 FF 76 8B F0 63 86 65 89 18 88 4F 5F 00  @.��.. ѳN�.=�������̓������v��c�e�.�O_.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 F4 04 B8 13 BC 30 A2 12 76 71 73 8E 9D 82 FA 35 0A 90 33 91 79 C3 7B C0 46 8A 69 D0 E6 EE 89 A4 00  @.��.. �.�.�0�.vqs����5.�3�y�{�F�i��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Preferred NEW keyset failed. Try alternate keyset...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 82 6F DA A3 72 7F 59 A6 A9 88 8C 12 C0 27 07 FE BD 98 04 5E 26 44 B4 B9 F9 CC AB 60 C8 9B A3 C9 00  @.��.. �oڣrY����.�'.���.^&D���̫`ț��.
+Received: 00 00 FF 25 DB D5 41 00 D6 E3 20 C2 11 12 7B 9C 80 56 B0 EB AA BA 68 3C 5B 77 B4 99 EC E6 6A 9B 35 F7 E3 2F 43 40 B3 39 91 00  ..�%��A.�� �..{��V�몺h<[w����j�5��/C@�9�.
+Detected auth key0 cmd=0x71 (round 1)
+Switched to OLD keyset.
+Authenticate key0 for read NDEF write access
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 6B 11 DD 7F 0F 1B 6B FB 4A EB D6 BD 19 A5 43 85 11 C4 43 1A 10 70 28 98 5D AB 6F D3 56 D3 0D D8 00  @.��.. k.�..k�J�ֽ.�C�.�C..p(�]�o�V�.�.
+Received: 00 00 FF 25 DB D5 41 00 B4 42 09 E6 E0 18 52 09 61 B1 E5 A7 38 A1 29 34 90 F8 4D 12 94 B1 9C 2B 8B 79 64 B2 FA DC BE C9 91 00  ..�%��A.�B.��.R.a��8�)4��M.���+�yd��ܾɑ.
+Authenticate OK with cmd 0x71 (round 1)
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 8C BB 24 DB 2A 9A E5 57 00  ��....��$�*��W.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 A0 D3 05 B8 FC E0 C1 12 91 00  ..�#��A..@��...���F..Y..e..e..��.����.�.
+Response CMAC ok! (picc == pcd)
+NDEF write policy from card: FREE (W=0xE), skip auth.
+NDEF update auth skipped by runtime access policy.
+Writing NDEF bytes: 117
+cmd_counter: 1
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 2
+PCD->PICC:00 A4 00 00 02 E1 04 00  .�...�..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 3
+PCD->PICC:00 D6 84 00 02 00 00  .ք....
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 4
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 5
+PCD->PICC:00 A4 00 00 02 E1 04 00  .�...�..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 6
+PCD->PICC:00 D6 84 02 30 D1 01 6F 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D  .ք.0�.oU.https://unuseable-brysen-kittenishly.ngrok-
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 7
+PCD->PICC:00 D6 84 32 30 66 72 65 65 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72 3D 30 30 30 30 30 30 26 63 6D  .ք20free.dev/verify?uid=00000000000000&ctr=000000&cm
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 8
+PCD->PICC:00 D6 84 62 13 61 63 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .քb.ac=0000000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 9
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 10
+PCD->PICC:00 A4 00 00 02 E1 04 00  .�...�..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 11
+PCD->PICC:00 D6 84 00 02 00 73  .ք...s
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 12
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 13
+PCD->PICC:00 A4 00 00 02 E1 04 00  .�...�..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+cmd_counter: 14
+PCD->PICC:00 B0 00 00 00 02  .�....
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 67 00  ..�.��A.g.
+ISOReadBinary failed SW=67 00
+Failed to read back NLEN for verification.
+Continue without strict readback verify.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 17 4D 78 31 B1 B5 3E 22 6D 62 8C 7F DB FC F7 04 1E 21 F1 D0 F9 E4 95 48 8C 6A 45 D2 12 03 52 45 00  @.��.. .Mx1��>"mb����..!����H�jE�..RE.
+Received: 00 00 FF 25 DB D5 41 00 07 C3 46 6D 27 E6 54 E4 C1 7D 38 1B 8F 73 FC 5D 6B 88 97 C4 BC 57 F8 05 00 8C A8 39 D8 23 23 89 91 00  ..�%��A..�Fm'�T��}8.�s�]k��ļW�..��9�##��.
+Authenticate OK with cmd 0x71 (round 1)
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 69 54 34 CF 01 BC A7 3D 00  ��....iT4�.��=.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 D0 1F E3 7D D6 4D 37 EF 91 00  ..�#��A..@��...���F..Y..e..e..�.�}�M7�.
+Response CMAC ok! (picc == pcd)
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 BE 9F D2 49 2A 47 34 78 00  ��....���I*G4x.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 B8 94 70 28 E1 43 A8 1F 91 00  ..�#��A..@��...���F..Y..e..e..��p(�C�.�.
+Response CMAC ok! (picc == pcd)
+Before ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 B8 94 70 28 E1 43 A8 1F 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Trying ChangeFileSettings variant: spec 2B F1E1 UID+CTR+CMAC (MACInput=MACOffset) + FULL
+FileSettings SDM: 40 E0 EE C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00
+cmd_counter: 2
+PCD->PICC:90 5F 00 00 29 02 1D D2 52 41 D7 01 86 04 B5 E0 88 8B C8 A9 B1 D0 95 F3 2B AD B7 47 B1 1E A3 2B 5D C9 09 CB C6 4D DC BE BF EA F0 75 36 B5 00  �_..)..�RA�.�.����ȩ�Е�+��G�.�+]�.��Mܾ���u6�.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 02 20 B2 70 DE 3F C8 80 91 00  ..�.��A.. �p�?Ȁ�.
+Response CMAC ok! (picc == pcd)
+ChangeFileSettings response len: 2
+Authenticate key0 for verify GetFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 BC EF 84 35 09 75 4A 44 80 9A DB FB BA A6 8A 24 4A C2 C6 17 AA CB CF 49 B1 94 06 5B C2 A5 60 4E 00  @.��.. ��5.uJD�������$J��.���I��.[¥`N.
+Received: 00 00 FF 25 DB D5 41 00 53 3F 56 F0 0E A5 1D 8B FE AC D6 52 8F F3 AD 94 1B 49 C7 07 87 F5 7D 73 12 31 06 F6 B8 BA F2 2F 91 00  ..�%��A.S?V�.�.����R��.I�.��}s.1.����/�.
+Authenticate OK with cmd 0x71 (round 1)
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 75 BA D0 B0 F3 76 E3 04 00  ��....u�а�v�..
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 F2 87 3C 70 E4 71 DA 4D 91 00  ..�#��A..@��...���F..Y..e..e..�<p�q�M�.
+Response CMAC ok! (picc == pcd)
+Verify GetFileSettings len: 32
+Verify GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 F2 87 3C 70 E4 71 DA 4D 91 00
+Parsed verify fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 D8 4F 9D 01 8C E3 89 77 00  ��....�O�.��w.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 90 AD 47 13 71 FC 21 D7 91 00  ..�#��A..@��...���F..Y..e..e..��G.q�!ב.
+Response CMAC ok! (picc == pcd)
+After ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 90 AD 47 13 71 FC 21 D7 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Enable SDM OK.
+API backup OK.
+Provision flow done. Remove and tap again for a new run.
+
+=========== PROVISION SUMMARY ===========
+  WIFI: [PASS]
+  API FETCH: [PASS]
+  KEY CHANGE: [SKIP]
+  NDEF WRITE: [PASS]
+  SDM CONFIG: [PASS]
+  API BACKUP: [PASS]
+  RESULT: SUCCESS
+=========================================

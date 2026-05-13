@@ -1,0 +1,160 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== NTAG424 PROVISIONING (BẢN FINAL V5 - CHUẨN) ===
+>>> ĐẶT THẺ NTAG424 LÊN PN532 CHỜ CẤU HÌNH <<<
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+📶 WiFi connecting: C
+....[0;33m[ 10880][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[ 13312][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..[0;33m[ 14341][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 2 - AUTH_EXPIRE[0m
+.....[0;33m[ 16772][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+....
+📶 WiFi connecting: C
+..
+✅ WiFi OK: 192.168.137.55
+✅ Lấy URL từ API thành công.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ❌ FAIL
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+✅ Lấy URL từ API thành công.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+✅ Lấy URL từ API thành công.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 B3 D4 A7 9B 80 F5 A1 A2 2E A9 E2 6A C1 7C B6 73 11 48 07 6C F7 A2 02 B4 57 B4 52 AC E9 17 64 04 00  @.��.. �ԧ�����.��j�|�s.H.l��.�W�R��.d..
+Received: 00 00 FF 25 DB D5 41 00 95 07 2A 3D 48 01 E7 AD 12 4A D5 28 D7 84 3D C9 91 2F 7E F9 A4 72 8A 96 3C AA 57 2F 7C 8E 35 E0 91 00  ..�%��A.�.*=H.�.J�(ׄ=ɑ/~��r��<�W/|�5��.
+ - Xóa SDM cũ để ghi đè sạch sẽ...
+cmd_counter: 0
+PCD->PICC:90 5F 00 00 19 02 1B 7F E9 BA 29 83 57 4C A6 32 D7 19 57 66 5A D2 45 3C 74 C2 70 C9 D6 85 00  �_.....�)�WL�2�.WfZ�E<t�p�օ.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 2E CA 67 96 AD D7 3D 26 91 00  ..�.��A..�g���=&�.
+Response CMAC ok! (picc == pcd)
+ - Đang xác thực lại để ghi NDEF...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 4C 61 DC D5 18 4A 2F 13 31 D6 36 6E CA 67 BA A6 7B 27 A6 7A C0 24 45 93 C4 0E 0B A6 9D DB 3F 40 00  @.��.. La��.J/.1�6n�g��{'�z�$E��..���?@.
+Received: 00 00 FF 25 DB D5 41 00 16 E8 D9 ED 72 76 DA CE E1 81 A1 92 E7 26 AF FF 74 7C B5 64 81 5C 46 63 6F 95 B2 4C 42 6D A9 51 91 00  ..�%��A..���rv��ၡ��&��t|�d�\Fco��LBm�Q�.
+ - Đang ghi NDEF (117 bytes) bằng ISOUpdateBinary...
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 73 D1 01 6F 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D 66 72 65 65  .ք.6.s�.oU.https://unuseable-brysen-kittenishly.ngrok-free
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 36 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30  .ք66.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+108: 108
+cmd_counter: 2
+PCD->PICC:00 D6 84 6C 09 30 30 30 30 30 30 30 30 30  .քl.000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+✅ Ghi đè URL thành công.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 C3 89 CF 8F 9B 52 53 78 6C B3 49 CA 20 EB 29 44 FE 04 C4 CC BE 8D CB A2 F2 5E 3F 31 BA 6C 80 55 00  @.��.. ÉϏ�RSxl�I� �)D�.�̾�ˢ�^?1�l�U.
+Received: 00 00 FF 25 DB D5 41 00 E9 0A 57 6B 6B B5 4F 17 44 8A 0C F5 AC BA DD DB 2F 4C BB EB F3 FF D7 D1 79 4E 02 54 E8 B5 8C 0D 91 00  ..�%��A.�.Wkk�O.D�.�����/L������yN.T赌.�.
+cmd_counter: 0
+PCD->PICC:90 5F 00 00 29 02 98 E6 C2 66 EC 98 33 B2 15 AD EE E9 E6 35 1C 43 FA 75 6C FC 81 C6 38 DF 25 01 EE FD 59 6C 7B 68 46 4C 95 A0 D9 39 54 B3 00  �_..).���f�3�.����5.C�ul���8�%.��Yl{hFL���9T�.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 DE 43 43 E8 3B F7 B3 24 91 00  ..�.��A.�CC�;��$�.
+Response CMAC ok! (picc == pcd)
+✅ Bật SDM Mirroring thành công.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ✅ PASS
+  SDM CONFIG : ✅ PASS
+============================================
+🎉 XONG! THÁO THẺ RA VÀ QUÉT TRÊN ĐIỆN THOẠI.
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+✅ Lấy URL từ API thành công.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 60 22 4F 18 CC 52 A0 1E 8D 36 AB CC C1 4E DE AF 3D 64 AF 7F F4 E1 A0 0C D9 C5 3E 1F 5D 8F FD A5 00  @.��.. `"O.�R�.�6���Nޯ=d���.��>.]���.
+Received: 00 00 FF 25 DB D5 41 00 6B FF 73 62 B1 11 4F 69 C0 0E 1A ED B8 A3 ED 3C 1C 6C FE 9D 3F 79 E2 E5 D5 42 2F F9 E1 30 DF 00 91 00  ..�%��A.k�sb�.Oi�..����<.l��?y���B/��0�.�.
+ - Xóa SDM cũ để ghi đè sạch sẽ...
+cmd_counter: 0
+PCD->PICC:90 5F 00 00 19 02 D3 A8 24 4A 0B 60 FA 4F EC E0 66 EB B7 B7 C1 F4 0A 4C 58 AF 01 26 04 57 00  �_....Ө$J.`�O��f뷷��.LX�.&.W.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 7A EE 5F 73 3C FF 5A AF 91 00  ..�.��A.z�_s<�Z��.
+Response CMAC ok! (picc == pcd)
+ - Đang xác thực lại để ghi NDEF...
+❌ Lỗi: Xác thực lại thất bại.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+✅ Lấy URL từ API thành công.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D2 77 F9 6F 44 BD 02 F6 BC B2 E8 16 2F 38 CA 79 E0 F3 03 F7 3D CF EC 81 47 D5 0A 0B 4F B2 7D 7B 00  @.��.. �w�oD�.����./8�y��.�=��G�..O�}{.
+Received: 00 00 FF 25 DB D5 41 00 80 D8 ED DB B0 0C CF 64 9E 56 2A F7 25 37 E4 72 20 F0 20 3F 94 5C 7E 00 0A 9B A0 9B 05 C6 8C B7 91 00  ..�%��A.���۰.�d�V*�%7�r � ?�\~..���.ƌ��.
+ - Xóa SDM cũ để ghi đè sạch sẽ...
+cmd_counter: 0
+PCD->PICC:90 5F 00 00 19 02 0C F2 3D 47 24 1E F3 39 09 31 2D 53 77 3E 73 AB CD 68 A4 E3 83 54 8C B6 00  �_.....�=G$.�9.1-Sw>s��h��T��.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 12 C6 05 75 E4 1C 6A C7 91 00  ..�.��A..�.u�.jǑ.
+Response CMAC ok! (picc == pcd)
+ - Đang xác thực lại để ghi NDEF...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 3E CA CE 77 36 98 82 4A CA FA C9 D9 C4 EE 1B 70 9F F0 72 36 70 8B 45 0C AA B7 35 D1 74 D7 21 DB 00  @.��.. >��w6��J������.p��r6p�E.��5�t�!�.
+Received: 00 00 FF 25 DB D5 41 00 D4 83 70 0C 29 A7 09 61 16 92 FC 51 B7 FA DB DC 47 95 41 71 C8 EA EF 6B 50 63 70 46 71 A8 18 78 91 00  ..�%��A.ԃp.)�.a.��Q����G�Aq���kPcpFq�.x�.
+ - Đang ghi NDEF (117 bytes) bằng ISOUpdateBinary...
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 73 D1 01 6F 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D 66 72 65 65  .ք.6.s�.oU.https://unuseable-brysen-kittenishly.ngrok-free
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 36 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30  .ք66.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+108: 108
+cmd_counter: 2
+PCD->PICC:00 D6 84 6C 09 30 30 30 30 30 30 30 30 30  .քl.000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+✅ Ghi đè URL thành công.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 1C 59 50 B5 E8 30 98 0F 9D 7C 01 54 32 C0 B7 44 24 12 A4 FC C3 70 BD 84 95 B4 8C E0 99 AA DC FB 00  @.��.. .YP��0�.�|.T2��D$.���p����������.
+Received: 00 00 FF 25 DB D5 41 00 35 CE 8B 1B AD A7 8C 59 BC DA 81 DF 78 FC 77 F1 1A A2 E3 09 12 9F DB E2 DF 66 9C 1F 63 3A 93 B2 91 00  ..�%��A.5΋.���Y�ځ�x�w�.��..����f�.c:���.
+cmd_counter: 0
+PCD->PICC:90 5F 00 00 29 02 49 65 6D F0 DF A6 DF 19 69 24 69 49 32 BC 4B 1C 7D 1C 6E 53 D5 41 31 06 A9 41 BD B9 7A 70 7E ED 3C 1E 0B 87 90 5E 17 E5 00  �_..).Iem�ߦ�.i$iI2�K.}.nS�A1.�A��zp~�<..��^.�.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 16 B3 DC B5 73 18 B4 BA 91 00  ..�.��A..�ܵs.���.
+Response CMAC ok! (picc == pcd)
+✅ Bật SDM Mirroring thành công.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ✅ PASS
+  SDM CONFIG : ✅ PASS
+============================================
+🎉 XONG! THÁO THẺ RA VÀ QUÉT TRÊN ĐIỆN THOẠI.

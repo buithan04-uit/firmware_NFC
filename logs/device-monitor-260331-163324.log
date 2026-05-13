@@ -1,0 +1,150 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== NTAG424 PROVISIONING (BẢN FINAL V4) ===
+>>> ĐẶT THẺ NTAG424 LÊN PN532 CHỜ CẤU HÌNH <<<
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+📶 WiFi connecting: C
+..
+✅ WiFi OK: 192.168.137.55
+✅ Lấy URL từ API thành công.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 0C C5 67 0E B3 70 83 E6 6B 3C AC 5E 51 74 DB 22 8C 37 59 D3 C2 E7 FE 1F 15 BD FD 85 3F 73 E6 5C 00  @.��.. .�g.�p��k<�^Qt�"�7Y����..���?s�\.
+Received: 00 00 FF 25 DB D5 41 00 16 0A E6 79 4D 9D E2 00 5C 8D 20 C7 D4 1D 33 4C EA 74 D3 53 9E 8A F1 FE E3 0B 90 FA 79 4F 1F DA 91 00  ..�%��A...�yM��.\� ��.3L�t�S�����.��yO.ڑ.
+cmd_counter: 0
+PCD->PICC:90 5F 00 00 19 02 31 D6 89 BB 8B B4 0B 6B 0A 48 41 39 A1 38 5D 0B D0 9F 79 2E 88 6F C7 A7 00  �_....1։���.k.HA9�8].Пy.�oǧ.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 BD 45 6A 38 60 70 42 CD 91 00  ..�.��A.�Ej8`pB͑.
+Response CMAC ok! (picc == pcd)
+ - Đang ghi NDEF Native (117 bytes)...
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+✅ Lấy URL từ API thành công.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 DC 91 9E 0A 0F 49 E8 7B BD 86 27 87 5F 4A 6F 99 5A 3C 67 F7 76 E0 50 F7 B4 26 EA 19 71 00 B9 5A 00  @.��.. ܑ�..I�{��'�_Jo�Z<g�v�P��&�.q.�Z.
+Received: 00 00 FF 25 DB D5 41 00 05 4E F2 33 BE 1E CD 33 FB E6 F5 D3 41 F5 FE E6 3A 1F 0B 33 D7 67 28 C2 68 07 3C CD 22 C0 6A D0 91 00  ..�%��A..N�3�.�3����A���:..3�g(�h.<�"�jБ.
+cmd_counter: 0
+PCD->PICC:90 5F 00 00 19 02 98 21 92 54 F1 92 14 B9 6B 87 4C 00 8C F1 44 C4 96 39 B8 B1 FE A3 17 FD 00  �_....�!�T�.�k�L.��DĖ9����.�.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 E3 7C 2A 0C 24 39 0E F5 91 00  ..�.��A.�|*.$9.��.
+Response CMAC ok! (picc == pcd)
+ - Đang ghi NDEF Native (117 bytes)...
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+✅ Lấy URL từ API thành công.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+✅ Lấy URL từ API thành công.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+✅ Lấy URL từ API thành công.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 F4 42 AB 1E 8D EE 80 10 7C A4 74 61 0E D3 A6 4A 87 73 9D C8 CF 61 69 C0 65 F8 A7 8E BA 3F 77 BA 00  @.��.. �B�.��.|�ta.ӦJ�s���ai�e����?w�.
+Received: 00 00 FF 25 DB D5 41 00 39 42 BD DF 5E A5 2B 28 B3 56 AD 6C 9F C8 A9 67 DA 92 3F 68 14 A5 56 8A 71 E9 A9 F1 EB 92 0C AD 91 00  ..�%��A.9B��^�+(�V�l�ȩgڒ?h.�V�q���.��.
+cmd_counter: 0
+PCD->PICC:90 5F 00 00 19 02 49 59 B9 EB 9A 0D 8C FD 6C 5B 89 4E 3C FB 42 45 8A 15 45 B2 11 EC 64 71 00  �_....IY��.��l[�N<�BE�.E�.�dq.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 70 B5 AE 54 E3 45 B1 AB 91 00  ..�.��A.p��T�E���.
+Response CMAC ok! (picc == pcd)
+ - Đang ghi NDEF Native (117 bytes)...
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+✅ Lấy URL từ API thành công.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 45 E9 BC A1 5E 39 0C BD 01 F5 AA F1 08 88 68 53 BD A0 86 14 91 16 AF 3B 5B B3 02 47 4C 93 90 62 00  @.��.. E鼡^9.�.���.�hS���.�.�;[�.GL��b.
+Received: 00 00 FF 25 DB D5 41 00 8B 61 64 37 52 21 44 27 15 67 F9 C6 6E 88 DB C7 38 B7 E1 AC E6 17 4C 82 4C AE 5A F7 D6 F1 F5 BF 91 00  ..�%��A.�ad7R!D'.g��n���8���.L�L�Z������.
+cmd_counter: 0
+PCD->PICC:90 5F 00 00 19 02 91 B8 0C 1D 63 8F 9C F0 CB BB 58 E9 6A 1F 4B E3 CD 84 40 A2 63 DE FA A9 00  �_....��..c���˻X�j.K�̈́@�c���.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 DD F3 54 15 D5 65 5C 30 91 00  ..�.��A.��T.�e\0�.
+Response CMAC ok! (picc == pcd)
+ - Đang ghi NDEF Native (117 bytes)...
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+✅ Lấy URL từ API thành công.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 05 36 83 DF 65 27 14 E2 07 CC A5 07 B8 AF 48 5B FC 0B F0 6C 90 DC 8E E9 F0 A2 74 E1 1B E8 D4 DE 00  @.��.. .6��e'.�.̥.��H[�.�l�܎��t�.���.
+Received: 00 00 FF 25 DB D5 41 00 24 C9 85 40 E3 30 00 93 CC 3A 87 33 F5 4E 03 D8 FE D1 20 FC 7A D6 C9 FF 0A 04 04 FF 74 7A 0D CB 91 00  ..�%��A.$Ʌ@�0.��:�3�N.��� �z���...�tz.ˑ.
+cmd_counter: 0
+PCD->PICC:90 5F 00 00 19 02 E8 DB 21 67 65 5F EB 53 C4 7C 56 7A F9 C6 64 66 51 CF B3 7D 24 88 03 F6 00  �_....��!ge_�S�|Vz��dfQϳ}$�.�.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 67 5E 75 C3 54 2A AB AD 91 00  ..�.��A.g^u�T*���.
+Response CMAC ok! (picc == pcd)
+ - Đang ghi NDEF Native (117 bytes)...
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+✅ Lấy URL từ API thành công.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================

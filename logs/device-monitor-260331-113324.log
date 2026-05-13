@@ -1,0 +1,100 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+WiFi SSID configured: YES
+API base configured: YES
+API key configured: YES
+PN532
+Firmware: 1.6
+📶 WiFi connecting: C
+.
+✅ WiFi OK: 192.168.137.199
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 A3 0C 1A FD 8E 39 B7 D0 F2 9E 12 9E B1 C3 C1 C5 80 1F 5E 31 CB 47 4C BA 36 11 CB C6 DB 19 24 74 00  @.��.. �..��9���.����ŀ.^1�GL�6.���.$t.
+Received: 00 00 FF 25 DB D5 41 00 4F 81 C9 DE BC 2A 95 FB AD EC 42 3A D1 BB 4A 28 F4 15 33 BA CA 5B 1C 8A 2A 43 61 A1 DD 8A 8B 8D 91 00  ..�%��A.O��޼*����B:ѻJ(�.3��[.�*Ca�݊���.
+Detected auth key0 cmd=0x71
+Authenticate key0 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 53 60 7C 51 F9 1A C9 2A FA BF 71 94 04 BC 42 BC 37 F7 C5 44 41 1A FA 6F 8E D3 49 1E D4 1B 40 B6 00  @.��.. S`|Q�.�*��q�.�B�7��DA.�o��I.�.@�.
+Received: 00 00 FF 25 DB D5 41 00 E0 D1 44 17 DC B4 54 F5 3C 87 D6 F8 95 C9 A4 C8 9A 03 6C 15 BB E8 AF B9 5D 94 1E 73 5A 19 17 DD 91 00  ..�%��A.��D.ܴT�<����ɤȚ.l.�诹]�.sZ..ݑ.
+Authenticate OK with cmd 0x71
+Writing NDEF bytes: 117
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 73 D1 01 6F 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D 66 72 65 65  .ք.6.s�.oU.https://unuseable-brysen-kittenishly.ngrok-free
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 36 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30  .ք66.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+108: 108
+cmd_counter: 2
+PCD->PICC:00 D6 84 6C 09 30 30 30 30 30 30 30 30 30  .քl.000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ✅ PASS
+  SDM CONFIG: ❌ FAIL
+  RESULT: ❌ FAILED (auth for SDM)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for NDEF write)
+============================================

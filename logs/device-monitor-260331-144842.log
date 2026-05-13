@@ -1,0 +1,507 @@
+v:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+WiFi SSID configured: YES
+API base configured: YES
+API key configured: YES
+PN532
+Firmware: 1.6
+📶 WiFi connecting: C
+....[0;33m[  2670][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5103][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  7535][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  9966][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.
+❌ WiFi failed.
+Tap NTAG424 to start...
+[0;33m[ 12398][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+WiFi SSID configured: YES
+API base configured: YES
+API key configured: YES
+PN532
+Firmware: 1.6
+📶 WiFi connecting: C
+.
+✅ WiFi OK: 192.168.137.55
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 52 21 28 F6 7F C7 3E 67 B7 5B 01 97 CA B8 A4 D0 D5 AE D2 51 73 AF 4D 00 D5 E7 B3 65 FB A6 2C 72 00  @.��.. R!(��>g�[.�ʸ��ծ�Qs�M.��e��,r.
+Received: 00 00 FF 25 DB D5 41 00 41 A4 D4 81 3A 53 24 97 49 55 23 2E FF A0 F4 9B 4B 3F 13 DF D4 CA 27 BE AB 44 88 C8 C2 43 55 9C 91 00  ..�%��A.A�ԁ:S$�IU#.����K?.���'��D���CU��.
+Detected auth key1 cmd=0x71
+Authenticate key0 for key change
+Authenticate failed.
+Fallback authenticate key1 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 74 CB 41 01 7D 12 A1 36 67 33 7B 36 04 39 D0 C3 91 E2 91 25 0E E5 C4 A6 0B 16 7B 0B 7C 5B E7 E7 00  @.��.. t�A.}.�6g3{6.9�Ñ�%.�Ħ..{.|[��.
+Received: 00 00 FF 25 DB D5 41 00 BB FB AF 02 53 04 25 94 60 AA 6F 21 D1 9E 86 60 98 C7 C4 77 A9 46 6E 60 F5 7E 22 F8 E2 4C 3D 5E 91 00  ..�%��A.���.S.%�`�o!ў�`���w�Fn`�~"��L=^�.
+Fallback authenticate OK.
+🔐 Changing keys (OLD -> NEW from API/manual)...
+C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC  �;'5O.�ZN�.�ٓ��
+9CD96B87
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 DF 19 05 17 E1 08 F9 5B A8 F3 32 A1 FB DB CE 60 81 0B 0C 21 E3 B0 87 72 E6 5F EF 62 81 C3 10 B3 BD 7F 68 4A 19 41 A5 9A 00  ��..).�...�.�[��2����`�..!㰇r�_�b��.��hJ.A��.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72  �.���K�K?o0��..r
+32E42BE5
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 55 10 73 4C CB F4 88 C0 EE E8 4C 65 3A E1 E8 98 B6 31 F1 3B B1 71 79 B9 6A 42 31 B0 70 97 78 46 D9 EF FD 8E 85 C4 AD 62 00  ��..).U.sL�����Le:�蘶1�;�qy�jB1�p�xF�����ĭb.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88  ��j�L�$�O�0�(���
+5404E3BB
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 DC 1F F0 AC BB 2A 50 D2 CE 6A A3 E2 4A FE 3A 07 72 63 CC 64 1A 60 0F 05 44 6D 7B D5 68 D7 CE 22 EF 22 80 14 B1 3C F6 50 00  ��..).�.�*P��j��J�:.rc�d.`..Dm{�h��"�"�.�<�P.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A  .&9.�d��.a#�8�[.
+F9C62617
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 F2 DD E0 83 1B 6B 12 81 2F 08 5B 40 10 72 0E C1 32 CB 37 F2 74 F1 16 A8 84 7C 48 12 38 9B 03 46 D7 31 46 4D 2F 94 FA 1D 00  ��..).����.k.�/.[@.r.�2�7�t�.��|H.8�.F�1FM/��..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+ChangeKey sequence failed.
+Stop due to key change error.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (ChangeKey)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 BF AE 5B 36 CE E4 7C 63 7E E6 B8 31 A3 4D 5C A0 69 69 90 0C AE 40 6B D8 E4 1C 37 36 C6 27 27 10 00  @.��.. ��[6��|c~�1�M\�ii�.�@k��.76�''..
+Received: 00 00 FF 25 DB D5 41 00 36 F5 96 C5 4F D2 22 42 46 98 70 26 DD 9E 19 B3 E2 AD FA 44 FE 86 4F 78 3F F0 75 A7 08 A0 17 6A 91 00  ..�%��A.6���O�"BF�p&ݞ.���D��Ox?�u�.�.j�.
+Detected auth key1 cmd=0x71
+Authenticate key0 for key change
+Authenticate failed.
+Fallback authenticate key1 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 F2 DD FB BD 88 12 23 A6 81 AF 01 F9 76 7E D2 7F 70 D8 0C 04 AF 39 57 D1 21 83 36 3C 70 2D 9B 1A 00  @.��.. �����.#���.�v~�p�..�9W�!�6<p-�..
+Received: 00 00 FF 25 DB D5 41 00 8A DD FC B3 B9 74 5D CD AC 3A 30 A6 0F 68 3C 2C 58 B5 65 9A 61 36 AD 93 A1 67 84 45 AE 76 8E 3A 91 00  ..�%��A.�����t]ͬ:0�.h<,X�e�a6���g�E�v�:�.
+Fallback authenticate OK.
+🔐 Changing keys (OLD -> NEW from API/manual)...
+C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC  �;'5O.�ZN�.�ٓ��
+9CD96B87
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 BB 8F 61 7E BA F9 17 7B 81 1F BE 4A 1D 5C 9E E6 D2 7B 6A 41 6B FD E0 F9 64 92 AF 99 8F 3D B8 5D 31 E4 61 5E B3 BF 0A 4E 00  ��..).��a~��.{�.�J.\���{jAk���d����=�]1�a^��.N.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72  �.���K�K?o0��..r
+32E42BE5
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 57 EE D7 B0 CD 4C 21 E3 CE CC A4 B7 1A D0 50 3E 2B 08 BA 24 7E D5 29 E5 F8 72 9B F5 E9 72 A5 B7 59 BF ED 31 18 9B 04 71 00  ��..).W�װ�L!��̤�.�P>+.�$~�)��r���r��Y��1.�.q.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88  ��j�L�$�O�0�(���
+5404E3BB
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 08 D1 DF 0E 1B 2C E2 07 4C 40 17 04 EA 6E D0 95 09 58 79 43 A8 F1 FF 5B C8 5B 68 ED D1 FB 1B F4 67 BD DC AE CB 64 05 A0 00  ��..)..��..,�.L@..�nЕ.XyC���[�[h���.�g�ܮ�d.�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A  .&9.�d��.a#�8�[.
+F9C62617
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 89 76 01 F7 19 44 BA 39 73 99 2F AC 62 0C 14 97 54 26 81 37 1A BE 28 F6 CD 54 83 72 79 A7 16 E9 99 A9 34 43 BF 13 5B 34 00  ��..).�v.�.D�9s�/�b..�T&�7.�(��T�ry�.险4C�.[4.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+ChangeKey sequence failed.
+Stop due to key change error.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (ChangeKey)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E9 53 85 DA 7E 3F DD 4E 55 1F 9E 59 6A C1 02 B4 7A 02 15 63 3F 9D 59 76 1F A4 A2 4A 4A 43 49 32 00  @.��.. �S��~?�NU.�Yj�.�z..c?�Yv.��JJCI2.
+Received: 00 00 FF 25 DB D5 41 00 78 28 7B 9C 3C B4 91 18 00 09 D1 6D 60 64 DF B6 DC DB 19 9F 57 F9 54 37 F6 E4 94 31 0B B5 5D 05 91 00  ..�%��A.x({�<��...�m`d߶��.�W�T7��1.�].�.
+Detected auth key1 cmd=0x71
+Authenticate key0 for key change
+Authenticate failed.
+Fallback authenticate key1 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 92 16 BC 76 A8 3D 80 58 73 39 1D 0F C9 CE 74 88 08 10 D8 33 B5 CD 65 25 99 53 23 35 6E 87 9D A1 00  @.��.. �.�v�=�Xs9..��t�..�3��e%�S#5n���.
+Received: 00 00 FF 25 DB D5 41 00 E4 4E 77 95 D4 D1 A5 84 37 F0 A3 41 67 B3 22 B4 A0 9E 83 E3 80 58 64 36 A3 0D 84 E9 C5 65 CD 47 91 00  ..�%��A.�Nw��ѥ�7�Ag�"�����Xd6�.���e�G�.
+Fallback authenticate OK.
+🔐 Changing keys (OLD -> NEW from API/manual)...
+C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC  �;'5O.�ZN�.�ٓ��
+9CD96B87
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 6B 07 72 E6 EC 4D C1 31 F2 7B DB 7F F0 86 97 BE F3 D7 61 AA 67 AD B8 EA 01 9C 65 76 12 2E 04 7A B4 92 F0 7B 0E FB B9 A3 00  ��..).k.r��M�1�{�������a�g���.�ev...z���{.���.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72  �.���K�K?o0��..r
+32E42BE5
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 17 2F F1 DE F9 31 B5 17 A7 39 95 B3 55 3E 92 A1 04 E0 06 92 57 13 14 C5 53 E9 D1 4E 80 0C 92 30 07 92 B4 12 43 8D AE 21 00  ��..)../���1�.�9��U>��.�.�W..�S��N�.�0.��.C��!.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88  ��j�L�$�O�0�(���
+5404E3BB
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 0C EC 09 0E 11 F6 44 B3 E3 87 97 47 A4 BD 36 AB A8 A3 C0 C1 31 0C 71 1B E3 2E 47 3D 60 9F E7 7B C0 D0 C5 3D 7B 56 14 D2 00  ��..)..�...�D�㇗G��6�����1.q.�.G=`��{���={V.�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A  .&9.�d��.a#�8�[.
+F9C62617
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 D7 21 E0 6E 9E 46 36 F1 B8 58 1B 99 85 4F 0E 02 B2 E5 77 13 CB C5 59 14 4C 61 60 7C 5C 52 35 78 75 40 D3 A9 C3 A7 A4 84 00  ��..).�!�n�F6�X.��O..��w.��Y.La`|\R5xu@өç��.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+ChangeKey sequence failed.
+Stop due to key change error.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (ChangeKey)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 04 BB BD F6 EF 01 9C D3 20 44 B7 E4 F3 B5 EB 25 0B 0D B5 A4 62 A2 D5 B6 12 B3 EE 3E 78 37 33 DD 00  @.��.. .����.�� D����%..��b�ն.��>x73�.
+Received: 00 00 FF 25 DB D5 41 00 15 76 5E B1 84 BD 4F C0 19 0F 93 9C 82 C5 2E AA 4F B4 C2 DD 15 A3 8A D4 14 0F 0A 24 3C 6D 71 54 91 00  ..�%��A..v^���O�..����.�O���.���...$<mqT�.
+Detected auth key1 cmd=0x71
+Authenticate key0 for key change
+Authenticate failed.
+Fallback authenticate key1 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 4D 19 62 DC 73 FD FE E6 49 52 62 FA 74 FF 09 58 7F 4C D1 53 2C CA CE 2A 9D DC C1 0B 53 1D 78 C0 00  @.��.. M.b�s���IRb�t�.XL�S,��*���.S.x�.
+Received: 00 00 FF 25 DB D5 41 00 DF 0A 33 0E 04 B9 C9 46 B1 69 5C 3E BD C6 6D 01 78 7F A9 FC AB DC 72 C4 88 4A E9 EE 04 F3 B8 C5 91 00  ..�%��A.�.3..��F�i\>��m.x����rĈJ��.�ő.
+Fallback authenticate OK.
+🔐 Changing keys (OLD -> NEW from API/manual)...
+C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC  �;'5O.�ZN�.�ٓ��
+9CD96B87
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 B8 6D 55 5A 79 84 4C 50 25 4C 6C 7B A7 45 6D 6B FD A9 01 E7 5F D1 48 09 C3 FD AF 95 50 93 2C CB B0 3B 9E EF EC 77 AB 1E 00  ��..).�mUZy�LP%Ll{�Emk��.�_�H.����P�,˰;���w�..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72  �.���K�K?o0��..r
+32E42BE5
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 D0 CE 86 3D 2A 69 19 62 15 D0 C2 E8 78 81 9E B1 32 DC 27 61 23 C4 A7 EF 4E 6C 84 A9 E3 A3 5E 42 8F F4 FC 1E 92 54 64 CD 00  ��..).�Ά=*i.b.���x���2�'a#ħ�Nl���^B���.�Td�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88  ��j�L�$�O�0�(���
+5404E3BB
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 B9 4D E4 DC 22 C7 D7 56 F3 A6 F9 D6 F1 3F 0B 3D A7 57 0B CE 9C B5 2F 21 92 8A F7 F1 C4 EF FB 53 0B 1F EA 0A F7 DA 6C 9C 00  ��..).�M��"��V����?.=�W.Μ�/!�������S..�.��l�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A  .&9.�d��.a#�8�[.
+F9C62617
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 3B C6 3C CC FD 1B 0D AA AF 22 B2 93 F3 09 2A 5B 9E 85 F5 E3 37 96 42 EC BB 50 DF EB 04 67 C8 2F 29 CF A6 17 8F 01 10 EA 00  ��..).;�<��..��"���.*[����7�B�P��.g�/)Ϧ.�..�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+ChangeKey sequence failed.
+Stop due to key change error.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (ChangeKey)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 5E F2 B3 57 77 85 74 57 05 EA 68 0B A7 49 20 8C 3D 1E 92 BC 60 67 9B 5E 8F 14 93 D5 C4 2B DF FF 00  @.��.. ^�Ww�tW.�h.�I �=.��`g�^�.���+��.
+Received: 00 00 FF 03 FD D5 41 03 E7 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E8 0B 03 B2 52 16 BE 93 2F A8 3D 69 21 F8 F7 81 5E E8 61 F5 9E A7 85 61 41 BC 83 C0 52 B5 89 26 00  @.��.. �..�R.��/�=i!���^�a����aA���R��&.
+Received: 00 00 FF 25 DB D5 41 00 A0 FB F0 08 59 07 91 4E CC 1C C8 05 41 11 EE 66 AD 02 C7 82 1C 8C EE D5 EC 20 77 89 9D 4C B7 BA 91 00  ..�%��A.���.Y.�N�.�.A.�f�.ǂ.���� w��L���.
+Detected auth key1 cmd=0x71
+Authenticate key0 for key change
+Authenticate failed.
+Fallback authenticate key1 for key change
+Fallback authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================

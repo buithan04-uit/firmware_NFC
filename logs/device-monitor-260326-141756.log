@@ -1,0 +1,42 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+PN532
+Firmware: 1.6
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 89 28 39 7C EA 4B E4 FC 6D 9D 53 A0 6D 91 95 8E 4F FD 90 C3 1B 5E 7B 13 B6 F2 E9 37 B0 FF 03 97 00  @.��.. �(9|�K��m�S�m���O���.^{.���7��.�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 57 C6 0B 32 08 E0 3B 26 DC 0D 36 F4 59 03 C9 21 8A 69 92 80 F0 43 2A E8 05 C2 51 0C F6 1B 61 8A 00  @.��.. W�.2.�;&�.6�Y.�!�i���C*�.�Q.�.a�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 4B 18 18 F5 D4 85 91 FC E9 94 8A 36 9F F9 95 23 0A 26 4D 35 C8 36 E6 CA B5 12 76 4D 6D 1C 5E 79 00  @.��.. K..�ԅ��锊6���#.&M5�6�ʵ.vMm.^y.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 C5 E5 F6 69 64 43 AF 01 44 39 2A 28 9E 35 1F AF 9F C3 96 49 9E 63 62 65 C9 5A F9 DE AB A5 DC 65 00  @.��.. ���idC�.D9*(�5.��ÖI�cbe�Z�ޫ��e.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 73 C8 34 49 9B 1A BC A7 62 6C 95 31 AC 3C F3 0C 0E EC AD E2 81 D2 18 56 B0 79 74 92 FE 9B 00 3C 00  @.��.. s�4I�.��bl�1�<�..���.V�yt���.<.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ❌ FAIL
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================

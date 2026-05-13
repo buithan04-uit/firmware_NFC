@@ -1,5 +1,5 @@
 #include <Arduino.h>
-#include <Adafruit_PN532.h>
+#include <Adafruit_PN532_NTAG424.h>
 #include <WiFi.h>
 #include <HTTPClient.h>
 #include <ArduinoJson.h>

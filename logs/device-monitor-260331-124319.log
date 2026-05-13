@@ -1,0 +1,188 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+PN532
+Firmware: 1.6
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 23 D8 E4 B4 0B 22 83 6D 19 DE CE BF A7 6E 96 7B 50 D8 E8 06 BF 2A CE 8E EE 1E 73 38 32 45 05 66 00  @.��.. #��."�m.�ο�n�{P��.�*Ύ�.s82E.f.
+Received: 00 00 FF 25 DB D5 41 00 9E 2B 5D 51 39 52 53 50 2A 79 B1 FA CF CD 7A 00 A4 5A 96 FC 59 87 A4 8B 98 15 82 9E 73 16 88 79 91 00  ..�%��A.�+]Q9RSP*y����z.�Z��Y����.��s.�y�.
+Detected auth key1 cmd=0x71
+Authenticate key0 for NDEF update
+Authenticate failed.
+Fallback authenticate key1 for NDEF update
+Fallback authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 F3 4B F7 7C 7A 6B 60 A9 49 95 EB C3 1F 8C 80 2F C9 52 86 B4 B1 A1 9C 33 87 59 54 8F A7 04 06 89 00  @.��.. �K�|zk`�I���.��/�R�����3�YT��..�.
+Received: 00 00 FF 25 DB D5 41 00 13 C0 5D 84 ED 0C F9 80 E4 D2 2C A9 DD FF D7 5B 05 A6 65 50 52 63 52 08 28 90 3A 31 58 81 F6 CB 91 00  ..�%��A..�]��.����,����[.�ePRcR.(�:1X��ˑ.
+Detected auth key1 cmd=0x71
+Authenticate key0 for NDEF update
+Authenticate failed.
+Fallback authenticate key1 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 79 7F 7A E2 F6 53 7B C1 EE 04 5C 31 58 00 35 46 13 07 7E DD AB E1 CA 7C 6D 2C C8 06 47 95 FD 6F 00  @.��.. yz��S{��.\1X.5F..~ݫ��|m,�.G��o.
+Received: 00 00 FF 03 FD D5 41 06 E4 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+Fallback authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 2B 8A 5D EE B1 94 D3 AA BA 64 13 E1 DF EB 4D 25 C1 B8 F4 0D 7A 4A F5 46 14 25 CB 38 65 8B A8 42 00  @.��.. +�]Ӫ�d.���M%���.zJ�F.%�8e��B.
+Received: 00 00 FF 25 DB D5 41 00 5F 9C 68 25 D4 64 B8 43 E4 6B FB CA 93 A1 94 20 AF EC 6C 11 A6 50 77 2C 16 6C 5C 80 0E 80 8A 22 91 00  ..�%��A._�h%�d�C�k�ʓ�� ��l.�Pw,.l\�.��"�.
+Detected auth key2 cmd=0x71
+Authenticate key0 for NDEF update
+Authenticate failed.
+Fallback authenticate key2 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 C9 1E 87 94 8E 29 DF 0E 22 C0 CA 0A 37 D5 BC 0F 1E 73 F1 8D B1 C3 6F DC B6 4A 0E 2A 44 6C C0 1C 00  @.��.. �.���)�."��.7ռ..s��oܶJ.*Dl�..
+Received: 00 00 FF 25 DB D5 41 00 AA 67 21 8D 9C 09 DB 20 F5 A6 9E E5 12 06 16 6B 26 E4 F1 EA 4A 94 08 63 7E 23 A4 70 3B D3 E8 C1 91 00  ..�%��A.�g!��.� ����...k&���J�.c~#�p;����.
+Fallback authenticate OK.
+Writing NDEF bytes: 83
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 51 D1 01 4D 55 00 68 74 74 70 73 3A 2F 2F 65 78 61 6D 70 6C 65 2E 63 6F 6D 2F 73 63 61 6E 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72  .ք.6.Q�.MU.https://example.com/scan?uid=00000000000000&ctr
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 1D 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք6.=000000&cmac=0000000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings
+Authenticate failed.
+Fallback authenticate key2 for ChangeFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 A6 E5 8B BD D1 1E F5 DB 29 90 C3 96 CE E0 FF 2A 62 F0 12 4E FB 1F 51 34 82 7B 96 EB 16 E5 52 FC 00  @.��.. �勽�.��)�Ö���*b�.N�.Q4�{��.�R�.
+Received: 00 00 FF 25 DB D5 41 00 EB F0 DA A8 C5 26 3A 3E FC 72 A7 C6 23 33 92 A9 71 38 C0 BC F8 48 35 77 00 77 0A 82 51 01 82 E3 91 00  ..�%��A.��ڨ�&:>�r��#3��q8���H5w.w.�Q.��.
+Fallback authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 F2 65 85 E1 F4 62 27 5F 00  ��....�e���b'_.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 D1 5E 77 29 57 93 8A C3 91 00  ..�#��A..@��...���F..Y..e..e..�^w)W��Ñ.
+Response CMAC ok! (picc == pcd)
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 26 35 72 F2 D5 AA F8 FF 00  ��....&5r�ժ��.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 68 6A 7C 56 45 E7 1D BF 91 00  ..�#��A..@��...���F..Y..e..e..hj|VE�.��.
+Response CMAC ok! (picc == pcd)
+Before ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 68 6A 7C 56 45 E7 1D BF 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Trying ChangeFileSettings variant: spec 2B F1E1 UID+CTR+CMAC (MACInput=MACOffset) + FULL
+FileSettings SDM: 40 E0 EE C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00
+cmd_counter: 2
+PCD->PICC:90 5F 00 00 29 02 13 15 69 2E 65 73 71 BB 76 AC C2 6E 01 73 6E 28 32 05 7D 3F 18 8D 6B 5E CC A5 77 97 EE 7D A9 3A BD 3E DA AC D8 F2 54 43 00  �_..)...i.esq�v��n.sn(2.}?.�k^̥w��}�:�>ڬ��TC.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+ChangeFileSettings response len: 2
+Authenticate key0 for verify GetFileSettings
+Authenticate failed.
+Fallback authenticate key2 for verify GetFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 18 13 25 8F B3 49 17 81 58 5D 3A B8 1A 44 8D A2 56 CA A1 52 A9 86 73 FF 12 70 25 04 FA EE 54 EB 00  @.��.. ..%��I.�X]:�.D��VʡR��s�.p%.��T�.
+Received: 00 00 FF 25 DB D5 41 00 43 4D 4F 28 40 F2 6C 5C EA 7A 5C E7 AE 51 86 7A C0 FE 48 9F EC 19 FD 6F C2 9E F0 2C BF 04 A5 54 91 00  ..�%��A.CMO(@�l\�z\�Q�z��H��.�o�,�.�T�.
+Fallback authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 5B 1F 31 1F 70 F7 4B E5 00  ��....[.1.p�K�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 01 A8 DF E5 82 2E F5 0F 91 00  ..�#��A..@��...���F..Y..e..e...���.�.�.
+Response CMAC ok! (picc == pcd)
+Verify GetFileSettings len: 32
+Verify GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 01 A8 DF E5 82 2E F5 0F 91 00
+Parsed verify fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 4F FD 59 B6 F5 E5 B9 96 00  ��....O�Y��幖.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 66 D6 E9 D7 40 96 6E 54 91 00  ..�#��A..@��...���F..Y..e..e..f���@�nT�.
+Response CMAC ok! (picc == pcd)
+After ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 66 D6 E9 D7 40 96 6E 54 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Enable SDM OK.
+Provision flow done. Remove and tap again for a new run.
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 AB AD EC 45 41 97 65 CD 0D 68 10 7D 9E 17 3E 26 CD 9D 83 79 9C A2 6D 91 B9 CB D0 2A D3 76 EC E0 00  @.��.. ���EA�e�.h.}�.>&͝�y��m����*�v��.
+Received: 00 00 FF 25 DB D5 41 00 E5 64 55 53 68 AB 6B 71 80 64 7D 7D A3 49 E0 D0 2E 3B DF B6 0A D5 E2 A1 E4 5C 79 7E 32 C6 F1 2E 91 00  ..�%��A.�dUSh�kq�d}}�I��.;߶.���\y~2��.�.
+Detected auth key1 cmd=0x71
+Authenticate key0 for NDEF update
+Authenticate failed.
+Fallback authenticate key1 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 9D 77 EF 88 EC 87 2D 3B 90 94 64 18 96 97 0D 3F 88 B7 7A DD 39 EB 6F F0 C4 35 70 7A A2 37 52 72 00  @.��.. �w��-;��d.��.?��z�9�o��5pz�7Rr.
+Received: 00 00 FF 25 DB D5 41 00 CA F3 FA 1A 34 CE 09 C8 F8 F9 BF 36 77 1F 1E D2 A9 E3 38 76 EC AC CC 9F C7 86 F7 F2 4E DC DA C7 91 00  ..�%��A.���.4�.����6w..ҩ�8v�̟ǆ��N��Ǒ.
+Fallback authenticate OK.
+Writing NDEF bytes: 83
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 51 D1 01 4D 55 00 68 74 74 70 73 3A 2F 2F 65 78 61 6D 70 6C 65 2E 63 6F 6D 2F 73 63 61 6E 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72  .ք.6.Q�.MU.https://example.com/scan?uid=00000000000000&ctr
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 1D 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք6.=000000&cmac=0000000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings
+Authenticate failed.
+Fallback authenticate key1 for ChangeFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 0F 6E B5 DC 47 50 22 3E 36 5B 4B 61 C7 5E A0 0D 08 2E 06 D1 59 0A C2 37 2C 08 22 B6 E5 A9 86 0E 00  @.��.. .n��GP">6[Ka�^�....�Y.�7,."�婆..
+Received: 00 00 FF 25 DB D5 41 00 71 79 FB 55 CD 47 7D 07 82 C3 85 09 09 96 64 BB ED F3 7F 3F E1 FE C9 87 45 C7 68 21 EE 79 95 CA 91 00  ..�%��A.qy�U�G}.�Å..�d���?��ɇE�h!�y�ʑ.
+Fallback authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 0A 57 B7 C7 F1 36 E6 40 00  ��.....W���6�@.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 68 D4 5D 36 8C C4 0F 97 91 00  ..�#��A..@��...���F..Y..e..e..h�]6��.��.
+Response CMAC ok! (picc == pcd)
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 DD 24 57 0A 5F A0 50 3F 00  ��....�$W._�P?.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 92 B7 2E 25 E1 08 4A 9A 91 00  ..�#��A..@��...���F..Y..e..e..��.%�.J��.
+Response CMAC ok! (picc == pcd)
+Before ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 92 B7 2E 25 E1 08 4A 9A 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Trying ChangeFileSettings variant: spec 2B F1E1 UID+CTR+CMAC (MACInput=MACOffset) + FULL
+FileSettings SDM: 40 E0 EE C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00
+cmd_counter: 2
+PCD->PICC:90 5F 00 00 29 02 10 7C E9 A9 B9 09 11 55 EC F3 3F 82 57 82 92 FC 63 41 19 8D 18 83 C8 61 64 5D 69 99 7F C6 08 94 4F 15 8E 6D 74 DE 1B 8F 00  �_..)..|驹..U��?�W���cA.�.��ad]i��.�O.�mt�.�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+ChangeFileSettings response len: 2
+Authenticate key0 for verify GetFileSettings
+Authenticate failed.
+Fallback authenticate key1 for verify GetFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 67 E3 24 98 2E 8E 91 E5 75 DD 8E 98 E5 22 E3 81 31 34 B5 5D 81 58 D4 25 D0 2D 0C 9F AD AB D4 21 00  @.��.. g�$�.���uݎ��"�14�]�X�%�-.����!.
+Received: 00 00 FF 25 DB D5 41 00 47 DD B9 EB 37 39 76 DE D1 87 67 0C AB 4A CC FC B7 FF 9B 66 0D 4D CC CB D8 AA 6B 60 60 20 7B 9A 91 00  ..�%��A.Gݹ�79v�чg.�J�����f.M��تk`` {��.
+Fallback authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 17 B7 13 93 CC 9D A7 DD 00  ��.....�.�̝��.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 38 F6 E9 BC ED 64 18 31 91 00  ..�#��A..@��...���F..Y..e..e..8���d.1�.
+Response CMAC ok! (picc == pcd)
+Verify GetFileSettings len: 32
+Verify GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 38 F6 E9 BC ED 64 18 31 91 00
+Parsed verify fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 09 DD 79 AA A7 12 74 DC 00  ��.....�y��.t�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 FB FA 84 FA 15 89 29 05 91 00  ..�#��A..@��...���F..Y..e..e..����.�).�.
+Response CMAC ok! (picc == pcd)
+After ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 FB FA 84 FA 15 89 29 05 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Enable SDM OK.
+Provision flow done. Remove and tap again for a new run.

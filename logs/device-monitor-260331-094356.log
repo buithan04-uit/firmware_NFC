@@ -1,0 +1,64 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+WiFi SSID configured: YES
+API base configured: YES
+API key configured: NO
+PN532
+Firmware: 1.6
+📶 WiFi connecting: C
+....[0;33m[  2671][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5103][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+✅ WiFi OK: 192.168.137.199
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+[0;32m[ 46103][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 46114][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ API keys fetch failed HTTP -1
+[0;33m[ 46122][W][HTTPClient.cpp:1483] returnError(): error(-4): not connected[0m
+
+🔑 Current target keys (API required but sync failed)
+KEY0_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY1_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY2_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY3_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ❌ FAIL
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (API key sync)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+[0;32m[ 60782][I][WiFiClient.cpp:260] connect(): select returned due to timeout 5000 ms for fd 48[0m
+[0;33m[ 60792][W][HTTPClient.cpp:1483] returnError(): error(-1): connection refused[0m
+❌ API keys fetch failed HTTP -1
+[0;33m[ 60801][W][HTTPClient.cpp:1483] returnError(): error(-4): not connected[0m
+
+🔑 Current target keys (API required but sync failed)
+KEY0_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY1_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY2_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY3_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ❌ FAIL
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (API key sync)
+============================================

@@ -1,0 +1,137 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+API base: http://10.102.244.107:5002
+API register path: /api/v1/verify/provision
+API keys path: /api/v1/verify/provision-keys
+API key configured: YES
+PN532
+Firmware: 1.6
+WiFi connecting: C
+....[0;33m[  2671][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+WiFi OK: 192.168.137.181
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?u=00000000000000&c=000000&s=0000000000000000
+[RECOVERY] Factory reset mode ON: target all keys -> 00.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 42 93 C9 FE F6 9B 6D AF F7 75 8E 67 DC 7E C8 20 99 A1 87 22 C1 5E 86 87 66 66 01 21 F8 2B 81 78 00  @.��.. B�����m��u�g�~� ���"�^��ff.!�+�x.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 93 B4 B6 D7 5C 18 D0 07 B3 8F 7D 0C D6 D0 02 11 8F 2A 95 E6 8C BF E5 9C AC 0C 19 52 AF 98 C7 EF 00  @.��.. ����\.�.��}.��..�*�挿圬..R����.
+Received: 00 00 FF 25 DB D5 41 00 0A BA B0 95 9E 45 EE 7C 40 8B 33 BF 4B BF 02 E4 C7 CE D9 B1 87 24 95 06 8B CB A9 2F 2A 2C 6B A7 91 00  ..�%��A..����E�|@�3�K�.���ٱ�$�.�˩/*,k��.
+Detected auth key2 cmd=0x71
+Authenticate key0 for factory reset admin auth KEY0_OLD
+Authenticate failed.
+Authenticate key0 for factory reset admin auth RECOVERY_KEY0_FROM_API
+Authenticate failed.
+[RECOVERY] Admin key0 auth failed with known candidates.
+Skip key change: no usable auth key found for recovery mode.
+Authenticate key0 for blank NDEF after key reset
+Authenticate failed.
+Fallback authenticate key2 for blank NDEF after key reset
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 CE 20 BA 3F 32 7B 4A 9E 42 8F B1 58 66 ED 32 CE 16 C6 3B 13 C5 08 21 7C CB 16 AA 8F 89 1E B2 7E 00  @.��.. � �?2{J�B��Xf�2�.�;.�.!|�.���.�~.
+Received: 00 00 FF 25 DB D5 41 00 8A 49 C6 0F F3 65 A4 B4 02 F6 7C AF FF C5 BA BC 53 F4 E5 CA 80 B1 D6 7B BD 20 A6 79 D0 58 C5 55 91 00  ..�%��A.�I�.�e��.�|��ź�S��ʀ��{� �y�X�U�.
+Fallback authenticate OK.
+Writing blank NDEF (NLEN=0)...
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 02 00 00  .ք....
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+[RECOVERY] Blank NDEF write failed.
+[RECOVERY] Skip dynamic URL and SDM in factory reset mode.
+Provision flow done. Remove and tap again for a new run.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ⏭️ SKIP
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ⚠ PARTIAL (factory reset mode)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?u=00000000000000&c=000000&s=0000000000000000
+[RECOVERY] Factory reset mode ON: target all keys -> 00.
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for factory reset admin auth KEY0_OLD
+Authenticate failed.
+Authenticate key0 for factory reset admin auth RECOVERY_KEY0_FROM_API
+Authenticate failed.
+[RECOVERY] Admin key0 auth failed with known candidates.
+Skip key change: no usable auth key found for recovery mode.
+Authenticate key0 for blank NDEF after key reset
+Authenticate failed.
+Authenticate failed.
+[RECOVERY] Skip blank NDEF: auth failed.
+[RECOVERY] Skip dynamic URL and SDM in factory reset mode.
+Provision flow done. Remove and tap again for a new run.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ⏭️ SKIP
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ⚠ PARTIAL (factory reset mode)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?u=00000000000000&c=000000&s=0000000000000000
+[RECOVERY] Factory reset mode ON: target all keys -> 00.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 78 96 EA 23 CF B9 D7 31 AE A6 E7 93 BF 57 AB 8B 27 A0 9E 9E 1B 0B 8D F4 1A F0 A6 07 C4 D1 A3 D5 00  @.��.. x��#Ϲ�1��瓿W��'���..��.�.�ѣ�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E1 D4 76 E0 69 29 60 37 3C 11 C2 83 F1 9D D5 AF C3 89 A5 37 9C B0 E9 43 5D B6 C4 6A 00 C5 86 35 00  @.��.. ��v�i)`7<.�կÉ�7���C]��j.ņ5.
+Received: 00 00 FF 25 DB D5 41 00 88 AD FB 82 B2 6E 60 66 EE 35 9E 0B 41 74 02 C9 62 A2 85 92 68 90 4C F5 17 10 8B D3 B8 56 75 53 91 00  ..�%��A.�����n`f�5�.At.�b���h�L�..�ӸVuS�.
+Detected auth key2 cmd=0x71
+Authenticate key0 for factory reset admin auth KEY0_OLD
+Authenticate failed.
+Authenticate key0 for factory reset admin auth RECOVERY_KEY0_FROM_API
+Authenticate failed.
+[RECOVERY] Admin key0 auth failed with known candidates.
+Skip key change: no usable auth key found for recovery mode.
+Authenticate key0 for blank NDEF after key reset
+Authenticate failed.
+Fallback authenticate key2 for blank NDEF after key reset
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 CC D8 1E 48 D0 2E F1 97 62 77 FF 18 5F C5 97 A6 0D FF C7 38 68 92 17 AD A9 51 00 99 37 72 52 C4 00  @.��.. ��.H�.�bw�._ŗ�.��8h�.��Q.�7rR�.
+Received: 00 00 FF 25 DB D5 41 00 9D B0 A1 C0 52 CD 74 B7 A9 C3 94 0E A8 28 E5 AF BB 8F 52 24 72 9C DE C3 48 52 B6 4C 38 E8 B1 6F 91 00  ..�%��A.����R�t��Ô.�(寻�R$r���HR�L8�o�.
+Fallback authenticate OK.
+Writing blank NDEF (NLEN=0)...
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 02 00 00  .ք....
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+[RECOVERY] Blank NDEF write failed.
+[RECOVERY] Skip dynamic URL and SDM in factory reset mode.
+Provision flow done. Remove and tap again for a new run.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ⏭️ SKIP
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ⚠ PARTIAL (factory reset mode)
+============================================

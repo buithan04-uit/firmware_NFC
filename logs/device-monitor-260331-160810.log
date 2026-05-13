@@ -1,0 +1,189 @@
+0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning (FIXED) ===
+📶 WiFi connecting: C
+.
+✅ WiFi OK: 192.168.137.55
+Tap NTAG424 to start...
+
+==========================================
+Card UID: 04 71 60 6A 42 18 90
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 6C F1 77 23 B0 E8 4A 89 E5 21 75 F9 0F 8C 91 4E AF 27 13 4B A2 36 D0 B5 53 FA 5A 60 1A 59 90 90 00  @.��.. l�w#��J��!u�.��N�'.K�6еS�Z`.Y��.
+Received: 00 00 FF 03 FD D5 41 0B DF 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+Auto-detect auth key failed.
+Authenticate key 0 for NDEF update...
+Authenticate failed.
+Authenticate key 0 for ChangeFileSettings...
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ❌ FAIL
+  RESULT: ✅ SUCCESS
+============================================
+
+==========================================
+Card UID: 04 71 60 6A 42 18 90
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 1D 50 2A C5 39 67 5D 57 0E 3B A8 E8 58 14 5C 71 7E EB A4 3B 58 90 0B 99 AD D7 5F 81 D5 5D 78 ED 00  @.��.. .P*�9g]W.;��X.\q~�;X�.���_��]x�.
+Received: 00 00 FF 25 DB D5 41 00 C2 62 D7 7E CD DF B5 DA 7D F2 E4 CF 5C 02 CE 41 BE 69 CF 18 5F 4A 04 D0 2B C1 9E 3A 7C CB 87 97 91 00  ..�%��A.�b�~�ߵ�}���\.�A�i�._J.�+��:|ˇ��.
+Detected auth key0 cmd=0x71
+Đã xác thực sẵn Key 0 cho NDEF update. Bỏ qua re-auth.
+Writing NDEF bytes: 117
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 73 D1 01 6F 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D 66 72 65 65  .ք.6.s�.oU.https://unuseable-brysen-kittenishly.ngrok-free
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 36 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30  .ք66.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+108: 108
+cmd_counter: 2
+PCD->PICC:00 D6 84 6C 09 30 30 30 30 30 30 30 30 30  .քl.000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Đã xác thực sẵn Key 0 cho ChangeFileSettings. Bỏ qua re-auth.
+cmd_counter: 3
+PCD->PICC:90 5F 00 00 29 02 FA C7 80 6C 3C BC 62 60 20 4F 04 BF 25 52 91 20 B5 68 27 8B 9E 0C 65 6E 6E 2E 6C 12 FD 35 D0 56 68 AF 78 83 76 FF F3 AB 00  �_..).�ǀl<�b` O.�%R� �h'��.enn.l.�5�Vh�x�v��.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+Authenticate key 0 for verify GetFileSettings...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 A7 B9 8D 72 9E D7 A1 A4 E8 BF EB 40 33 47 20 68 D9 A4 C9 6E A0 F1 9C 01 70 5D C7 E3 BD 1E 8B 3A 00  @.��.. ���r�ס���@3G h٤�n��.p]��.�:.
+Received: 00 00 FF 25 DB D5 41 00 3A 58 16 88 B1 CB 05 FA 0C C4 06 DB 0B 33 EB E6 AD E2 1D 22 F8 D9 B1 02 DC AA 50 CE 87 07 A2 13 91 00  ..�%��A.:X.���.�.�.�.3���."�ٱ.ܪP·.�.�.
+Authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 B0 2A 83 86 95 90 F7 91 00  ��....�*������.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 B4 4C 67 4B 6A A8 07 7A 91 00  ..�#��A..@��...���F..Y..e..e..�LgKj�.z�.
+Response CMAC ok! (picc == pcd)
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ✅ PASS
+  SDM CONFIG: ✅ PASS
+  RESULT: ✅ SUCCESS
+============================================
+
+==========================================
+Card UID: 04 71 60 6A 42 18 90
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 40 04 D1 58 C0 C4 0F 9E 2C 23 1D 66 39 A8 FC 20 A0 B5 26 A8 E6 56 3D 3A 6A 0A 4C A8 EF 57 46 A2 00  @.��.. @.�X��.�,#.f9�� ��&��V=:j.L��WF�.
+Received: 00 00 FF 25 DB D5 41 00 93 46 CF DB E0 B9 BA 62 1D 13 5C 66 E2 25 B6 4F 27 3B F2 DF 8B FA CA 5A 64 12 BB D2 CD 0E BB 11 91 00  ..�%��A.�F��๺b..\f�%�O';�ߋ��Zd.���.�.�.
+Detected auth key0 cmd=0x71
+Đã xác thực sẵn Key 0 cho NDEF update. Bỏ qua re-auth.
+Writing NDEF bytes: 117
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 73 D1 01 6F 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D 66 72 65 65  .ք.6.s�.oU.https://unuseable-brysen-kittenishly.ngrok-free
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 36 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30  .ք66.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+108: 108
+cmd_counter: 2
+PCD->PICC:00 D6 84 6C 09 30 30 30 30 30 30 30 30 30  .քl.000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Đã xác thực sẵn Key 0 cho ChangeFileSettings. Bỏ qua re-auth.
+cmd_counter: 3
+PCD->PICC:90 5F 00 00 29 02 4F 55 73 14 33 9B 20 A0 96 53 04 94 56 98 80 60 CB 6E E8 A7 CD 3E 11 D0 24 C2 81 9D FA 94 80 DD 1D BC F8 C1 99 E0 C6 57 00  �_..).OUs.3� ��S.�V��`�n��>.�$�����.������W.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+Authenticate key 0 for verify GetFileSettings...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 A2 CA A6 E5 C3 64 5B E5 E2 36 06 98 FA 74 D6 67 79 DF 26 2D 06 77 53 D2 71 90 74 03 88 ED 0B 04 00  @.��.. �ʦ��d[��6.��t�gy�&-.wS�q�t.��...
+Received: 00 00 FF 25 DB D5 41 00 BF 55 1D 2A 7F 4B A2 E6 DA 0A 36 C0 EF BE D7 54 1F AA E2 CE 2D 50 03 E4 63 D1 DB 84 46 3D 90 52 91 00  ..�%��A.�U.*K���.6���T.���-P.�c�ۄF=�R�.
+Authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 C8 C1 65 72 29 A2 13 16 00  ��....��er)�...
+SDM bit verify failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ✅ PASS
+  SDM CONFIG: ❌ FAIL
+  RESULT: ✅ SUCCESS
+============================================
+
+==========================================
+Card UID: 04 71 60 6A 42 18 90
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 5D 15 4B 8A 3F E9 42 A4 CB 1A 6B AA 47 B8 33 0A F1 AA D4 DD E2 DC FE C2 E5 7C AB 9F 0B AB BC CC 00  @.��.. ].K�?�B��.k�G�3.��������|��.���.
+Received: 00 00 FF 25 DB D5 41 00 A5 B1 CB 88 31 9A EC DB 9E 29 05 59 45 E5 72 7D 9F 56 7D 70 54 2A AA 09 B1 F4 18 8D 0E AC AF 8A 91 00  ..�%��A.��ˈ1��۞).YE�r}�V}pT*�.��.�.����.
+Detected auth key0 cmd=0x71
+Đã xác thực sẵn Key 0 cho NDEF update. Bỏ qua re-auth.
+Writing NDEF bytes: 117
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 73 D1 01 6F 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D 66 72 65 65  .ք.6.s�.oU.https://unuseable-brysen-kittenishly.ngrok-free
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 36 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30  .ք66.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+108: 108
+cmd_counter: 2
+PCD->PICC:00 D6 84 6C 09 30 30 30 30 30 30 30 30 30  .քl.000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Đã xác thực sẵn Key 0 cho ChangeFileSettings. Bỏ qua re-auth.
+cmd_counter: 3
+PCD->PICC:90 5F 00 00 29 02 B6 8A AA 42 97 8C A8 06 33 98 B3 72 1C 4A 64 8E 49 5B B6 B2 E9 46 C4 C8 5B D2 AD AE 0F 19 A6 C8 3B 20 CA 35 A0 5A EA D8 00  �_..).���B���.3��r.Jd�I[���F��[ҭ�..��; �5�Z��.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+Authenticate key 0 for verify GetFileSettings...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 20 A0 69 8E BA 9F FB E2 74 74 1A A2 33 DB 0F A4 32 28 C0 6C 5C A1 22 09 3F 51 DB 1D CB C9 4C F8 00  @.��..  �i�����tt.�3�.�2(�l\�".?Q�.��L�.
+Received: 00 00 FF 25 DB D5 41 00 7B 68 62 97 DF 4B D3 A6 AA 65 FD C7 E6 A1 9C 8A B1 B2 27 22 FE E8 F0 B1 F9 B8 3F 81 8F D3 36 A1 91 00  ..�%��A.{hb��KӦ�e��桜���'"�����?���6��.
+Authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 22 A9 95 01 53 B5 15 B0 00  ��...."��.S�.�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 5F 55 67 69 C6 20 15 69 91 00  ..�#��A..@��...���F..Y..e..e.._Ugi� .i�.
+Response CMAC ok! (picc == pcd)
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ✅ PASS
+  SDM CONFIG: ✅ PASS
+  RESULT: ✅ SUCCESS
+============================================

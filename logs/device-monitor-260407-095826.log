@@ -1,0 +1,133 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+WiFi configured: YES
+API base configured: YES
+API key configured: YES
+PN532
+Firmware: 1.6
+WiFi connecting: C
+....[0;33m[  2670][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5101][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+WiFi OK: 192.168.137.34
+Tap NTAG424 to start...
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+API sync OK: loaded 4 keys.
+
+Current target keys in use (source: API)
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 6A E0 1F 5E 09 93 CC 20 F3 4C C5 5D CE 48 E0 D5 A9 F8 85 D0 8B 21 A2 4F 5F 1E 1E 69 92 7A 76 3F 00  @.��.. j�.^.�� �L�]�H�թ��Ћ!�O_..i�zv?.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 7C 4C A8 BC DC B4 81 03 F7 B8 BC 67 34 FC E6 92 ED 19 15 8A 1B E7 D9 82 3E BD B2 0C D2 B8 70 32 00  @.��.. |L��ܴ�.���g4���..�.�ق>��.Ҹp2.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Preferred NEW keyset failed. Try alternate keyset...
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Both NEW and OLD keysets failed auto-detect.
+Authenticate key0 for read NDEF write access
+Auth transient fail, retry round 2
+Auth transient fail, retry round 3
+Authenticate failed.
+Authenticate failed.
+Cannot read NDEF write access. Use configured key policy.
+Authenticate key3 for NDEF update
+Auth transient fail, retry round 2
+Auth transient fail, retry round 3
+Authenticate failed.
+Authenticate failed.
+NDEF auth failed. Try unauthenticated write fallback...
+Writing NDEF bytes: 117
+cmd_counter: 0
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+ISOSelectFileByDFN failed.
+Cannot select NDEF file before ISOUpdateBinary.
+Failed to clear NLEN before NDEF update.
+Trying payload-only fallback (offset 2) because NLEN write is blocked.
+cmd_counter: 0
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+ISOSelectFileByDFN failed.
+Cannot select NDEF file before ISOReadBinary.
+Cannot read current NLEN for payload-only fallback.
+Write dynamic URL failed.
+
+=========== PROVISION SUMMARY ===========
+  WIFI: [PASS]
+  API FETCH: [PASS]
+  KEY CHANGE: [SKIP]
+  NDEF WRITE: [FAIL]
+  SDM CONFIG: [SKIP]
+  API BACKUP: [SKIP]
+  RESULT: FAILED (NDEF write)
+=========================================
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+API sync OK: loaded 4 keys.
+
+Current target keys in use (source: API)
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 A6 42 47 7C 20 04 8E 4F C6 3F A9 05 6C 10 F3 E0 B9 82 5D 2F 61 8B 77 5D 36 9C A2 88 F5 5B CC E3 00  @.��.. �BG| .�O�?�.l.�โ]/a�w]6����[��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 1B F7 A4 28 DB 22 ED A9 96 A4 42 40 06 B5 6D E9 92 65 B8 E2 41 10 8B 51 65 BC 5E 27 11 D1 05 A5 00  @.��.. .��(�"����B@.�m�e��A.�Qe�^'.�.�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 1E AD E1 3F 1D A4 CD 00 01 91 65 35 85 D0 82 B6 76 00 CC 04 A4 34 E6 49 AB 65 7E 31 BE BF 95 CD 00  @.��.. .��?.��..�e5�Ђ�v.�.�4�I�e~1����.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Preferred NEW keyset failed. Try alternate keyset...
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Both NEW and OLD keysets failed auto-detect.
+Authenticate key0 for read NDEF write access
+Auth transient fail, retry round 2
+Auth transient fail, retry round 3
+Authenticate failed.
+Authenticate failed.
+Cannot read NDEF write access. Use configured key policy.
+Authenticate key3 for NDEF update
+Auth transient fail, retry round 2
+Auth transient fail, retry round 3
+Authenticate failed.
+Authenticate failed.
+NDEF auth failed. Try unauthenticated write fallback...
+Writing NDEF bytes: 117
+cmd_counter: 0
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+ISOSelectFileByDFN failed.
+Cannot select NDEF file before ISOUpdateBinary.
+Failed to clear NLEN before NDEF update.
+Trying payload-only fallback (offset 2) because NLEN write is blocked.
+cmd_counter: 0
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+ISOSelectFileByDFN failed.
+Cannot select NDEF file before ISOReadBinary.
+Cannot read current NLEN for payload-only fallback.
+Write dynamic URL failed.
+
+=========== PROVISION SUMMARY ===========
+  WIFI: [PASS]
+  API FETCH: [PASS]
+  KEY CHANGE: [SKIP]
+  NDEF WRITE: [FAIL]
+  SDM CONFIG: [SKIP]
+  API BACKUP: [SKIP]
+  RESULT: FAILED (NDEF write)
+=========================================

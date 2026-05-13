@@ -1,0 +1,56 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+WiFi SSID configured: YES
+API base configured: YES
+API key configured: YES
+PN532
+Firmware: 1.6
+📶 WiFi connecting: C
+.
+✅ WiFi OK: 192.168.137.55
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 CE 2D E1 25 A0 28 B6 77 0D 56 FA BD 9D 07 72 D5 D3 D9 0C B9 17 E7 2E AA D1 C2 33 DE 31 73 CA FE 00  @.��.. �-�%�(�w.V���.r���.�.�.���3�1s��.
+Received: 00 00 FF 25 DB D5 41 00 EB 24 8A 00 F3 31 37 48 91 2C 73 C6 33 B3 5B 50 74 6B C3 B6 E1 59 42 25 F4 6C 52 77 13 94 A4 6B 91 00  ..�%��A.�$�.�17H�,s�3�[Ptkö�YB%�lRw.��k�.
+Detected auth key1 cmd=0x71
+Authenticate key0 for key change
+Authenticate failed.
+Fallback authenticate key1 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 ED 64 9D 62 C2 4D 9C 60 57 43 5F EF 07 48 31 7E 17 21 39 E6 52 A5 1E 7B E6 97 36 3F C5 B0 0E D8 00  @.��.. �d�b�M�`WC_�.H1~.!9�R�.{�6?Ű.�.
+Received: 00 00 FF 03 FD D5 41 03 E7 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+Fallback authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================

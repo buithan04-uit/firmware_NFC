@@ -1,0 +1,457 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║ NFC PROVISIONER  —  MULTI CHIP       ║
+╠════════════════════════════════════════╣
+║ ESP32 + PN532 (SPI)                   ║
+╚════════════════════════════════════════╝
+
+🔧 Initializing PN532...
+✅ PN532 firmware v50.1
+✅ PN532 ready
+
+🔧 Connecting to WiFi...
+   SSID: C
+....[0;33m[  3695][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  6126][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  8556][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[ 10986][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.
+⚠️  WiFi failed (server provisioning will fail)
+
+📋 Active configuration:
+   Protocol : https://
+   Domain   : unuseable-brysen-kittenishly.ngrok-free.dev
+   Register : http://192.168.137.1:5002/api/v1/verify/provision
+   Key API  : http://192.168.137.1:5002/api/v1/verify/provision-keys
+   SUN URL  : https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u={UID}&c={CTR}&s={MAC}&r=1&ngrok-skip-browser-warning=1
+   Scan URL : https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/{UID}?ngrok-skip-browser-warning=1
+   Ngrok bypass: enabled (?ngrok-skip-browser-warning=1)
+
+════════════════════════════════════════
+✅ Ready — place a chip on the reader...
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 042A426A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : ISO14443A_7B_UNKNOWN       ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  ℹ️  Could not read chip info
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (with Le) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (no Le) transport failed (no APDU response)
+  🧩 Detected card profile: ISO14443A_7B_UNKNOWN
+  🧩 Registration chip_type: NTAG215
+  ⚠️  WiFi not connected - cannot register tag
+  ⚠️  Registration failed, fallback to local URL writing
+  ℹ️  Non-NTAG424 card: using scan URL (no SUN/CMAC)
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/042A426A421890?ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ℹ️  Using NTAG2xx page writer (legacy Type 2)
+  🔍 Reading current Capability Container...
+  ⚠️  Cannot read CC page - possible communication issue
+  ℹ️  Attempting to write anyway...
+  ❌ Failed to write CC - [0;33m[ 13416][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+chip may be damaged or locked
+❌ Configuration failed!
+   → Try placing the chip again
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 042A426A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : ISO14443A_7B_UNKNOWN       ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  ℹ️  Could not read chip info
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (with Le) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (no Le) transport failed (no APDU response)
+  🧩 Detected card profile: ISO14443A_7B_UNKNOWN
+  🧩 Registration chip_type: NTAG215
+  ⚠️  WiFi not connected - cannot register tag
+  ⚠️  Registration failed, fallback to local URL writing
+  ℹ️  Non-NTAG424 card: using scan URL (no SUN/CMAC)
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/042A426A421890?ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ℹ️  Using NTAG2xx page writer (legacy Type 2)
+  🔍 Reading current Capability Container...
+  ⚠️  Cannot read CC page - possible communication issue
+  ℹ️  Attempting to write anyway...
+  ❌ Failed to write CC - chip may be damaged or locked
+❌ Configuration failed!
+   → Try placing the chip again
+════════════════════════════════════════
+
+[0;33m[ 15855][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+ℹ️  Chip removed — ready for next chip
+
+[0;33m[ 18285][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+[0;33m[ 20715][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+[0;33m[ 23144][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+[0;33m[ 25574][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+[0;33m[ 28004][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+[0;33m[ 30434][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+[0;33m[ 32864][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+[0;33m[ 35293][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+[0;33m[ 37723][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║ NFC PROVISIONER  —  MULTI CHIP       ║
+╠════════════════════════════════════════╣
+║ ESP32 + PN532 (SPI)                   ║
+╚════════════════════════════════════════╝
+
+🔧 Initializing PN532...
+✅ PN532 firmware v50.1
+✅ PN532 ready
+
+🔧 Connecting to WiFi...
+   SSID: C
+....[0;33m[  3698][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  6129][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  8559][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[ 10989][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.
+⚠️  WiFi failed (server provisioning will fail)
+
+📋 Active configuration:
+   Protocol : https://
+   Domain   : unuseable-brysen-kittenishly.ngrok-free.dev
+   Register : http://192.168.137.1:5002/api/v1/verify/provision
+   Key API  : http://192.168.137.1:5002/api/v1/verify/provision-keys
+   SUN URL  : https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u={UID}&c={CTR}&s={MAC}&r=1&ngrok-skip-browser-warning=1
+   Scan URL : https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/{UID}?ngrok-skip-browser-warning=1
+   Ngrok bypass: enabled (?ngrok-skip-browser-warning=1)
+
+════════════════════════════════════════
+✅ Ready — place a chip on the reader...
+════════════════════════════════════════
+
+[0;33m[ 13419][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+[0;33m[ 15849][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║ NFC PROVISIONER  —  MULTI CHIP       ║
+╠════════════════════════════════════════╣
+║ ESP32 + PN532 (SPI)                   ║
+╚════════════════════════════════════════╝
+
+🔧 Initializing PN532...
+✅ PN532 firmware v50.1
+✅ PN532 ready
+
+🔧 Connecting to WiFi...
+   SSID: C
+....[0;33m[  3677][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  6108][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  8538][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[ 10968][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.
+⚠️  WiFi failed (server provisioning will fail)
+
+📋 Active configuration:
+   Protocol : https://
+   Domain   : unuseable-brysen-kittenishly.ngrok-free.dev
+   Register : http://192.168.137.1:5002/api/v1/verify/provision
+   Key API  : http://192.168.137.1:5002/api/v1/verify/provision-keys
+   SUN URL  : https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u={UID}&c={CTR}&s={MAC}&r=1&ngrok-skip-browser-warning=1
+   Scan URL : https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/{UID}?ngrok-skip-browser-warning=1
+   Ngrok bypass: enabled (?ngrok-skip-browser-warning=1)
+
+════════════════════════════════════════
+✅ Ready — place a chip on the reader...
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 042A426A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : ISO14443A_7B_UNKNOWN       ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  ℹ️  Could not read chip info
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (with Le) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (no Le) transport failed (no APDU response)
+  🧩 Detected card profile: ISO14443A_7B_UNKNOWN
+  🧩 Registration chip_type: NTAG215
+  ✅ Card registered on server
+  ℹ️  Non-NTAG424 card: using scan URL (no SUN/CMAC)
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/042A426A421890?ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ℹ️  Using NTAG2xx page writer (legacy Type 2)
+  🔍 Reading current Capability Container...
+  ⚠️  Cannot read CC page - possible communication issue
+  ℹ️  Attempting to write anyway...
+  ❌ Failed to write CC - chip may be damaged or locked
+❌ Configuration failed!
+   → Try placing the chip again
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║ NFC PROVISIONER  —  MULTI CHIP       ║
+╠════════════════════════════════════════╣
+║ ESP32 + PN532 (SPI)                   ║
+╚════════════════════════════════════════╝
+
+🔧 Initializing PN532...
+✅ PN532 firmware v50.1
+✅ PN532 ready
+
+🔧 Connecting to WiFi...
+   SSID: C
+..
+✅ WiFi connected  →  192.168.137.31
+
+📋 Active configuration:
+   Protocol : https://
+   Domain   : unuseable-brysen-kittenishly.ngrok-free.dev
+   Register : http://192.168.137.1:5002/api/v1/verify/provision
+   Key API  : http://192.168.137.1:5002/api/v1/verify/provision-keys
+   SUN URL  : https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u={UID}&c={CTR}&s={MAC}&r=1&ngrok-skip-browser-warning=1
+   Scan URL : https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/{UID}?ngrok-skip-browser-warning=1
+   Ngrok bypass: enabled (?ngrok-skip-browser-warning=1)
+
+════════════════════════════════════════
+✅ Ready — place a chip on the reader...
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 0471606A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : ISO14443A_7B_UNKNOWN       ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  ℹ️  Could not read chip info
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (with Le) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (no Le) transport failed (no APDU response)
+  🧩 Detected card profile: ISO14443A_7B_UNKNOWN
+  🧩 Registration chip_type: NTAG215
+  ✅ Card registered on server
+  ℹ️  Non-NTAG424 card: using scan URL (no SUN/CMAC)
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/0471606A421890?ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ℹ️  Using NTAG2xx page writer (legacy Type 2)
+  🔍 Reading current Capability Container...
+  ⚠️  Cannot read CC page - possible communication issue
+  ℹ️  Attempting to write anyway...
+  ❌ Failed to write CC - chip may be damaged or locked
+❌ Configuration failed!
+   → Try placing the chip again
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 08EB193A                  ║
+║ UID length : 4 bytes                    ║
+║ Type       : MIFARE Classic           ║
+╚════════════════════════════════════════╝
+⚡ Configuring MIFARE Classic chip...
+  ✅ Card registered on server
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/08EB193A?ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  📝 Writing MAD (MIFARE Application Directory)...
+  ❌ MAD Auth failed for block 1
+❌ MIFARE configuration failed!
+   → Card may be locked or non-default key
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 0471606A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : ISO14443A_7B_UNKNOWN       ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  ℹ️  Could not read chip info
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (with Le) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (no Le) transport failed (no APDU response)
+  🧩 Detected card profile: ISO14443A_7B_UNKNOWN
+  🧩 Registration chip_type: NTAG215
+  ℹ️  Card already registered, continue with configuration
+  ℹ️  Non-NTAG424 card: using scan URL (no SUN/CMAC)
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/0471606A421890?ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ℹ️  Using NTAG2xx page writer (legacy Type 2)
+  🔍 Reading current Capability Container...
+  ⚠️  Cannot read CC page - possible communication issue
+  ℹ️  Attempting to write anyway...
+  ❌ Failed to write CC - chip may be damaged or locked
+❌ Configuration failed!
+   → Try placing the chip again
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║ NFC PROVISIONER  —  MULTI CHIP       ║
+╠════════════════════════════════════════╣
+║ ESP32 + PN532 (SPI)                   ║
+╚════════════════════════════════════════╝
+
+🔧 Initializing PN532...
+✅ PN532 firmware v50.1
+✅ PN532 ready
+
+🔧 Connecting to WiFi...
+   SSID: C
+.
+✅ WiFi connected  →  192.168.137.31
+
+📋 Active configuration:
+   Protocol : https://
+   Domain   : unuseable-brysen-kittenishly.ngrok-free.dev
+   Register : http://192.168.137.1:5002/api/v1/verify/provision
+   Key API  : http://192.168.137.1:5002/api/v1/verify/provision-keys
+   SUN URL  : https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u={UID}&c={CTR}&s={MAC}&r=1&ngrok-skip-browser-warning=1
+   Scan URL : https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/{UID}?ngrok-skip-browser-warning=1
+   Ngrok bypass: enabled (?ngrok-skip-browser-warning=1)
+
+════════════════════════════════════════
+✅ Ready — place a chip on the reader...
+════════════════════════════════════════
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 042A426A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : ISO14443A_7B_UNKNOWN       ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  ℹ️  Could not read chip info
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (with Le) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (no Le) transport failed (no APDU response)
+  🧩 Detected card profile: ISO14443A_7B_UNKNOWN
+  🧩 Registration chip_type: NTAG215
+  ℹ️  Card already registered, continue with configuration
+  ℹ️  Non-NTAG424 card: using scan URL (no SUN/CMAC)
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/042A426A421890?ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ℹ️  Using NTAG2xx page writer (legacy Type 2)
+  🔍 Reading current Capability Container...
+  ⚠️  Cannot read CC page - possible communication issue
+  ℹ️  Attempting to write anyway...
+  ❌ Failed to write CC - chip may be damaged or locked
+❌ Configuration failed!
+   → Try placing the chip again
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 0471606A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : ISO14443A_7B_UNKNOWN       ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  ℹ️  Could not read chip info
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (with Le) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (no Le) transport failed (no APDU response)
+  🧩 Detected card profile: ISO14443A_7B_UNKNOWN
+  🧩 Registration chip_type: NTAG215
+  ℹ️  Card already registered, continue with configuration
+  ℹ️  Non-NTAG424 card: using scan URL (no SUN/CMAC)
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/0471606A421890?ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ℹ️  Using NTAG2xx page writer (legacy Type 2)
+  🔍 Reading current Capability Container...
+  ⚠️  Cannot read CC page - possible communication issue
+  ℹ️  Attempting to write anyway...
+  ❌ Failed to write CC - chip may be damaged or locked
+❌ Configuration failed!
+   → Try placing the chip again
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+

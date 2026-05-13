@@ -1,0 +1,49 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+WiFi configured: YES
+API base configured: YES
+API key configured: NO
+PN532
+Firmware: 1.6
+WiFi connecting: C
+....[0;33m[  2673][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5105][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  7537][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+...
+WiFi OK: 192.168.137.124
+Tap NTAG424 to start...
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+API fetch failed HTTP 401
+{
+  "code": "UNAUTHORIZED",
+  "message": "Missing authentication token or API key",
+  "requestId": "88b646dd-d632-4998-a2f2-18a3ece78aa2",
+  "status": 401
+}
+
+
+Current target keys (API required but sync failed)
+KEY0_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY1_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY2_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY3_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+=========== PROVISION SUMMARY ===========
+  WIFI: [PASS]
+  API FETCH: [FAIL]
+  KEY CHANGE: [SKIP]
+  NDEF WRITE: [SKIP]
+  SDM CONFIG: [SKIP]
+  API BACKUP: [SKIP]
+  RESULT: FAILED (API key sync)
+=========================================

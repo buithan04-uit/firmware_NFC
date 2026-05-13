@@ -1,0 +1,283 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+API base: http://10.102.244.107:5002
+API register path: /api/v1/verify/provision
+API keys path: /api/v1/verify/provision-keys
+API key configured: YES
+PN532
+Firmware: 1.6
+WiFi connecting: C
+..[0;33m[  1393][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 39 - TIMEOUT[0m
+.....[0;33m[  3825][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  6255][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..[0;33m[  7286][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 2 - AUTH_EXPIRE[0m
+....[0;33m[  9716][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+WiFi failed. Will use fallback local URL/keys.
+Tap NTAG424 to start...
+[0;33m[ 12146][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+API base: http://10.102.244.107:5002
+API register path: /api/v1/verify/provision
+API keys path: /api/v1/verify/provision-keys
+API key configured: YES
+PN532
+Firmware: 1.6
+WiFi connecting: C
+....[0;33m[  2668][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5100][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....
+WiFi OK: 192.168.137.181
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?u=00000000000000&c=000000&s=0000000000000000
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E0 91 9E E3 4E 9C 17 CC 60 CF 89 D5 3B 39 0E 95 57 B5 01 14 DE 8E 02 BC AC C9 22 2E A8 A6 41 4A 00  @.��.. ����N�.�`ω�;9.�W�..ގ.���".��AJ.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 F0 AB D9 28 71 1E 8B 33 3C 7C 7B B0 90 72 53 D9 21 4F B0 38 DE 15 D2 B6 5E 50 E6 4B ED 3A F0 EF 00  @.��.. ��(q.�3<|{��rS�!O�8�.Ҷ^P�K�:��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 A5 1B 8F B9 89 F8 CB 55 91 22 A8 E8 45 27 AE AC 3C 1F F2 8F 78 B3 D9 F7 9A 94 69 29 C0 52 EB CB 00  @.��.. �.�����U�"��E'��<.�x�����i)�R��.
+Received: 00 00 FF 25 DB D5 41 00 4B 93 73 55 28 41 44 0F F8 81 B0 D1 21 55 56 CA 88 AD 47 E0 02 58 B5 7F BD 53 92 54 A0 5C 36 54 91 00  ..�%��A.K�sU(AD.����!UVʈ�G�.X��S�T�\6T�.
+Detected auth key2 cmd=0x71
+Authenticate key0 for key change (admin-only)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 B9 A2 CE 70 16 6E B0 5C 28 7D 8F F6 B2 08 3F 91 78 53 84 E9 3B F0 5C 76 52 21 E1 B7 09 BD C8 6A 00  @.��.. ���p.n�\(}���.?�xS��;�\vR!�.��j.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Skip key change: admin key is not available on this tag.
+Use server-authorized rotation flow (master-key controlled) to rotate keys.
+Authenticate key0 for NDEF update (admin-only)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 28 E8 55 1D 4A 1F 95 ED C0 B0 DB 6B 87 C5 7E DF 53 C4 13 C2 5A 63 49 FD AC E8 F7 B4 79 C9 8D 1E 00  @.��.. (�U.J.�����k��~�S�.�ZcI�����yɍ..
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+NDEF auth failed. Trying unauthenticated NDEF write per soft-policy...
+Writing NDEF bytes: 110
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 6C D1 01 68 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D 66 72 65 65  .ք.6.l�.hU.https://unuseable-brysen-kittenishly.ngrok-free
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 36 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 3D 30 30 30 30 30 30 26 73 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք66.dev/verify?u=00000000000000&c=000000&s=00000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+108: 108
+cmd_counter: 2
+PCD->PICC:00 D6 84 6C 02 30 30  .քl.00
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings (admin-only)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 0F 0A AD 0C D2 4B FD 40 64 8E 87 26 80 49 54 BB 84 E2 23 93 04 5B D5 1D 93 AC DA 1B F3 09 CA 55 00  @.��.. ..�.�K�@d��&�IT���#�.[�.���.�.�U.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Skip SDM config: admin key is not available on this tag.
+Use server-authorized rotation/recovery to obtain current admin key0 before SDM update.
+Provision flow done. Remove and tap again for a new run.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ⏭️ SKIP
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ✅ PASS
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ✅ SUCCESS
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?u=00000000000000&c=000000&s=0000000000000000
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 94 17 41 5E E1 8F 73 92 B1 31 D4 7B 3F A8 01 26 9E FA 3C DC 9C A5 D5 7A 78 A3 B4 EA 80 EF 91 8B 00  @.��.. �.A^�s��1�{?�.&��<ܜ��zx���.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 26 60 15 86 8F D1 4D EF E5 BB E6 C0 C8 C3 1E 6E E9 65 CC 7F E8 1A 27 A1 9E 02 64 C2 B0 77 F6 C4 00  @.��.. &`.���M������.n�e��.'��.d°w��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 C3 41 01 0F B7 60 88 26 2F D1 DB 45 53 6D 9F AD B8 6F 5D 06 F3 9A 9B 9A B9 5F 0F 4A 0B 7E F3 E3 00  @.��.. �A..�`�&/��ESm���o].󚛚�_.J.~��.
+Received: 00 00 FF 25 DB D5 41 00 0E A8 1A 6A 94 DC 2F 32 A0 12 63 91 C8 BF D4 C8 3A 2B E0 7D 5A 54 3E F7 76 7A D6 B6 1A 19 E2 61 91 00  ..�%��A..�.j��/2�.c�ȿ��:+�}ZT>�vzֶ..�a�.
+Detected auth key2 cmd=0x71
+Authenticate key0 for key change (admin-only)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 5D EC AE 91 68 1C EE 64 CB 97 DA CD 6C 65 64 15 C1 4E 8C 58 43 7E 3D 22 46 43 D2 82 8D 4A 9B 29 00  @.��.. ]쮑h.�d˗��led.�N�XC~="FC҂�J�).
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Skip key change: admin key is not available on this tag.
+Use server-authorized rotation flow (master-key controlled) to rotate keys.
+Authenticate key0 for NDEF update (admin-only)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 0A 1C 73 2E 3C E7 64 77 25 28 D7 5F AC D2 5F 4A 48 2C 61 3C C2 2E D7 B4 13 4B A4 6E 53 53 68 F0 00  @.��.. ..s.<�dw%(�_��_JH,a<�.״.K�nSSh�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+NDEF auth failed. Trying unauthenticated NDEF write per soft-policy...
+Writing NDEF bytes: 110
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 6C D1 01 68 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D 66 72 65 65  .ք.6.l�.hU.https://unuseable-brysen-kittenishly.ngrok-free
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 36 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 3D 30 30 30 30 30 30 26 73 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք66.dev/verify?u=00000000000000&c=000000&s=00000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+108: 108
+cmd_counter: 2
+PCD->PICC:00 D6 84 6C 02 30 30  .քl.00
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings (admin-only)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 18 E5 06 0B 81 0B 19 99 C6 03 47 7C A1 29 27 4F EB 16 5D 20 FF 35 9E 7F B4 40 9A 8A 70 29 BA 36 00  @.��.. .�..�..��.G|�)'O�.] �5��@��p)�6.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Skip SDM config: admin key is not available on this tag.
+Use server-authorized rotation/recovery to obtain current admin key0 before SDM update.
+Provision flow done. Remove and tap again for a new run.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ⏭️ SKIP
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ✅ PASS
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ✅ SUCCESS
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?u=00000000000000&c=000000&s=0000000000000000
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 EB 3F 91 36 98 FE 6B 3E 6C 05 B9 EE AC 37 8D A7 41 E7 CB 25 3D 64 0C D3 5A E3 50 C3 75 26 11 0B 00  @.��.. �?�6��k>l.��7��A��%=d.�Z�P�u&...
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 74 5B 07 81 62 89 75 50 1A 16 FD 29 51 0E 21 2F 3C 80 00 22 D1 C6 74 DB 74 E8 CC 10 30 78 E1 F4 00  @.��.. t[.�b�uP..�)Q.!/<�."��t�t��.0x��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 37 C4 71 57 AD 96 BA D9 9F 25 08 2E 5B EF 16 20 37 74 03 35 14 02 2B A8 B6 C7 C9 16 85 49 A9 A2 00  @.��.. 7�qW���ٟ%..[�. 7t.5..+����.�I��.
+Received: 00 00 FF 25 DB D5 41 00 6C D0 11 3F A8 1F B6 E4 A3 6C 3E 35 28 05 CA 81 E2 82 86 2B 4C 76 37 8E 76 1A 0E 6D D0 39 39 64 91 00  ..�%��A.l�.?�.��l>5(.ʁ₆+Lv7�v..m�99d�.
+Detected auth key2 cmd=0x71
+Authenticate key0 for key change (admin-only)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 6F FD B8 65 EE BA 37 D9 00 C2 BB 35 78 19 38 50 D5 7A 89 53 BF 99 F3 16 0B 0A A5 93 78 4E 47 DF 00  @.��.. o��e�7�.»5x.8P�z�S���...��xNG�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Skip key change: admin key is not available on this tag.
+Use server-authorized rotation flow (master-key controlled) to rotate keys.
+Authenticate key0 for NDEF update (admin-only)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 74 6B 03 24 97 00 26 26 99 DC DF EE BC 25 48 2E C5 D0 CD 01 E8 3E 02 5B 44 5E 6D FA 15 DD 1E 92 00  @.��.. tk.$�.&&����%H.���.�>.[D^m�.�.�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+NDEF auth failed. Trying unauthenticated NDEF write per soft-policy...
+Writing NDEF bytes: 110
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 6C D1 01 68 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D 66 72 65 65  .ք.6.l�.hU.https://unuseable-brysen-kittenishly.ngrok-free
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 36 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 3D 30 30 30 30 30 30 26 73 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք66.dev/verify?u=00000000000000&c=000000&s=00000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+108: 108
+cmd_counter: 2
+PCD->PICC:00 D6 84 6C 02 30 30  .քl.00
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings (admin-only)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 84 4A 2B B3 7F 07 61 9A DA CC 1D 06 A5 96 E6 EC A2 5D 83 C1 47 B4 02 71 B4 71 85 9F D3 6B 91 DE 00  @.��.. �J+�.a���..����]��G�.q�q���k��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Skip SDM config: admin key is not available on this tag.
+Use server-authorized rotation/recovery to obtain current admin key0 before SDM update.
+Provision flow done. Remove and tap again for a new run.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ⏭️ SKIP
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ✅ PASS
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ✅ SUCCESS
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?u=00000000000000&c=000000&s=0000000000000000
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 95 68 AD 7D 36 E3 AC 46 C5 E6 E1 B2 82 B0 68 EC 65 59 3E 6D 39 AE 3E 5F 56 B3 B7 1E C9 93 46 60 00  @.��.. �h�}6�F��ᲂ�h�eY>m9�>_V��.ɓF`.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 8F BC 0C 10 9E 3C AD B6 13 C6 93 B2 C1 FA 18 27 06 44 91 B9 08 F9 32 4D 60 18 F8 25 1C 84 12 A3 00  @.��.. ��..�<��.Ɠ���.'.D��.�2M`.�%.�.�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 34 FD 9E 19 08 28 43 F6 FA 32 7F 83 44 CF 2C 78 E6 9D C7 D7 4C D0 68 70 06 A4 46 D9 85 4B 9F 7B 00  @.��.. 4��..(C��2�D�,x���L�hp.�FمK�{.
+Received: 00 00 FF 25 DB D5 41 00 AE 9F 60 A0 D0 C4 81 1B 67 58 23 54 3A 0B A9 C0 35 0D 5F 4E FC 70 45 AD EC BC 02 8B B5 A2 03 DC 91 00  ..�%��A.��`��ā.gX#T:.��5._N�pE��.���.ܑ.
+Detected auth key2 cmd=0x71
+Authenticate key0 for key change (admin-only)
+Authenticate failed.
+Skip key change: admin key is not available on this tag.
+Use server-authorized rotation flow (master-key controlled) to rotate keys.
+Authenticate key0 for NDEF update (admin-only)
+Authenticate failed.
+NDEF auth failed. Trying unauthenticated NDEF write per soft-policy...
+Writing NDEF bytes: 110
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 6C D1 01 68 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D 66 72 65 65  .ք.6.l�.hU.https://unuseable-brysen-kittenishly.ngrok-free
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 36 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 3D 30 30 30 30 30 30 26 73 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք66.dev/verify?u=00000000000000&c=000000&s=00000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+108: 108
+cmd_counter: 2
+PCD->PICC:00 D6 84 6C 02 30 30  .քl.00
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings (admin-only)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D3 05 20 FD 9D B7 7F D2 9D A3 62 CF 24 F3 5D F9 2E CF 5F 32 EF 33 86 4F C6 21 1A 88 A5 67 67 91 00  @.��.. �. ���ҝ�b�$�]�.�_2�3�O�!.��gg�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Skip SDM config: admin key is not available on this tag.
+Use server-authorized rotation/recovery to obtain current admin key0 before SDM update.
+Provision flow done. Remove and tap again for a new run.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ⏭️ SKIP
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ✅ PASS
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ✅ SUCCESS
+============================================
+Tag is not NTAG424.

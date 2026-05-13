@@ -1,0 +1,92 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+PN532
+Firmware: 1.6
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 A8 40 12 14 DA 7A 70 C5 59 12 17 66 D0 5D 02 53 A2 FA 48 87 3F 68 7D 57 6A 57 15 91 27 45 F2 D7 00  @.��.. �@..�zp�Y..f�].S��H�?h}WjW.�'E��.
+Received: 00 00 FF 25 DB D5 41 00 6F 25 3F BE CB 2F 64 D4 AF CB 25 A1 B3 CD 30 27 4C AD A7 C9 B2 4C 2B D7 2E C1 A2 8C 48 25 F6 B3 91 00  ..�%��A.o%?��/dԯ�%���0'L��ɲL+�.���H%���.
+Detected auth key1 cmd=0x71
+Authenticate key0 for key change
+Authenticate failed.
+Fallback authenticate key1 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 61 E9 82 35 BC C2 D9 A9 29 15 41 D7 17 FE 8C 04 69 5D D0 4D 4E 66 BA C0 13 32 8E 89 0E DF 5C 84 00  @.��.. a�5��٩).A�.��.i]�MNf��.2��.�\�.
+Received: 00 00 FF 25 DB D5 41 00 29 69 AB 0A 9A C4 77 53 A9 DD 29 15 19 78 30 20 C2 B2 35 B1 04 9B 30 16 D2 70 C6 AD E5 6F 24 14 91 00  ..�%��A.)i�.��wS��)..x0 ²5�.�0.�pƭ�o$.�.
+Fallback authenticate OK.
+Changing keys (test flow 00..00 -> 00..00)...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 71 18 76 45 6C 1A 78 70 5A 80 AD 6D 88 9E 7C 5C C7 E1 83 D0 62 BE D3 7E 52 9F C4 58 DA 4D 18 46 25 64 BE 6A EB 6B 0C 72 00  ��..).q.vEl.xpZ��m��|\���b��~R��X�M.F%d�j�k.r.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 B5 3E D5 FD D7 DC 55 E3 22 30 B8 3E 77 1A DC 70 67 61 5D D6 CF 24 17 29 0B 9D AA EF 40 91 FE 5D 55 35 B9 D6 5C 46 B0 31 00  ��..).�>����U�"0�>w.�pga]��$.).���@��]U5��\F�1.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 7B 7B B4 98 A9 C5 1B 17 08 AA 69 9C EC 73 5C 07 8E 4D 91 38 D8 E2 71 4D 05 CF 2B FF A8 A4 2F 27 37 4D A1 4A 75 4C C7 5F 00  ��..).{{����...�i��s\.�M�8��qM.�+���/'7M�JuL�_.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 74 BF 49 8A CC 82 38 31 9F 12 24 A6 76 A4 84 9F 05 ED 1B EE 33 D8 2A F3 39 B7 6F E4 F4 C0 3A C2 A3 5E 48 5C AE AB 82 5E 00  ��..).t�I�̂81�.$�v���.�.�3�*�9�o���:£^H\���^.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+ChangeKey sequence failed.
+Stop due to key change error.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 B1 32 C7 56 67 9A 3A A7 5A 9F B6 18 6D AF AB 14 E5 C7 D0 0D E9 23 00 05 6F E6 9D 42 30 5B CD 53 00  @.��.. �2�Vg�:�Z��.m��.���.�#..o�B0[�S.
+Received: 00 00 FF 25 DB D5 41 00 2B EA 65 C8 99 1E 38 39 9C D5 F6 2B CE 02 E6 04 03 43 82 C5 35 AA FC 43 F4 50 48 D8 F3 ED 6B E2 91 00  ..�%��A.+�eș.89���+�.�..C��5��C�PH���k�.
+Detected auth key1 cmd=0x71
+Authenticate key0 for key change
+Authenticate failed.
+Fallback authenticate key1 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 03 BA C4 EC B3 C4 98 F1 B5 5B 44 91 2B 14 ED 9B 71 DF 9B E7 C3 C5 08 14 0D 6A 34 A0 08 30 51 D9 00  @.��.. .���Ę�[D�+.�qߛ���...j4�.0Q�.
+Received: 00 00 FF 25 DB D5 41 00 E2 B4 BB 4E E8 18 DF A7 47 8C 00 FB EC 51 43 0D 5A 1D 18 2A B6 1A A6 EE F1 94 89 A6 2D 3F 0D E9 91 00  ..�%��A.ⴻN�.ߧG�.��QC.Z..*�.��񔉦-?.�.
+Fallback authenticate OK.
+Changing keys (test flow 00..00 -> 00..00)...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 80 39 AE 66 9C 23 42 86 A1 C7 CF AC 7B 74 AD B0 BB 7E EC A8 51 AF C5 CC D4 BC 84 34 24 DB 50 C2 0C BD 6A 75 25 92 28 15 00  ��..).�9�f�#B���Ϭ{t���~�Q���Լ�4$�P�.�ju%�(..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 50 B3 21 79 43 B5 E6 BC 91 F0 C4 49 56 E8 1F DB 04 AC 70 69 96 97 F8 7F A4 24 3C B5 86 5A 59 76 61 77 7E B8 D6 76 FF BF 00  ��..).P�!yC�漑��IV�.�.�pi����$<��ZYvaw~��v��.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 6B 51 E2 10 81 55 5D B2 73 17 22 09 CD C7 D0 06 66 C7 C7 3F DF D5 04 7B 3F 8E 5B 28 25 50 F8 A4 3F 9A E1 83 46 82 92 D0 00  ��..).kQ�.�U]�s.".���.f��?��.{?�[(%P��?��F���.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 83 A0 68 2C 21 9B 73 A4 0B BF 96 EB 00 85 27 35 92 11 8D 41 6B 34 79 98 E8 3D 70 E2 54 F9 25 D1 D6 41 C0 9F 82 D1 68 51 00  ��..).��h,!�s�.���.�'5�.�Ak4y��=p�T�%��A����hQ.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+ChangeKey sequence failed.
+Stop due to key change error.

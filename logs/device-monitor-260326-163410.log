@@ -1,0 +1,67 @@
+0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+API base: http://10.102.244.107:5002
+API register path: /api/v1/verify/provision
+API keys path: /api/v1/verify/provision-keys
+API key configured: YES
+PN532
+Firmware: 1.6
+WiFi connecting: C
+.
+WiFi OK: 192.168.137.181
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?u=00000000000000&c=000000&s=0000000000000000
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E0 76 9F 7B 72 85 BE 1C 5A C9 F2 12 4C 3B DF 6F 8F 9C 05 BB 5B 12 BF 5C 04 9A 62 1D 89 64 13 0A 00  @.��.. �v�{r��.Z��.L;�o��.�[.�\.�b.�d...
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 7B A1 11 A4 14 61 67 03 6E 90 F1 C0 DE 9B 54 72 F6 74 CE B8 56 9C 49 CD C1 55 85 8E DD A3 C4 71 00  @.��.. {�.�.ag.n���ޛTr�tθV�I��U��ݣ�q.
+Received: 00 00 FF 25 DB D5 41 00 1C BD A4 BE EB 74 B3 EC A7 9E 50 4A 09 AF 97 01 43 FB 44 19 C6 8F 08 CB B4 87 A3 5B 7C 30 21 EF 91 00  ..�%��A..����t�짞PJ.��.C�D.Ə.˴��[|0!�.
+Detected auth key2 cmd=0x71
+Authenticate key0 for key change (admin-only)
+Authenticate failed.
+Skip key change: admin key is not available on this tag.
+Use server-authorized rotation flow (master-key controlled) to rotate keys.
+Authenticate key0 for NDEF update (admin-only)
+Authenticate failed.
+NDEF auth failed. Trying unauthenticated NDEF write per soft-policy...
+Writing NDEF bytes: 110
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 6C D1 01 68 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D 66 72 65 65  .ք.6.l�.hU.https://unuseable-brysen-kittenishly.ngrok-free
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 36 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 3D 30 30 30 30 30 30 26 73 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք66.dev/verify?u=00000000000000&c=000000&s=00000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+108: 108
+cmd_counter: 2
+PCD->PICC:00 D6 84 6C 02 30 30  .քl.00
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings (admin-only)
+Authenticate failed.
+Skip SDM config: admin key is not available on this tag.
+Use server-authorized rotation/recovery to obtain current admin key0 before SDM update.
+Provision flow done. Remove and tap again for a new run.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ⏭️ SKIP
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ✅ PASS
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ✅ SUCCESS
+============================================

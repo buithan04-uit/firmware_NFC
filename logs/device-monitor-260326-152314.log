@@ -1,0 +1,181 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+API base: http://10.102.244.107:5002
+API register path: /api/v1/verify/provision
+API keys path: /api/v1/verify/provision-keys
+API key configured: YES
+PN532
+Firmware: 1.6
+WiFi connecting: C
+....[0;33m[  2666][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5098][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+WiFi OK: 192.168.137.15
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+http://localhost:3000/verify?u=00000000000000&c=000000&s=0000000000000000
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 0E 59 9A A3 48 70 6D EB F4 31 2C 35 19 BC 02 9E D1 25 15 B4 F2 20 46 2F FB A5 27 1A 91 39 EA 21 00  @.��.. .Y��Hpm��1,5.�.��%.�� F/��'.�9�!.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 C0 06 EE 55 EF BC 3F DF A9 0B D0 31 98 D6 0F FA 9F E8 95 2F 54 C6 EF 7E 08 DF 82 FE 0F 61 97 B4 00  @.��.. �.�U�?ߩ.�1��.���/T��~.߂�.a��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change (admin-only)
+Authenticate failed.
+Skip key change: admin key is not available on this tag.
+Use server-authorized rotation flow (master-key controlled) to rotate keys.
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ⏭️ SKIP
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for NDEF write)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+http://localhost:3000/verify?u=00000000000000&c=000000&s=0000000000000000
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 01 22 19 6C 17 E1 32 A9 50 E4 59 A6 3B 01 B6 6E 2C 9E 85 09 46 FD 27 9D B7 2C 48 33 D4 A8 15 BE 00  @.��.. .".l.�2�P�Y�;.�n,��.F�'��,H3Ԩ.�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E8 BA 78 74 71 B7 83 CF 31 A7 AB 45 73 19 5F E8 40 40 A2 A5 16 76 22 64 D4 D8 20 DE 6C FB 6C 48 00  @.��.. �xtq���1��Es._�@@��.v"d�� �l�lH.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 3F 7C 64 5F DD C8 76 E8 BE D1 0A 7B 3E 3F 0B 6A C4 71 71 BF 94 6B C9 3D B8 D7 B3 F9 B1 4F 4F 09 00  @.��.. ?|d_��v��.{>?.j�qq��k�=�׳��OO..
+Received: 00 00 FF 25 DB D5 41 00 70 E5 E4 4D E0 02 85 27 92 77 A9 1E 6D 2A B2 A2 88 D7 28 33 70 17 BD 34 19 5D 92 17 26 CA 8B E7 91 00  ..�%��A.p��M�.�'�w�.m*����(3p.�4.]�.&ʋ�.
+Detected auth key2 cmd=0x71
+Authenticate key0 for key change (admin-only)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 B9 F8 61 D3 D6 6D DE 2B C8 D8 CA 82 CC 41 1E F1 55 4E 0A 6B C4 CA CB 9F 4E 82 72 A7 4E D8 B8 4F 00  @.��.. ��a��m�+��ʂ�A.�UN.k��˟N�r�NظO.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Skip key change: admin key is not available on this tag.
+Use server-authorized rotation flow (master-key controlled) to rotate keys.
+Authenticate key0 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 C1 70 26 CE 88 13 2C 38 B4 48 21 19 8F E6 75 B6 D9 9B B3 E1 73 BE 47 46 71 A5 FC C9 04 13 F6 1E 00  @.��.. �p&Έ.,8�H!.��u�ٛ��s�GFq���..�..
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Fallback authenticate key2 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 7A 2B A8 A7 B5 39 69 E9 5F 0E 93 BB 8A E5 EE 57 96 0E CC 43 82 32 6D E6 5E A0 7C BA 22 34 70 96 00  @.��.. z+���9i�_.�����W�.�C�2m�^�|�"4p�.
+Received: 00 00 FF 25 DB D5 41 00 0C E6 AC C4 93 61 59 DD 81 70 40 20 E3 93 34 89 C8 84 4D 86 3A D8 1C 35 48 7F 3F 5E 31 24 17 3C 91 00  ..�%��A..�ēaY݁p@ �4�ȄM�:�.5H?^1$.<�.
+Fallback authenticate OK.
+Writing NDEF bytes: 80
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 4E D1 01 4A 55 00 68 74 74 70 3A 2F 2F 6C 6F 63 61 6C 68 6F 73 74 3A 33 30 30 30 2F 76 65 72 69 66 79 3F 75 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63  .ք.6.N�.JU.http://localhost:3000/verify?u=00000000000000&c
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 1A 3D 30 30 30 30 30 30 26 73 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք6.=000000&s=0000000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings (admin-only)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 48 41 93 79 0E 94 35 EF 9E 5F 18 6F BD B0 B3 DF 62 50 87 46 D8 5D F6 87 72 FF BF 1B 3F 82 C7 83 00  @.��.. HA�y.�5�_.o����bP�F�]��r��.?�ǃ.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Skip SDM config: admin key is not available on this tag.
+Use server-authorized rotation/recovery to obtain current admin key0 before SDM update.
+Provision flow done. Remove and tap again for a new run.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ⏭️ SKIP
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ✅ PASS
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ✅ SUCCESS
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+http://localhost:3000/verify?u=00000000000000&c=000000&s=0000000000000000
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 B8 D8 A8 BA E0 4C 90 06 68 FF 0E 15 FA 97 BD 37 46 0B 82 92 15 EC CD 6E C1 C4 E5 40 26 B2 87 EB 00  @.��.. �ب��L�.h�..���7F.��.��n���@&���.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 57 19 C3 1A 49 53 B2 03 A7 77 9F 78 CC 9B FF F7 FC 27 E7 45 56 24 DC DE 6E C3 B1 20 1C 8C 4A 35 00  @.��.. W.�.IS�.�w�x̛���'�EV$��nñ .�J5.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 06 4D 1D 51 CE 66 40 9E 93 E1 A6 C0 D8 7F FD C2 08 E3 EC B9 E3 DB 56 A5 E6 B8 7A D0 6C 4E F3 5D 00  @.��.. .M.Q�f@�������.����V��z�lN�].
+Received: 00 00 FF 25 DB D5 41 00 C1 37 7B 79 D8 C2 5C 0D 15 42 0D 92 76 5C 52 DE 7B 55 56 F5 6D 81 AD 34 40 C8 D9 13 38 3C AE 35 91 00  ..�%��A.�7{y��\..B.�v\R�{UV�m��4@��.8<�5�.
+Detected auth key2 cmd=0x71
+Authenticate key0 for key change (admin-only)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 63 8B 70 52 77 FD 63 7A 61 D2 F0 0C A2 7D C6 14 97 B9 2A 33 CF 69 37 18 14 17 25 8E 18 BA 86 C3 00  @.��.. c�pRw�cza��.�}�.��*3�i7...%�.���.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Skip key change: admin key is not available on this tag.
+Use server-authorized rotation flow (master-key controlled) to rotate keys.
+Authenticate key0 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 4A 34 95 96 D2 B1 C0 9C 8E FD D4 39 51 C5 49 12 22 29 36 AF 86 1A 28 58 D4 A2 A3 3D 65 AE 62 14 00  @.��.. J4��ұ�����9Q�I.")6��.(XԢ�=e�b..
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Fallback authenticate key2 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 79 9E F1 33 D0 D9 06 33 1B B5 EF B4 FD 93 7F 54 3A 60 5A E5 B4 B9 79 ED E3 63 F4 F9 91 B2 D7 0E 00  @.��.. y��3��.3.����T:`Z崹y��c�����..
+Received: 00 00 FF 25 DB D5 41 00 56 D4 FA 17 F3 CC 8F 68 36 E1 B3 00 8D 54 2B B7 BC E2 F5 BF 33 B2 60 8E 6E 97 45 AD 5E F6 6F CD 91 00  ..�%��A.V��.�̏h6�.�T+�����3�`�n�E�^�o͑.
+Fallback authenticate OK.
+Writing NDEF bytes: 80
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 4E D1 01 4A 55 00 68 74 74 70 3A 2F 2F 6C 6F 63 61 6C 68 6F 73 74 3A 33 30 30 30 2F 76 65 72 69 66 79 3F 75 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63  .ք.6.N�.JU.http://localhost:3000/verify?u=00000000000000&c
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 1A 3D 30 30 30 30 30 30 26 73 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք6.=000000&s=0000000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings (admin-only)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E3 DA DA D2 FC 33 E8 22 F7 C2 D3 75 44 AA 49 04 4A 7C C5 46 D0 C3 8F 54 13 12 0D CC 5F E1 AF 90 00  @.��.. �����3�"���uD�I.J|�F�ÏT...�_ᯐ.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Skip SDM config: admin key is not available on this tag.
+Use server-authorized rotation/recovery to obtain current admin key0 before SDM update.
+Provision flow done. Remove and tap again for a new run.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ⏭️ SKIP
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ✅ PASS
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ✅ SUCCESS
+============================================
+Tag is not NTAG424.
+Tag is not NTAG424.
+Tag is not NTAG424.
+Tag is not NTAG424.
+Tag is not NTAG424.
+Tag is not NTAG424.
+Tag is not NTAG424.
+Tag is not NTAG424.
+Tag is not NTAG424.
+Tag is not NTAG424.
+Tag is not NTAG424.

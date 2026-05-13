@@ -1,0 +1,123 @@
+v:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+WiFi SSID configured: YES
+API base configured: YES
+API key configured: YES
+PN532
+Firmware: 1.6
+📶 WiFi connecting: C
+..
+✅ WiFi OK: 192.168.137.55
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+URL_TEMPLATE: https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+
+🔑 Current target keys in use (source: API)
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+KEY2_NEW: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+KEY3_NEW: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 A4 E0 7E E3 BC 3F 61 86 C5 5D AC 3E 6E 06 2A 49 5A B2 96 B0 A3 43 11 1E 24 15 4B 25 E8 9B 43 20 00  @.��.. ��~�?a��]�>n.*IZ����C..$.K%�C .
+Received: 00 00 FF 25 DB D5 41 00 6C 9C 5A 41 D0 68 1F 2E FA 0A 98 61 2B 7B D0 12 B0 E4 88 0D D1 55 8F 33 7A BD 86 02 CC 96 88 DD 91 00  ..�%��A.l�ZA�h..�.�a+{�.��.�U�3z��.̖�ݑ.
+Detected auth key1 cmd=0x71
+Authenticate key0 for NDEF update
+Authenticate failed.
+Fallback authenticate key1 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 EC 26 A1 44 27 8F 5B CC DC CA C9 52 1C 3C F2 78 2D 19 FC E7 BA 44 17 55 31 F0 81 C2 A4 91 06 13 00  @.��.. �&�D'�[����R.<�x-.��D.U1��¤�...
+Received: 00 00 FF 25 DB D5 41 00 FA 67 69 36 A5 1C 38 0E 91 05 F3 C9 71 B4 EB 18 C8 F0 0D 9B 84 28 65 7E E6 33 17 38 78 BA 43 DA 91 00  ..�%��A.�gi6�.8.�.��q��.��.��(e~�3.8x�Cڑ.
+Fallback authenticate OK.
+Writing NDEF bytes: 117
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 73 D1 01 6F 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D 66 72 65 65  .ք.6.s�.oU.https://unuseable-brysen-kittenishly.ngrok-free
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 36 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30  .ք66.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+108: 108
+cmd_counter: 2
+PCD->PICC:00 D6 84 6C 09 30 30 30 30 30 30 30 30 30  .քl.000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings
+Authenticate failed.
+Fallback authenticate key1 for ChangeFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 45 00 F2 70 A1 78 EC A3 C6 00 3D 03 ED 88 1D 3A 67 25 CA B2 2F DA F2 5D F9 C3 BA 74 D4 FF D5 4A 00  @.��.. E.�p�x��.=.�.:g%ʲ/��]�út���J.
+Received: 00 00 FF 25 DB D5 41 00 7F AF 52 72 91 0E 9D 28 2E 81 C0 E6 B5 0F 3C 03 21 FA 73 37 9B EA 93 98 02 29 09 A9 FE CC 6E 1F 91 00  ..�%��A.�Rr�.�(.���.<.!�s7�ꓘ.).���n.�.
+Fallback authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 CE F8 A7 04 AB DC 32 EB 00  ��....���.��2�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 EE A7 0F A5 9F CA 95 1C 91 00  ..�#��A..@��...���F..Y..e..e..�.��ʕ.�.
+Response CMAC ok! (picc == pcd)
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 0D 49 9B 45 07 76 22 BE 00  ��.....I�E.v"�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 2A 3B C8 51 01 7D 85 2B 91 00  ..�#��A..@��...���F..Y..e..e..*;�Q.}�+�.
+Response CMAC ok! (picc == pcd)
+Before ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 2A 3B C8 51 01 7D 85 2B 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Trying ChangeFileSettings variant: spec 2B F1E1 UID+CTR+CMAC (MACInput=MACOffset) + FULL
+FileSettings SDM: 40 E0 EE C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00
+cmd_counter: 2
+PCD->PICC:90 5F 00 00 29 02 B1 7B 72 94 71 52 22 BB F5 0E DB 57 C9 DA 2F EF 1A 8B DC 56 26 9C C4 17 C5 B9 F3 50 45 33 5A 65 70 FD C3 98 27 41 1E FF 00  �_..).�{r�qR"��.�W��/�.��V&��.Ź�PE3Zep�Ø'A.�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+ChangeFileSettings response len: 2
+Authenticate key0 for verify GetFileSettings
+Authenticate failed.
+Fallback authenticate key1 for verify GetFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 FD 22 D7 9A B7 1B C8 6A 4C 5E 54 C8 50 7D FD 31 63 31 75 62 D3 87 2F 85 58 7E 8C A5 1E E1 E1 98 00  @.��.. �"ך�.�jL^T�P}�1c1ubӇ/�X~��.��.
+Received: 00 00 FF 25 DB D5 41 00 50 E5 D8 3C 34 C0 93 AD 41 45 A8 F4 DC 5E B7 5B B0 E6 90 5E 4D 0F EC A0 AE 0F 93 18 E6 20 47 5C 91 00  ..�%��A.P��<4���AE���^�[��^M.젮.�.� G\�.
+Fallback authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 4E B8 CC A8 6A 62 32 41 00  ��....N�̨jb2A.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 28 93 81 90 98 55 0A F1 91 00  ..�#��A..@��...���F..Y..e..e..(����U.�.
+Response CMAC ok! (picc == pcd)
+Verify GetFileSettings len: 32
+Verify GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 28 93 81 90 98 55 0A F1 91 00
+Parsed verify fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 AD 7F AA 3C B9 A1 22 19 00  ��....��<��"..
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 3B EF 76 A5 98 FF BE 9F 91 00  ..�#��A..@��...���F..Y..e..e..;�v������.
+Response CMAC ok! (picc == pcd)
+After ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 3B EF 76 A5 98 FF BE 9F 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Enable SDM OK.
+❌ Key backup failed HTTP 500
+{
+  "code": "INTERNAL_ERROR",
+  "message": "An unexpected error occurred",
+  "requestId": "c7b01192-3960-4698-b888-4c9a92d89012",
+  "status": 500
+}
+
+Provision flow done. Remove and tap again for a new run.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ✅ PASS
+  SDM CONFIG: ✅ PASS
+  RESULT: ✅ SUCCESS
+============================================

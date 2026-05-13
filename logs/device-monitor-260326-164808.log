@@ -1,0 +1,200 @@
+v:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+API base: http://10.102.244.107:5002
+API register path: /api/v1/verify/provision
+API keys path: /api/v1/verify/provision-keys
+API key configured: YES
+PN532
+Firmware: 1.6
+WiFi connecting: C
+....[0;33m[  2669][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5102][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  7533][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  9964][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.
+WiFi failed. Will use fallback local URL/keys.
+Tap NTAG424 to start...
+[0;33m[ 12396][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+[0;33m[ 14827][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+[0;33m[ 17258][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+API base: http://10.102.244.107:5002
+API register path: /api/v1/verify/provision
+API keys path: /api/v1/verify/provision-keys
+API key configured: YES
+PN532
+Firmware: 1.6
+WiFi connecting: C
+.
+WiFi OK: 192.168.137.181
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?u=00000000000000&c=000000&s=0000000000000000
+[RECOVERY] Factory reset mode ON: target all keys -> 00.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 CD ED A4 EE 84 22 9C FB 1F 4F A0 B9 7A 8C 49 A9 67 2C AC CE 07 65 51 9F 9B 6E 4C B6 BF 66 37 0E 00  @.��.. ����"��.O��z�I�g,��.eQ��nL��f7..
+Received: 00 00 FF 25 DB D5 41 00 BC 0B 5F B6 DE 5E E5 EF 5F F7 B1 F6 1D 63 3F 4E 82 FA 3A 88 2C D0 EC FF A7 6C 43 C2 A0 8E 77 31 91 00  ..�%��A.�._��^��_���.c?N��:�,����lC �w1�.
+Detected auth key0 cmd=0x71
+Authenticate key0 for factory reset admin auth KEY0_OLD
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 50 A3 AA 00 46 B0 31 BB 54 DB 30 84 9F 9F 94 BC 75 8E 83 A4 49 B9 09 73 D2 A8 BB B5 E8 09 49 A9 00  @.��.. P��.F�1�T�0�����u���I�.sҨ���.I�.
+Received: 00 00 FF 25 DB D5 41 00 35 F1 8B BF C2 79 91 6B 8C 8E 6B 38 67 BE CC 42 5C 77 66 6A 73 6A 5F A1 0B 8D E5 00 41 13 19 60 91 00  ..�%��A.5��y�k��k8g��B\wfjsj_�.��.A..`�.
+Authenticate OK with cmd 0x71
+[RECOVERY] Change all keys -> 00 with candidate old keys...
+Authenticate key0 for factory reset admin auth KEY0_OLD
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 28 29 E9 C4 8C D6 75 B0 EC 47 47 FD 63 BF BE 38 6C 79 80 6E A9 DD FA 13 1A E4 33 52 DC 8B 3D F1 00  @.��.. ()�Č�u��GG�c��8ly�n���..�3R܋=�.
+Received: 00 00 FF 25 DB D5 41 00 AB 70 05 18 02 17 8E 0A E8 E8 71 2A FD 09 BC 24 88 19 EB 87 1D 6A CB 42 45 9D A6 25 DD 1D DB 2A 91 00  ..�%��A.�p....�.��q*�.�$�.�.j�BE��%�.�*�.
+Authenticate OK with cmd 0x71
+[RECOVERY] ChangeKey key0 using KEY0_OLD
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 00 F0 73 A4 C8 C6 F5 BB CA 1A B9 B0 15 38 DB 41 C0 CC 9C 02 23 32 3A D9 32 58 F2 26 1F 2A 96 76 C9 88 49 4D F0 B7 AA 38 A6 00  ��..).�s������.��.8�A�̜.#2:�2X�&.*�vɈIM�8�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 00  ..�.��A.�.
+0x91 0x00
+[RECOVERY] ChangeKey PASS
+Authenticate key0 for factory reset admin auth KEY0_OLD
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 31 50 EB 2E 47 C4 92 FD 3A 23 81 A9 7A 8E FF 2B 7F 2C 96 C7 C9 25 50 2D 32 E3 CF E2 91 88 A8 1F 00  @.��.. 1P�.GĒ�:#��z��+,���%P-2��⑈�..
+Received: 00 00 FF 25 DB D5 41 00 F2 CC 0D CE 4F C2 8C 08 EC DF 5A C6 AB E6 AA BF 64 AE B5 91 DA 71 DD 08 63 3F 4C 18 05 7C 99 BA 91 00  ..�%��A.��.�O.��Zƫ檿d����q�.c?L..|���.
+Authenticate OK with cmd 0x71
+[RECOVERY] ChangeKey key1 using KEY1_OLD
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 95 C8 87 C6 5E A4 F4 32 9D 50 85 0B CA 73 04 4B 99 B3 99 55 42 0D 99 AD 27 A1 83 11 10 F1 C5 3A 66 FF 95 67 0B AB 57 B1 00  ��..).�ȇ�^��2�P�.�s.K���UB.��'��..��:f��g.�W�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 1E  ..�.��A.�.
+0x91 0x1E
+[RECOVERY] ChangeKey FAIL
+[RECOVERY] ChangeKey key1 using RECOVERY_KEY1_FROM_API
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 01 DD B2 7B 45 AB 25 2B 25 BB 40 88 69 E7 5F 85 24 46 11 F1 B4 79 31 39 2F A8 EC EA FF A4 F3 9F 2B D2 54 FF E0 53 A8 D2 1D 00  ��..).ݲ{E�%+%�@�i�_�$F.�y19/������+�T��S��..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+[RECOVERY] ChangeKey FAIL
+Authenticate key0 for factory reset admin auth KEY0_OLD
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 0B 71 1E EE 6A 1E 72 89 A2 11 46 67 77 45 4B 82 FC 1E 4D E2 C8 05 72 42 23 B4 A5 5C C6 66 53 5F 00  @.��.. .q.�j.r��.FgwEK��.M��.rB#��\�fS_.
+Received: 00 00 FF 25 DB D5 41 00 83 16 96 4C C8 DF 75 23 30 17 A8 B2 2F 31 C2 DB FB 32 5C 00 E9 D7 38 39 EC B7 58 F3 E2 F5 70 DD 91 00  ..�%��A.�.�L��u#0.��/1���2\.��89�X���pݑ.
+Authenticate OK with cmd 0x71
+[RECOVERY] ChangeKey key2 using KEY2_OLD
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 02 CB 7B BD 10 79 A3 C2 51 2B 34 CE D8 A1 F7 7A 37 F6 B9 CE 78 C9 A5 E3 95 30 64 9F 79 C6 B7 8A 27 E6 D5 26 8D FD FA 27 A2 00  ��..).�{�.y��Q+4�ء�z7���xɥ�0d�yƷ�'��&���'�.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 3C 43 74 BD 22 24 36 5E 91 00  ..�.��A.<Ct�"$6^�.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+[RECOVERY] ChangeKey PASS
+Authenticate key0 for factory reset admin auth KEY0_OLD
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 47 DD 40 A6 46 9C 9D 06 76 B8 17 7F C9 FA 0F E2 A7 FF 60 32 61 78 7D 2E E2 C2 86 3B 70 8A 02 3D 00  @.��.. G�@�F��.v�.��.��`2ax}.�;p�.=.
+Received: 00 00 FF 25 DB D5 41 00 E2 88 70 38 5B BE B0 B6 00 7E 26 11 A7 1A 2F FF 54 F9 46 9E DE FD 30 02 E9 E5 BC E0 49 DB 6E 66 91 00  ..�%��A.�p8[���.~&.�./�T�F���0.���I�nf�.
+Authenticate OK with cmd 0x71
+[RECOVERY] ChangeKey key3 using KEY3_OLD
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 03 AA FA 67 CF 28 0D 15 3D 24 31 D1 1C E1 BF 5B 9D 28 35 B1 EA 0D AE E0 E2 35 F4 D7 C7 4F 8D 98 F0 A2 BC B2 7E B1 29 83 35 00  ��..).��g�(..=$1�.�[�(5��.���5���O��𢼲~�)�5.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 B7 37 1D 56 A0 5D AC B5 91 00  ..�.��A.�7.V�]���.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+[RECOVERY] ChangeKey PASS
+[RECOVERY] Per-key reset result K0=OK K1=FAIL K2=OK K3=OK
+[RECOVERY] Partial reset completed (not all keys changed to 00).
+=== VERIFY CHANGED KEYS ===
+Authenticate key0 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 70 3B 2D 1B 61 F5 20 88 B4 86 99 9C AE D8 83 9D 88 3E E9 73 18 60 31 1F F4 B8 D4 B4 45 A5 8E 59 00  @.��.. p;-.a� ������؃��>�s.`1.��ԴE��Y.
+Received: 00 00 FF 25 DB D5 41 00 29 06 77 4A E0 6B 16 9A 3B F2 AF 21 5A 33 33 05 01 7B 1B 45 DA 1C 7C E4 27 35 DF A2 13 2A 11 AC 91 00  ..�%��A.).wJ�k.�;�!Z33..{.E�.|�'5ߢ.*.��.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key0 NEW key PASS
+Authenticate key1 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 DE D8 BB 62 78 A9 55 EB D2 AC 70 BB 19 C6 6B F4 45 7C 94 B7 77 55 8D 4E D2 7E 81 A5 A0 97 70 3C 00  @.��.. �ػbx�U�Ҭp�.�k�E|��wU�N�~����p<.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+[KEY-VERIFY] key1 NEW key FAIL
+Authenticate key2 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 4E 02 2F 46 BA B5 7A EF 7E CF A6 36 40 22 88 D5 33 55 CE 05 A5 EA A1 52 8C 37 64 67 8A E6 F6 E4 00  @.��.. N./F��z�~Ϧ6@"��3U�.��R�7dg����.
+Received: 00 00 FF 25 DB D5 41 00 56 CD 3E 21 01 8B 9A 09 64 BF D9 DE 11 8D ED 59 27 D0 B2 9B BA 29 46 8E 82 3E 6C 75 51 81 BC B8 91 00  ..�%��A.V�>!.��.d���.��Y'в��)F��>luQ����.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key2 NEW key PASS
+Authenticate key3 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 DE 2C 31 2C 7E 8B A2 BB BE 08 8E 3A 27 54 CF B6 27 65 22 DC 05 05 E1 6C 80 CD E4 2B A5 B1 92 17 00  @.��.. �,1,~����.�:'T϶'e"�..�l���+���..
+Received: 00 00 FF 25 DB D5 41 00 A1 13 70 4D 2A E1 29 AC 81 8F 2B FC 91 38 92 4B 2D F2 81 04 1C 28 01 B7 0C DD 3D 45 55 31 C7 DD 91 00  ..�%��A.�.pM*�)���+��8�K-�..(.�.�=EU1�ݑ.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key3 NEW key PASS
+Authenticate key0 for negative test WRONG key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 55 AA 28 97 06 CA 53 FA D2 A1 74 8C EB 21 23 05 D6 05 63 92 9C 08 07 7D 9A 95 BA 6C 3B E2 34 76 00  @.��.. U�(�.�S�ҡt��!#.�.c��..}���l;�4v.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+[KEY-VERIFY] wrong key should fail PASS
+KEY VERIFY RESULT: FAIL
+Stop due to key verify error.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ✅ PASS
+  KEY VERIFY: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (key verify)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?u=00000000000000&c=000000&s=0000000000000000
+[RECOVERY] Factory reset mode ON: target all keys -> 00.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 AF 56 D2 01 5B 93 D6 25 19 03 B8 E4 BA 22 76 5C 37 93 CA BC B6 07 0C E0 4D 96 CC 2E C5 E1 09 7A 00  @.��.. �V�.[��%..��"v\7�ʼ�..�M��.��.z.
+Received: 00 00 FF 25 DB D5 41 00 F4 D8 91 12 4F CA 7F F4 9B 6D 46 A0 B2 A6 E5 30 35 5A F0 60 7B AC 31 7E 7B FD 93 F5 5D 6D BE C3 91 00  ..�%��A.�ؑ.O���mF����05Z�`{�1~{���]m�Ñ.
+Detected auth key0 cmd=0x71
+Authenticate key0 for factory reset admin auth KEY0_OLD
+Authenticate failed.
+Authenticate key0 for factory reset admin auth RECOVERY_KEY0_FROM_API
+Authenticate failed.
+Authenticate key0 for factory reset auth DETECTED_KEY_CONTEXT
+Authenticate failed.
+[RECOVERY] Admin key0 auth failed with known candidates.
+Skip key change: no usable auth key found for recovery mode.
+[RECOVERY] Abort: admin key0 not available, cannot reset card to blank state.
+[RECOVERY] Required: authenticate admin key0 then change all keys -> 00.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ⏭️ SKIP
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (factory reset requires admin key0)
+============================================

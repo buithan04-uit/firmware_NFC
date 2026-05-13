@@ -1,0 +1,228 @@
+0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+PN532
+Firmware: 1.6
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+PN532
+Firmware: 1.6
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 71 60 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 FD 9B D3 7B BA FB 16 11 EC FB AA 2A AE B2 E6 A1 EF 6F DB 2A FA 49 EB E2 68 5B 45 DB 1F 3E 90 40 00  @.��.. ���{��..���*����o�*�I��h[E�.>�@.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 18 16 78 06 CB F6 F2 35 C7 60 E9 8E 32 0F D1 26 39 D8 48 61 F1 AF BC EF 35 73 5D 45 7D 32 58 31 00  @.��.. ..x.���5�`�2.�&9�Ha��5s]E}2X1.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 13 15 52 7B CA 95 63 66 12 42 87 A7 DF 6A F6 01 1F CB DB 2C 8C C5 DF D8 8D 7A 8F 2D 7A 62 C1 C9 00  @.��.. ..R{ʕcf.B���j�..��,���؍z�-zb��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 1B 51 0E 40 D2 51 A4 B2 84 88 DD C3 F5 FE DF 51 54 DE AE 34 A5 83 C3 01 D1 07 0A 2D 82 94 80 12 00  @.��.. .Q.@�Q���������QTޮ4���.�..-���..
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 21 F7 68 62 9C 4A 3A 45 6F 84 AB 03 98 D1 37 ED 0F A0 4B 6F 4E FE ED 8A 75 7F C6 7F 7A 0F 9A 57 00  @.��.. !�hb�J:Eo��.��7�.�KoN��u�z.�W.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 50 ED CB 22 22 B2 16 F8 1D CE DE 89 37 B1 E4 16 AC 80 37 0D E1 E1 DF B5 49 21 4C CC 3B 68 2D 50 00  @.��.. P��""�.�.�މ7��.��7.��ߵI!L�;h-P.
+Received: 00 00 FF 25 DB D5 41 00 E0 61 0E 68 F7 98 3F FB C5 3C 24 3B 75 0C B5 34 72 9A 67 02 7F 3B E6 FB DE C9 DC A1 85 CA 12 52 91 00  ..�%��A.�a.h��?��<$;u.�4r�g.;����ܡ��.R�.
+Detected auth key1 cmd=0x71
+Authenticate key0 for NDEF update
+Authenticate failed.
+Fallback authenticate key1 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 64 BB E5 B1 AE B8 64 B1 F2 D0 93 07 56 A5 E4 E7 AC DE 63 4D 3F 1C 63 FD DD E0 95 E4 E3 DE ED 4A 00  @.��.. d�屮�d��Г.V����cM?.c��������J.
+Received: 00 00 FF 25 DB D5 41 00 FA 83 A4 A5 54 A3 67 8E A0 AA DD 99 C1 CE 2F 4F 56 8A 7B 10 38 5D 03 7F B6 5A E2 40 AB B4 2A 23 91 00  ..�%��A.����T�g���ݙ��/OV�{.8].�Z�@��*#�.
+Fallback authenticate OK.
+Writing NDEF bytes: 83
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 51 D1 01 4D 55 00 68 74 74 70 73 3A 2F 2F 65 78 61 6D 70 6C 65 2E 63 6F 6D 2F 73 63 61 6E 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72  .ք.6.Q�.MU.https://example.com/scan?uid=00000000000000&ctr
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 1D 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք6.=000000&cmac=0000000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings
+Authenticate failed.
+Fallback authenticate key1 for ChangeFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D4 E0 C3 13 CD 6D 0A B2 CC 85 D2 39 52 D6 71 57 3D A2 BF DF 98 76 35 AD 41 4B 7D A9 29 E6 6A D3 00  @.��.. ���.�m.�̅�9R�qW=��ߘv5�AK}�)�j�.
+Received: 00 00 FF 25 DB D5 41 00 7E FD 0E 26 F6 E8 BE A1 63 5F 34 A7 2B 31 26 F9 2A 70 1F 5E 96 16 87 E4 35 A4 72 69 74 9E C1 66 91 00  ..�%��A.~�.&�辡c_4�+1&�*p.^�.��5�rit��f�.
+Fallback authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 6B 61 F1 93 32 4F 70 5A 00  ��....ka�2OpZ.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 78 74 0A 25 FA A1 9D 84 91 00  ..�#��A..@��...���F..Y..e..e..xt.%�����.
+Response CMAC ok! (picc == pcd)
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 CE 1B AD B9 BE B6 5A F7 00  ��....�.����Z�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 89 FE 35 C0 A2 59 3A 23 91 00  ..�#��A..@��...���F..Y..e..e..��5��Y:#�.
+Response CMAC ok! (picc == pcd)
+Before ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 89 FE 35 C0 A2 59 3A 23 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Trying ChangeFileSettings variant: spec 2B F1E1 UID+CTR+CMAC (MACInput=MACOffset) + FULL
+FileSettings SDM: 40 E0 EE C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00
+cmd_counter: 2
+PCD->PICC:90 5F 00 00 29 02 22 25 3F 47 A5 4D D3 70 4A 94 2D 46 A7 6F E1 D4 2F C7 B2 1F B7 10 EA 07 98 CB 79 53 6F 22 7C 00 25 E1 0C F9 76 F5 A1 4F 00  �_..)."%?G�M�pJ�-F�o��/ǲ.�.�.��ySo"|.%�.�v��O.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+ChangeFileSettings response len: 2
+Authenticate key0 for verify GetFileSettings
+Authenticate failed.
+Fallback authenticate key1 for verify GetFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 C2 A1 84 E8 EA AF 1E FE E7 DF 65 FA 3B 25 1E FA 27 0E FE 9B 02 E2 3B 25 BB 87 6A 12 04 1D A8 D6 00  @.��.. ¡���.���e�;%.�'.��.�;%��j...��.
+Received: 00 00 FF 25 DB D5 41 00 8C 89 C6 71 24 F2 9A 3A E6 75 F8 69 3B EF 3F F3 F5 5A 46 31 C1 09 E5 F2 8A 2D 6A CD 79 C4 6E CE 91 00  ..�%��A.���q$�:�u�i;�?��ZF1�.��-j�y�nΑ.
+Fallback authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 C2 00 1F 10 CF 5F F1 96 00  ��....�...�_�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 86 78 D2 51 3B B5 5F A9 91 00  ..�#��A..@��...���F..Y..e..e..�x�Q;�_��.
+Response CMAC ok! (picc == pcd)
+Verify GetFileSettings len: 32
+Verify GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 86 78 D2 51 3B B5 5F A9 91 00
+Parsed verify fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 D4 0A BB 3B EC B0 DB F7 00  ��....�.�;���.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 2E B3 0C 73 F8 E1 D4 93 91 00  ..�#��A..@��...���F..Y..e..e...�.s��ԓ�.
+Response CMAC ok! (picc == pcd)
+After ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 2E B3 0C 73 F8 E1 D4 93 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Enable SDM OK.
+Provision flow done. Remove and tap again for a new run.
+Card UID: 04 71 60 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 28 9D A0 4E DD 94 C6 22 B5 D9 F1 55 03 68 BF C4 BD 9B D4 7B 6E 80 91 26 22 2B 75 3C CF 1B EB 22 00  @.��.. (��Nݔ�"���U.h�Ľ��{n��&"+u<�.�".
+Received: 00 00 FF 03 FD D5 41 0B DF 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 71 60 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 EE 8D E5 B0 93 3C EA 88 C4 93 60 5E 41 F7 0E AC 64 20 2C 0A 88 10 F7 77 D2 63 41 B7 AB 4B A8 CE 00  @.��.. �尓<�ē`^A�.�d ,.�.�w�cA��K��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 BA D9 93 5A 6B 03 38 77 EC FA 41 D5 53 44 DF 4C 1E 59 FE 6A 51 94 A2 60 6B BD 3E A8 2D 6E 71 C5 00  @.��.. �ٓZk.8w��A�SD�L.Y�jQ��`k�>�-nq�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 14 5C C7 3F 9E 6C FB 45 B4 EE 8A FD 87 F4 AD 68 97 20 9B 6B 02 81 DC B6 4C 16 97 2D 99 BA 7B A0 00  @.��.. .\�?�l�E������h� �k.�ܶL.�-��{�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 28 74 82 1C 5B 87 62 CA 54 67 A1 BD 61 9E D7 82 04 46 E2 40 A8 C6 D5 3D D5 D0 71 2B 48 B9 05 32 00  @.��.. (t�.[�b�Tg��a�ׂ.F�@���=��q+H�.2.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 29 B4 57 F5 39 34 AB 53 81 C7 1A 03 99 CB AB F4 5D 9C 5A 04 17 F1 E8 94 EE 56 9D 62 60 34 45 4B 00  @.��.. )�W�94�S��..�˫�]�Z..���V�b`4EK.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D4 BD 57 3B 51 66 5A 86 7A 23 E0 B6 90 53 43 2E 78 33 12 F0 11 E5 C2 86 F8 4B 9D 9D 05 70 80 B8 00  @.��.. ԽW;QfZ�z#ඐSC.x3.�.��K��.p��.
+Received: 00 00 FF 25 DB D5 41 00 02 16 6A 84 6D 5D 8D 40 5D 70 38 ED EF 47 69 13 22 4D CB F2 06 98 AC 2C 73 CC 9C 96 9A C5 75 55 91 00  ..�%��A...j�m]�@]p8��Gi."M��.��,s̜���uU�.
+Detected auth key1 cmd=0x71
+Authenticate key0 for NDEF update
+Authenticate failed.
+Fallback authenticate key1 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 70 76 CA 29 9B E7 8D 4E A0 C8 91 48 A7 B4 95 78 67 BE 21 7E FC AC 09 57 41 B0 4D E4 43 2C 42 17 00  @.��.. pv�)��N�ȑH���xg�!~��.WA�M�C,B..
+Received: 00 00 FF 03 FD D5 41 0B DF 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+Fallback authenticate failed.
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+PN532
+Firmware: 1.6
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 03 18 90 27 89 13 FF F6 F3 D2 91 91 8D AE 10 53 76 24 32 69 0A 9B D2 2C 10 51 2D 14 AE 49 74 1E 00  @.��.. ..�'�.���ґ���.Sv$2i.��,.Q-.�It..
+Received: 00 00 FF 25 DB D5 41 00 12 E7 9A 04 83 DC BD 7B 51 F3 8C DC 5D 50 99 A7 02 47 EA 6D 0F CD 2A C0 03 89 3D 15 B5 70 3C 77 91 00  ..�%��A..�.�ܽ{Q��]P��.G�m.�*�.�=.�p<w�.
+Detected auth key2 cmd=0x71
+Authenticate key0 for NDEF update
+Authenticate failed.
+Fallback authenticate key2 for NDEF update
+Fallback authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 DA C1 AC AA 24 B1 24 C2 81 16 7D DC D9 1C F1 13 DA 17 70 42 52 8F EE 40 D8 0F 0C 26 6D 9C 34 C3 00  @.��.. ����$�$.}��.�.�.pBR��@�..&m�4�.
+Received: 00 00 FF 25 DB D5 41 00 E6 F9 7C 4B C8 F3 AE 02 83 AE DF 4C 65 B6 71 16 FB 6A 42 14 8B 06 1B 04 62 90 5C DB E1 FC 9F 69 91 00  ..�%��A.��|K��.���Le�q.�jB.�...b�\����i�.
+Detected auth key1 cmd=0x71
+Authenticate key0 for NDEF update
+Authenticate failed.
+Fallback authenticate key1 for NDEF update
+Fallback authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Tag is not NTAG424.
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.

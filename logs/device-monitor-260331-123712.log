@@ -1,0 +1,84 @@
+0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+API base: http://10.102.244.107:5002
+API register path: /api/v1/verify/provision
+API keys path: /api/v1/verify/provision-keys
+API key configured: YES
+PN532
+Firmware: 1.6
+WiFi connecting: C
+....[0;33m[  2666][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5098][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+...
+WiFi OK: 192.168.137.55
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+RECOVERY_KEY2_FROM_API: F5 19 DD C7 FF 4B B4 4B 3F 6F 30 B3 FE 07 09 72
+RECOVERY_KEY3_FROM_API: B9 A0 6A 95 4C 80 24 C3 4F 8A 30 D0 28 A8 F8 88
+https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+[RECOVERY] Factory reset mode ON: target all keys -> 00.
+Auto-detect auth key failed (old/new sets, key0..3, cmd 0x71/0x77).
+Authenticate key0 for factory reset admin auth KEY0_OLD
+Authenticate failed.
+Authenticate key0 for factory reset admin auth RECOVERY_KEY0_FROM_API
+Authenticate failed.
+[RECOVERY] Admin key0 auth failed with known candidates.
+Skip key change: no usable auth key found for recovery mode.
+[RECOVERY] Skip verify NEW keys in factory reset mode.
+[RECOVERY] Abort: admin key0 not available, cannot reset card to blank state.
+[RECOVERY] Required: authenticate admin key0 then change all keys -> 00.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ⏭️ SKIP
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (factory reset requires admin key0)
+============================================
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+RECOVERY_KEY2_FROM_API: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+RECOVERY_KEY3_FROM_API: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?uid=00000000000000&ctr=000000&cmac=0000000000000000
+[RECOVERY] Factory reset mode ON: target all keys -> 00.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 8A C4 F5 F8 D7 8F 16 35 6D 63 5B 62 13 C6 2D 69 15 6B CC E0 B9 9F AD 82 7B 0E FF E2 D0 16 C3 DE 00  @.��.. ����׏.5mc[b.�-i.k�๟��{.���.��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D4 B5 4B CA 32 39 8C 25 0E 24 70 BE BE 6C 9F 73 65 14 AC D6 66 2E 10 CC 23 50 A6 AC 7C BF 51 32 00  @.��.. ԵK�29�%.$p��l�se.��f..�#P��|�Q2.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 27 95 0E B4 A7 1D 75 D5 CB E5 AB 70 FF EF 8F 1A 5F CF 45 DD 4E AE DF 95 EC F1 24 EE 86 23 44 00 00  @.��.. '�.��.u���p��._�E�N�ߕ��$�#D..
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (old/new sets, key0..3, cmd 0x71/0x77).
+Authenticate key0 for factory reset admin auth KEY0_OLD
+Authenticate failed.
+Authenticate key0 for factory reset admin auth RECOVERY_KEY0_FROM_API
+Authenticate failed.
+[RECOVERY] Admin key0 auth failed with known candidates.
+Skip key change: no usable auth key found for recovery mode.
+[RECOVERY] Skip verify NEW keys in factory reset mode.
+[RECOVERY] Abort: admin key0 not available, cannot reset card to blank state.
+[RECOVERY] Required: authenticate admin key0 then change all keys -> 00.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ⏭️ SKIP
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (factory reset requires admin key0)
+============================================

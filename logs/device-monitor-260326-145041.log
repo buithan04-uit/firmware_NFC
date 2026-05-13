@@ -1,0 +1,332 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+PN532
+Firmware: 1.6
+WiFi connecting: C
+....[0;33m[  2663][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5094][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  7525][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  9957][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.
+WiFi OK: 192.168.137.15
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+Register failed HTTP 401
+{
+  "code": "UNAUTHORIZED",
+  "message": "Missing authentication token or API key",
+  "requestId": "6d0fb59e-65dc-4916-9a92-5524ff873a49",
+  "status": 401
+}
+
+API sync failed, fallback local test values are used.
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ❌ FAIL
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+Register failed HTTP 401
+{
+  "code": "UNAUTHORIZED",
+  "message": "Missing authentication token or API key",
+  "requestId": "c91f73aa-c473-419f-af09-84e4e1cf68b1",
+  "status": 401
+}
+
+API sync failed, fallback local test values are used.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 95 E9 83 A0 4D 2D A1 E8 32 37 9D 12 4F 5B B6 FF 1C DD C3 BB 91 7C 96 3E FF B6 8C 81 F1 3A A7 AB 00  @.��.. �郠M-��27�.O[��.�û�|�>�����:��.
+Received: 00 00 FF 25 DB D5 41 00 50 90 D6 71 DC D7 3F 27 06 EE E3 7A DC 4F E9 70 AF A4 BB 86 27 84 FD 6A DA 89 27 D2 5E 04 80 DE 91 00  ..�%��A.P��q��?'.��z�O�p����'��jډ'�^.�ޑ.
+Detected auth key0 cmd=0x71
+Reuse detected auth key0 for key change
+Changing keys (test flow 00..00 -> 00..00)...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 F8 06 E6 5E D5 93 93 20 9E 2B 00 CD 07 AD B1 D7 3D F0 44 BB F4 EE 5A 22 E6 57 0B 1C 8E 0B D9 76 D3 46 2A 7A 7B 4E B7 15 00  ��..).�.�^Փ� �+.�.���=�D���Z"�W..�.�v�F*z{N�..
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 5A 72 C5 7A 80 E1 03 65 91 00  ..�.��A.Zr�z��.e�.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 39 35 26 7C FA 80 9E 12 B6 32 8B 33 16 CE 78 BD 4D 6B 6C 6B CB 56 57 5F 7C 41 7E 8D C5 D3 B3 3F 95 71 B2 BE 3C 61 F4 58 00  ��..).95&|���.�2�3.�x�Mklk�VW_|A~��ӳ?�q��<a�X.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 29 D4 94 74 4D 00 EF 1D 91 00  ..�.��A.)ԔtM.�.�.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 90 01 E2 48 60 E5 3B B3 9E 9D 71 F5 9B 4C D5 86 90 A4 CA 45 36 6D 6E 9B A6 F1 D0 15 90 7F F9 97 AF E5 E6 4D 87 B4 22 FE 00  ��..).�.�H`�;���q��LՆ���E6mn����.������M��"�.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 E0 07 AF 2E 80 A6 2B A7 91 00  ..�.��A.�.�.��+��.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 B5 59 15 4A C9 C6 BE A4 AE 30 B1 69 D1 24 9B B9 B6 A5 03 31 6C 54 16 BC 7D F6 47 62 6D A4 23 FA 06 E8 4B F6 D6 5A D7 84 00  ��..).�Y.J�ƾ��0�i�$����.1lT.�}�Gbm�#�.�K��Zׄ.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 00  ..�.��A.�.
+0x91 0x00
+ChangeKey sequence OK.
+=== VERIFY CHANGED KEYS ===
+Authenticate key0 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 58 7D D2 D1 66 FF CF AA E5 77 88 B9 BC E4 DE A5 98 0B 36 A7 1C 0C 19 C9 3E 40 82 79 E1 C6 A5 70 00  @.��.. X}��f�Ϫ�w����ޥ�.6�...�>@�y�ƥp.
+Received: 00 00 FF 25 DB D5 41 00 51 A2 18 C5 8F D0 B2 C2 BB 4C 9C 40 E6 79 C9 D6 13 56 E0 45 8F 97 86 ED 84 DD DE 8C A6 F5 38 BA 91 00  ..�%��A.Q�.ŏв»L�@�y��.V�E�����ތ��8��.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key0 NEW key PASS
+Authenticate key1 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 5C C6 D1 90 68 5B 86 EC B3 15 C3 AA F1 E9 45 F8 32 1B 4C 53 AF E1 A8 49 F3 26 F1 CF E1 E4 2E 7F 00  @.��.. \�ѐh[��.ê��E�2.LS��I�&����..
+Received: 00 00 FF 25 DB D5 41 00 8C 05 65 E6 3C 3A BC EF 49 3A 89 CB 2F 4E 4F B2 B6 06 73 D1 5A 59 5C 9C 4C E5 74 DE DD 3E 4D 47 91 00  ..�%��A.�.e�<:��I:��/NO��.s�ZY\�L�t��>MG�.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key1 NEW key PASS
+Authenticate key2 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 8F A9 5F 6F 6F 0A 5D 7E 25 49 63 EA 23 96 01 0D 5C B4 65 F5 23 02 83 36 5D 01 19 C7 7E E0 50 9D 00  @.��.. ��_oo.]~%Ic�#�..\�e�#.�6]..�~�P�.
+Received: 00 00 FF 25 DB D5 41 00 2F 4E 86 7B 12 CE 72 CC 3A 46 0E CF AC DC 0D 5D 26 BF 05 2F 19 9D 44 4F 6E A8 D1 F0 E1 9C 03 FE 91 00  ..�%��A./N�{.�r�:F.Ϭ�.]&�./.�DOn����.��.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key2 NEW key PASS
+Authenticate key3 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 2C FD 9E 02 6B EA BB B8 B3 09 C6 54 C1 AA C1 99 7D B6 58 00 CF 55 C2 30 F9 6F 1F B1 64 19 F5 63 00  @.��.. ,��.k껸�.�T����}�X.�U�0�o.�d.�c.
+Received: 00 00 FF 25 DB D5 41 00 A1 31 21 A8 65 1D 0A EB 5C 40 B1 0D A6 01 2B EF 69 A6 1A 02 3A 4C 1D 00 81 6F B1 14 18 79 D1 C6 91 00  ..�%��A.�1!�e..�\@�.�.+�i�..:L..�o�..y�Ƒ.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key3 NEW key PASS
+Authenticate key0 for negative test WRONG key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 2A 60 30 B2 96 94 B1 0A AF EE 5B 1D 39 08 6B 8B 7A 77 41 93 E9 A4 8A 9C 86 2A 8E C8 A5 EA AA 2B 00  @.��.. *`0����.��[.9.k�zwA�養��*�ȥ�+.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+[KEY-VERIFY] wrong key should fail PASS
+KEY VERIFY RESULT: PASS
+Reuse detected auth key0 for NDEF update
+Writing NDEF bytes: 110
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 6C D1 01 68 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D 66 72 65 65  .ք.6.l�.hU.https://unuseable-brysen-kittenishly.ngrok-free
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 36 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 3D 30 30 30 30 30 30 26 73 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք66.dev/verify?u=00000000000000&c=000000&s=00000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+108: 108
+cmd_counter: 2
+PCD->PICC:00 D6 84 6C 02 30 30  .քl.00
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Reuse detected auth key0 for ChangeFileSettings
+cmd_counter: 3
+PCD->PICC:90 F5 00 00 09 02 CA 27 2E AD BA 20 B6 2C 00  ��....�'.�� �,.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 7E  ..�.��A.�~
+cmd_counter: 4
+PCD->PICC:90 F5 00 00 09 02 E8 8F CB FC 30 31 CA 5A 00  ��....���01�Z.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 7E  ..�.��A.�~
+Before ChangeFileSettings len=2
+GetFileSettings: 91 7E
+GetFileSettings status is NOT success.
+Trying ChangeFileSettings variant: baseline no-SDM (diagnostic) + FULL
+FileSettings SDM: 00 E0 EE
+cmd_counter: 5
+PCD->PICC:90 5F 00 00 19 02 EB 4C 10 38 D9 6B 60 ED B0 29 41 5E 8F 77 DC 66 30 FC 6B 54 A7 9B 0B A9 00  �_....�L.8�k`��)A^�w�f0�kT��.�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+ChangeFileSettings response len: 2
+Reuse detected auth key0 for verify GetFileSettings
+cmd_counter: 6
+PCD->PICC:90 F5 00 00 09 02 67 49 BE 3B 43 06 41 A0 00  ��....gI�;C.A�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 7E  ..�.��A.�~
+Verify GetFileSettings len: 2
+Verify GetFileSettings: 91 7E
+ChangeFileSettings verify failed (status != 91 00).
+Trying ChangeFileSettings variant: spec 2B F1E1 UID+CTR+CMAC (MACInput=MACOffset) + FULL
+FileSettings SDM: 40 E0 EE C1 F1 E1 44 00 00 55 00 00 5E 00 00 5E 00 00
+cmd_counter: 7
+PCD->PICC:90 5F 00 00 29 02 D4 7F 4F 17 00 51 1E 8B 35 AC D4 76 78 26 92 05 63 D7 19 3B 66 D2 F0 77 2B EF AF 1D A8 D4 D4 E7 CB 4A F2 4E 03 47 19 E3 00  �_..).�O..Q.�5��vx&�.c�.;f��w+�.�����J�N.G.�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+ChangeFileSettings response len: 2
+Reuse detected auth key0 for verify GetFileSettings
+cmd_counter: 8
+PCD->PICC:90 F5 00 00 09 02 7E DD 87 3C 16 3A 19 59 00  ��....~݇<.:.Y.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 7E  ..�.��A.�~
+Verify GetFileSettings len: 2
+Verify GetFileSettings: 91 7E
+ChangeFileSettings verify failed (status != 91 00).
+All ChangeFileSettings variants failed to enable SDM.
+cmd_counter: 9
+PCD->PICC:90 F5 00 00 09 02 24 29 2D 3E 5E 8D 42 CD 00  ��....$)->^�B�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 7E  ..�.��A.�~
+After ChangeFileSettings len=2
+GetFileSettings: 91 7E
+GetFileSettings status is NOT success.
+Enable SDM failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ✅ PASS
+  KEY VERIFY: ✅ PASS
+  NDEF WRITE: ✅ PASS
+  SDM CONFIG: ❌ FAIL
+  RESULT: ❌ FAILED (SDM config)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+Register failed HTTP 401
+{
+  "code": "UNAUTHORIZED",
+  "message": "Missing authentication token or API key",
+  "requestId": "b67dc0bd-593c-4e92-baf3-ed2bace6a5d6",
+  "status": 401
+}
+
+API sync failed, fallback local test values are used.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 A8 32 A6 8C 9C F8 3C 71 11 1C 0A 6F 55 AB 13 66 43 50 EA 80 41 A4 59 7F 2B 31 45 08 A3 8F 89 B0 00  @.��.. �2����<q...oU�.fCP�A�Y+1E.����.
+Received: 00 00 FF 25 DB D5 41 00 81 71 BA CE 0C 41 D6 85 59 1B D6 A9 C7 10 80 82 E7 26 62 52 A0 2A A1 FD 52 55 FA 7D 6F 19 47 98 91 00  ..�%��A.�q��.AօY.֩�.���&bR�*��RU�}o.G��.
+Detected auth key0 cmd=0x71
+Reuse detected auth key0 for key change
+Changing keys (test flow 00..00 -> 00..00)...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 73 3C A9 D6 67 1C 42 DC 68 A1 64 57 B8 69 B0 91 5C 0C B1 6F DE 2A A0 E3 A9 85 96 6A 7C 7B 5C 5D 98 DB E6 D0 37 FB D7 9D 00  ��..).s<��g.B�h�dW�i��\.�o�*�㩅�j|{\]����7�ם.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 FC 2A 97 76 FA 7D F8 BA 91 00  ..�.��A.�*�v�}���.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 E7 56 C1 54 1E 71 02 EC 55 88 9A 34 84 30 24 B3 05 05 11 F7 FD 22 C3 FD BE E8 FE DF F4 C5 A8 6D 9A F1 6B 22 E0 2C A8 0E 00  ��..).�V�T.q.�U��4�0$�...��"�������Ũm��k"�,�..
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 53 63 34 4A DA F2 1C 90 91 00  ..�.��A.Sc4J��.��.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 E9 9F DD 4A EB 60 28 F5 3A 84 81 23 37 2E 06 04 2C 32 27 6F 7C 02 17 6D B6 A7 ED 81 5C 21 67 B1 25 23 15 36 0C D9 5B 3D 00  ��..).��J�`(�:��#7...,2'o|..m���\!g�%#.6.�[=.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 55 00 2A 49 EA 1C CD 8E 91 00  ..�.��A.U.*I�.͎�.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 21 47 2D 30 F7 B5 46 95 77 FF 28 1B 59 10 FB EB BA AC F7 E5 B8 15 21 83 77 C5 0C D1 2D CD C2 8F 3C 59 85 EE 80 B0 E1 F5 00  ��..).!G-0��F�w�(.Y.�뺬��.!�w�.�-�<Y���.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 00  ..�.��A.�.
+0x91 0x00
+ChangeKey sequence OK.
+=== VERIFY CHANGED KEYS ===
+Authenticate key0 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 4B 94 2C 22 D9 7B 31 B5 13 6A 50 9C 89 B2 60 12 CE 94 D7 27 96 B8 DC 11 B5 6C 2C 84 F5 A2 C2 87 00  @.��.. K�,"�{1�.jP���`.Δ�'���.�l,���.
+Received: 00 00 FF 25 DB D5 41 00 97 45 3D 89 3E 0D A4 A1 A4 80 6E C3 74 1D B9 13 D9 4E 5B F2 CC D8 5E 1B B4 E7 37 CD 55 73 1A BE 91 00  ..�%��A.�E=�>.����n�t.�.�N[���^.��7�Us.��.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key0 NEW key PASS
+Authenticate key1 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 C2 B5 BB CD 91 DE A4 52 C9 10 1D B0 B9 0E C3 2C DB 1B F7 73 8E 67 02 E9 A1 48 C3 5A E0 F8 E5 57 00  @.��.. µ�͑ޤR�..��.�,�.�s�g.�H�Z���W.
+Received: 00 00 FF 25 DB D5 41 00 40 18 05 63 4C A8 2E 1A 7D C3 D6 3C AC B1 0F 3F 7A 8A B7 C9 7C 1B D5 9B 5F 37 3C 08 D1 B3 91 3C 91 00  ..�%��A.@..cL�..}��<��.?z���|.՛_7<.ѳ�<�.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key1 NEW key PASS
+Authenticate key2 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 1F 0B 7B 19 F5 23 61 68 F4 07 A6 0E E2 7F 67 68 45 56 5A 2B A3 0D BB 0E 68 45 99 18 CD 47 DC 1F 00  @.��.. ..{.�#ah�.�.�ghEVZ+�.�.hE�.�G�..
+Received: 00 00 FF 25 DB D5 41 00 95 CE 81 E8 B2 02 D1 83 65 C5 F4 6E 02 A1 EC B8 71 2A 9E BE CD CE 4A 45 98 D5 32 7D B5 29 79 EC 91 00  ..�%��A.�΁�.уe��n.��q*����JE��2}�)y�.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key2 NEW key PASS
+Authenticate key3 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 4A 5E 18 45 35 7F FA 07 32 AA 96 90 DB 6F 12 7C B5 39 26 79 4C D9 B6 F3 8B EE B3 BB D6 9A 08 A6 00  @.��.. J^.E5�.2����o.|�9&yLٶ�֚.�.
+Received: 00 00 FF 25 DB D5 41 00 ED 52 6A 88 80 82 37 92 DF 2B E8 0C 72 ED 3E 89 36 8C 8A B4 5A 3C C3 57 C6 B7 D7 99 54 9D D6 43 91 00  ..�%��A.�Rj���7��+�.r�>�6���Z<�WƷיT��C�.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key3 NEW key PASS
+Authenticate key0 for negative test WRONG key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 81 C6 BF 68 08 48 40 B3 14 30 5F 37 2A D7 F0 48 CB 71 9A 89 94 75 DB 4A 71 7B BB 09 A7 2F 4F C0 00  @.��.. �ƿh.H@�.0_7*��H�q���u�Jq{�.�/O�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+[KEY-VERIFY] wrong key should fail PASS
+KEY VERIFY RESULT: PASS
+Reuse detected auth key0 for NDEF update
+Writing NDEF bytes: 110
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 6C D1 01 68 55 00 68 74 74 70 73 3A 2F 2F 75 6E 75 73 65 61 62 6C 65 2D 62 72 79 73 65 6E 2D 6B 69 74 74 65 6E 69 73 68 6C 79 2E 6E 67 72 6F 6B 2D 66 72 65 65  .ք.6.l�.hU.https://unuseable-brysen-kittenishly.ngrok-free
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 36 2E 64 65 76 2F 76 65 72 69 66 79 3F 75 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 3D 30 30 30 30 30 30 26 73 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք66.dev/verify?u=00000000000000&c=000000&s=00000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+108: 108
+cmd_counter: 2
+PCD->PICC:00 D6 84 6C 02 30 30  .քl.00
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Reuse detected auth key0 for ChangeFileSettings
+cmd_counter: 3
+PCD->PICC:90 F5 00 00 09 02 9E 0D B9 75 AE 99 14 FD 00  ��....�.�u��.�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 7E  ..�.��A.�~
+cmd_counter: 4
+PCD->PICC:90 F5 00 00 09 02 D9 79 0A 18 B6 3B F4 1C 00  ��....�y..�;�..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 7E  ..�.��A.�~
+Before ChangeFileSettings len=2
+GetFileSettings: 91 7E
+GetFileSettings status is NOT success.
+Trying ChangeFileSettings variant: baseline no-SDM (diagnostic) + FULL
+FileSettings SDM: 00 E0 EE
+cmd_counter: 5
+PCD->PICC:90 5F 00 00 19 02 83 DD 96 DE 9A 7D B7 6D E3 B4 07 A4 9F 77 EA 17 19 3E 12 2D 45 E0 E8 4F 00  �_....�ݖޚ}�m�.��w�..>.-E��O.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+ChangeFileSettings response len: 2
+Reuse detected auth key0 for verify GetFileSettings
+cmd_counter: 6
+PCD->PICC:90 F5 00 00 09 02 4B D3 B3 26 88 46 12 6B 00  ��....Kӳ&�F.k.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 7E  ..�.��A.�~
+Verify GetFileSettings len: 2
+Verify GetFileSettings: 91 7E
+ChangeFileSettings verify failed (status != 91 00).
+Trying ChangeFileSettings variant: spec 2B F1E1 UID+CTR+CMAC (MACInput=MACOffset) + FULL
+FileSettings SDM: 40 E0 EE C1 F1 E1 44 00 00 55 00 00 5E 00 00 5E 00 00
+cmd_counter: 7
+PCD->PICC:90 5F 00 00 29 02 92 33 4B C9 1D E1 D3 6A 28 7D 88 2A 72 9C 15 40 8D A4 E4 9F 3B 52 97 10 D4 A2 7F 86 E7 9C 0B 39 20 50 CE 1C 2F D8 C4 63 00  �_..).�3K�.��j(}�*r�.@���;R�.Ԣ��.9 P�./��c.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+ChangeFileSettings response len: 2
+Reuse detected auth key0 for verify GetFileSettings
+cmd_counter: 8
+PCD->PICC:90 F5 00 00 09 02 26 8D AA B0 8C 0F 19 35 00  ��....&����..5.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 7E  ..�.��A.�~
+Verify GetFileSettings len: 2
+Verify GetFileSettings: 91 7E
+ChangeFileSettings verify failed (status != 91 00).
+All ChangeFileSettings variants failed to enable SDM.
+cmd_counter: 9
+PCD->PICC:90 F5 00 00 09 02 CF 7D A4 D7 E6 58 C6 14 00  ��....�}���X�..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 7E  ..�.��A.�~
+After ChangeFileSettings len=2
+GetFileSettings: 91 7E
+GetFileSettings status is NOT success.
+Enable SDM failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ✅ PASS
+  KEY VERIFY: ✅ PASS
+  NDEF WRITE: ✅ PASS
+  SDM CONFIG: ❌ FAIL
+  RESULT: ❌ FAILED (SDM config)
+============================================

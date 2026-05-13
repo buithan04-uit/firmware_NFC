@@ -1,0 +1,342 @@
+0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+WiFi SSID configured: YES
+API base configured: YES
+API key configured: YES
+PN532
+Firmware: 1.6
+📶 WiFi connecting: C
+.
+✅ WiFi OK: 192.168.137.55
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+   Thử xác thực với bộ: MẪU (04 26 39...)
+   Thử xác thực với bộ: PHÁI SINH (E5 89 6E...)
+   ❌ Cả 3 bộ đều sai. Thẻ đã bị đổi sang một Key lạ.
+Dừng chương trình vì không xác định được Key 0.
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+   Thử xác thực với bộ: MẪU (04 26 39...)
+   Thử xác thực với bộ: PHÁI SINH (E5 89 6E...)
+   ❌ Cả 3 bộ đều sai. Thẻ đã bị đổi sang một Key lạ.
+Dừng chương trình vì không xác định được Key 0.
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+   Thử xác thực với bộ: MẪU (04 26 39...)
+   Thử xác thực với bộ: PHÁI SINH (E5 89 6E...)
+   ❌ Cả 3 bộ đều sai. Thẻ đã bị đổi sang một Key lạ.
+Dừng chương trình vì không xác định được Key 0.
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D8 60 51 FB 70 A2 02 5B 91 19 4A 18 B5 B9 B4 04 64 F7 E7 F1 03 AF CE 3E 45 9B 66 24 C4 87 1A 02 00  @.��.. �`Q�p�.[�.J.���.d���.��>E�f$ć...
+Received: 00 00 FF 03 FD D5 41 0B DF 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+   Thử xác thực với bộ: MẪU (04 26 39...)
+   Thử xác thực với bộ: PHÁI SINH (E5 89 6E...)
+   ❌ Cả 3 bộ đều sai. Thẻ đã bị đổi sang một Key lạ.
+Dừng chương trình vì không xác định được Key 0.
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 84 7D EE D5 88 E9 76 E6 76 7B 3B B3 11 56 D2 50 E3 88 A2 61 B1 BE D3 47 89 AE 6D 84 6F 31 39 54 00  @.��.. �}�Ո�v�v{;�.V�P㈢a���G��m�o19T.
+Received: 00 00 FF 25 DB D5 41 00 17 29 9B 75 3F AD 72 10 CB CA 7C A0 17 D0 E9 C0 3B FD 5D 7B 22 EB 20 B3 F0 4F 3F 9C AD 7B E2 18 91 00  ..�%��A..)�u?�r.��|�.���;�]{"� ��O?��{�.�.
+   ✅ TÌM THẤY! Key 0 chính là bộ này.
+
+🔑 Current target keys in use (source: local fallback)
+KEY0_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY1_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY2_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY3_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 6A 7A 46 41 C9 D0 62 1C 1D 74 A4 B4 01 8A A9 BD 00 26 75 A1 BD 3E 4E 23 12 0A 66 69 99 CB 66 0E 00  @.��.. jzFA��b..t��.���.&u��>N#..fi��f..
+Received: 00 00 FF 03 FD D5 41 0B DF 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ❌ FAIL
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 58 A5 05 4B 1C 9A 0F 06 65 05 1B D9 31 DE 08 95 09 10 F4 20 2B 73 C7 C4 86 B5 27 00 13 F4 5D 4A 00  @.��.. X�.K.�..e..�1�.�..� +s�Ć�'..�]J.
+Received: 00 00 FF 25 DB D5 41 00 8A 0B 9F 69 CB A5 30 EE 5E 6F B2 95 89 F4 3C BD 9A 94 9E 1E D4 B5 67 88 42 A0 1F 25 FA C9 A1 BA 91 00  ..�%��A.�.�i˥0�^o����<����.Եg�B�.%�ɡ��.
+   ✅ TÌM THẤY! Key 0 chính là bộ này.
+
+🔑 Current target keys in use (source: local fallback)
+KEY0_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY1_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY2_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY3_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 BA 4F C6 90 74 0E 68 2D F3 5B 99 2D FC 1A E2 60 41 FA 47 EE 56 C7 CE 7B 5A AD C7 C3 64 6B D5 9E 00  @.��.. �OƐt.h-�[�-�.�`A�G�V��{Z���dk՞.
+Received: 00 00 FF 03 FD D5 41 06 E4 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ❌ FAIL
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+   Thử xác thực với bộ: MẪU (04 26 39...)
+   Thử xác thực với bộ: PHÁI SINH (E5 89 6E...)
+   ❌ Cả 3 bộ đều sai. Thẻ đã bị đổi sang một Key lạ.
+Dừng chương trình vì không xác định được Key 0.
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+   Thử xác thực với bộ: MẪU (04 26 39...)
+   Thử xác thực với bộ: PHÁI SINH (E5 89 6E...)
+   ❌ Cả 3 bộ đều sai. Thẻ đã bị đổi sang một Key lạ.
+Dừng chương trình vì không xác định được Key 0.
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+   Thử xác thực với bộ: MẪU (04 26 39...)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 F5 00 0D B7 6C 56 BA 8A 95 7F 3B 89 D7 DA F7 75 FB E3 25 D0 6D 4B 8E 0A 00 CB C1 FA 36 94 F8 B1 00  @.��.. �..�lV���;����u��%�mK�..���6���.
+Received: 00 00 FF 03 FD D5 41 0B DF 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+   Thử xác thực với bộ: PHÁI SINH (E5 89 6E...)
+   ❌ Cả 3 bộ đều sai. Thẻ đã bị đổi sang một Key lạ.
+Dừng chương trình vì không xác định được Key 0.
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 4C BA E1 0F FC 74 23 2E 20 37 24 02 50 35 E6 F3 6E 81 9E 1A 18 83 4E 25 87 6E 85 27 10 02 89 F3 00  @.��.. L��.�t#. 7$.P5��n��..�N%�n�'..��.
+Received: 00 00 FF 25 DB D5 41 00 FA E4 55 87 53 B9 EC F0 C6 D5 F1 DE 4F FB 34 41 06 09 89 A7 AD 2B FB 6E E7 F6 FF EA 16 4A DC C0 91 00  ..�%��A.��U�S�������O�4A..���+�n����.J���.
+   ✅ TÌM THẤY! Key 0 chính là bộ này.
+
+🔑 Current target keys in use (source: local fallback)
+KEY0_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY1_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY2_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY3_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 4F 15 F3 9F AA EA CA C8 BD A0 E8 B0 50 D6 34 B3 7E F8 11 5E A2 41 EB C9 42 72 EC E9 F0 1C CD 50 00  @.��.. O.���Ƚ��P�4�~�.^�A��Br���.�P.
+Received: 00 00 FF 25 DB D5 41 00 FE 56 60 F6 E9 A7 F5 D1 67 1D 8A CF 5E 47 41 B5 80 94 54 76 9E BA FE 64 B2 2F 1A 93 61 4C DC DB 91 00  ..�%��A.�V`����g.��^GA���Tv���d�/.�aL�ۑ.
+Detected auth key0 cmd=0x71
+Authenticate key0 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 3C A8 BD 1A 84 AE 2F A9 25 E1 90 FF 70 CF 55 24 0E FD D1 CE CB 2A 2F FE A3 7F 43 9F 00 DA F4 BF 00  @.��.. <��.��/�%��p�U$.����*/��C�.���.
+Received: 00 00 FF 25 DB D5 41 00 7F B6 15 2E F0 66 5D 23 96 87 39 82 F6 34 51 04 8E 2B C9 33 71 80 D0 0E 98 4F 7F C8 83 E8 77 D4 91 00  ..�%��A.�..�f]#��9��4Q.�+�3q��.�Oȃ�wԑ.
+Authenticate OK with cmd 0x71
+🔐 Changing keys (OLD -> NEW from API/manual)...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 BF D1 D6 52 10 C8 7F A1 9C E9 18 6C 36 76 54 D1 56 E9 24 98 2A E3 69 06 E9 01 B6 8E CC FE F9 4A 60 F7 A6 4B FD D7 15 C1 00  ��..).���R.����.l6vT�V�$�*�i.�.�����J`��K��.�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 1E  ..�.��A.�.
+0x91 0x1E
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 EF 2F 33 44 33 2C 8F E9 10 13 03 B7 1E 58 5B C5 E3 DE F4 6C AB 3D 47 38 2E FD 11 87 38 0F 76 F3 D9 E6 C6 F5 64 92 59 FA 00  ��..).�/3D3,��...�.X[����l�=G8.�.�8.v�����d�Y�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 E2 B5 8F 6D F4 46 12 3E 86 8A 9D 50 CC 03 75 91 FD 2B 58 62 86 66 C9 8F 57 96 3F 95 DE 9E 4B D4 17 DD 9E BB 85 4F FB EB 00  ��..).ⵏm�F.>���P�.u��+Xb�fɏW�?�ޞK�.ݞ��O��.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 EE A8 8B 7D D5 B2 04 16 73 4C 91 86 E5 9A F6 F9 DB 47 71 54 4C 6A 6D 08 7B 4C FC 5D F2 06 0F 79 71 71 C9 20 A1 4B 8D 29 00  ��..).}ղ..sL������GqTLjm.{L�]�..yqq� �K�).
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+ChangeKey sequence failed.
+Stop due to key change error.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ❌ FAIL
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (ChangeKey)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+   Thử xác thực với bộ: MẪU (04 26 39...)
+   Thử xác thực với bộ: PHÁI SINH (E5 89 6E...)
+   ❌ Cả 3 bộ đều sai. Thẻ đã bị đổi sang một Key lạ.
+Dừng chương trình vì không xác định được Key 0.
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+   Thử xác thực với bộ: MẪU (04 26 39...)
+   Thử xác thực với bộ: PHÁI SINH (E5 89 6E...)
+   ❌ Cả 3 bộ đều sai. Thẻ đã bị đổi sang một Key lạ.
+Dừng chương trình vì không xác định được Key 0.
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+   Thử xác thực với bộ: MẪU (04 26 39...)
+   Thử xác thực với bộ: PHÁI SINH (E5 89 6E...)
+   ❌ Cả 3 bộ đều sai. Thẻ đã bị đổi sang một Key lạ.
+Dừng chương trình vì không xác định được Key 0.
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+   Thử xác thực với bộ: MẪU (04 26 39...)
+   Thử xác thực với bộ: PHÁI SINH (E5 89 6E...)
+   ❌ Cả 3 bộ đều sai. Thẻ đã bị đổi sang một Key lạ.
+Dừng chương trình vì không xác định được Key 0.
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 73 54 8A 72 A3 B9 0A 25 72 24 35 C6 30 EE 6A 53 2D 3E 0C AE F9 7C 9C 50 98 D8 8A FD D0 5E D1 F3 00  @.��.. sT�r��.%r$5�0�jS->.��|�P�؊��^��.
+Received: 00 00 FF 25 DB D5 41 00 B2 66 10 73 AE 3C B3 AC 99 7A 29 58 D7 AE 53 2C 3F 31 EF 40 B4 A4 13 9A 01 F8 A8 26 25 9D 85 B8 91 00  ..�%��A.�f.s�<���z)X׮S,?1�@��.�.��&%����.
+   ✅ TÌM THẤY! Key 0 chính là bộ này.
+
+🔑 Current target keys in use (source: local fallback)
+KEY0_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY1_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY2_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY3_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ❌ FAIL
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D0 C6 A2 13 D1 C6 AE EB A6 46 09 58 DB CD 4C 10 2F 85 9B 22 02 85 E0 59 38 41 BA 76 C2 9F 8A 03 00  @.��.. �Ƣ.�Ʈ�F.X��L./��".��Y8A�v�..
+Received: 00 00 FF 25 DB D5 41 00 AD 87 81 D7 EE 66 DD 32 7B 2D 95 80 C6 09 2C B1 BD F9 3B 1F 69 60 BD B7 C8 94 25 87 85 8E FE 51 91 00  ..�%��A.�����f�2{-���.,���;.i`��Ȕ%����Q�.
+   ✅ TÌM THẤY! Key 0 chính là bộ này.
+
+🔑 Current target keys in use (source: local fallback)
+KEY0_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY1_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY2_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY3_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 6E F7 83 11 D1 A3 11 E2 07 30 F6 E8 DB 53 AF 3C 0C B6 3F 7C 26 FD D5 02 A8 1F 15 73 8F 59 0F 1E 00  @.��.. n��.ѣ.�.0���S�<.�?|&��.�..s�Y...
+Received: 00 00 FF 25 DB D5 41 00 D2 06 95 C5 B3 B6 7B 1F 56 1B 4D FB 8E 7D 96 C1 39 CF 64 6E 9D AA FC 6F 10 26 77 65 5C 43 99 F3 91 00  ..�%��A.�.�ų�{.V.M��}��9�dn���o.&we\C��.
+Detected auth key0 cmd=0x71
+Authenticate key0 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 B4 CA D4 A5 B0 05 97 9B AE A0 D5 E0 69 4A 83 14 56 CB FF 34 8E F7 97 D4 9F DE 8D BC 70 0A CB 85 00  @.��.. ��ԥ�.������iJ�.V��4���ԟލ�p.˅.
+Received: 00 00 FF 25 DB D5 41 00 E4 8E 36 B7 90 9B 80 EC 05 6A B3 F0 6F 55 C0 25 5F 30 91 32 D7 ED 55 8B C6 85 84 61 E0 8F DB CE 91 00  ..�%��A.�6�����.j��oU�%_0�2��U�ƅ�a���Α.
+Authenticate OK with cmd 0x71
+🔐 Changing keys (OLD -> NEW from API/manual)...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 07 F3 DC 9D C9 FE AF B9 E4 EB 2C 06 A8 EB 43 79 7A A6 2D CB FD 16 23 E7 23 BD 93 94 6F F8 29 45 80 9A D8 A6 E7 19 C1 9E 00  ��..)..�ܝ������,.��Cyz�-��.#�#���o�)E��ئ�.��.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 1E  ..�.��A.�.
+0x91 0x1E
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 10 9D 29 92 AC F2 28 69 F7 98 3C CF DF 75 69 7F 75 4D AA 21 1A 6C 68 47 0F 8C DB 19 8B 23 15 07 6A BB 7D 05 DA FA CF 2E 00  ��..)..�)���(i��<��uiuM�!.lhG.��.�#..j�}.���..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 56 98 E1 1E 11 42 DC 2A FB B8 2F 30 DF 7C 9D FD E9 0B 62 31 0F 75 F4 98 83 69 94 09 92 0B 9B 63 2B 0E 1A 98 79 43 6C 76 00  ��..).V��..B�*��/0�|���.b1.u���i�.�.�c+..�yClv.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 1F 54 54 9D 50 41 0C A8 97 39 CF F3 B3 54 F4 22 51 3F 4D 4E 06 E5 7A EF A3 C9 75 B9 FB 67 D7 98 C1 EF 37 86 E3 89 F0 7B 00  ��..)..TT�PA.��9��T�"Q?MN.�z��u��gט��7���{.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+ChangeKey sequence failed.
+Stop due to key change error.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ❌ FAIL
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (ChangeKey)
+============================================
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+
+🔍 Bắt đầu dò tìm Key 0...
+   Thử xác thực với bộ: KHÔNG (00...00)
+   Thử xác thực với bộ: MẪU (04 26 39...)
+   Thử xác thực với bộ: PHÁI SINH (E5 89 6E...)
+   ❌ Cả 3 bộ đều sai. Thẻ đã bị đổi sang một Key lạ.
+Dừng chương trình vì không xác định được Key 0.

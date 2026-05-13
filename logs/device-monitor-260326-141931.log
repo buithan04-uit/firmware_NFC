@@ -1,0 +1,108 @@
+0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+PN532
+Firmware: 1.6
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 C9 73 00 F7 10 AE EF EC 91 AD E1 93 1B 04 27 79 F2 45 43 F4 02 B3 A6 26 B2 B8 46 C6 4B 7E E2 EC 00  @.��.. �s.�.��쑭�..'y�EC�.��&��F�K~��.
+Received: 00 00 FF 25 DB D5 41 00 68 DD C6 22 6D 22 D5 15 2C A3 5D A5 A1 C2 A3 7C D2 E4 92 D7 DD BF 6D 62 13 6C C1 5D 8B F5 8C DE 91 00  ..�%��A.h��"m"�.,�]��£|���ݿmb.l�]���ޑ.
+Detected auth key0 cmd=0x71
+Authenticate key0 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 84 E4 9A 36 EC AB E5 99 32 E3 6D EB DC B2 69 B3 53 0B 0D 0B E5 B7 29 57 2F 37 55 62 8A 6B 01 E3 00  @.��.. ��6��2�m�ܲi�S...�)W/7Ub�k.�.
+Received: 00 00 FF 25 DB D5 41 00 2F 5A C7 17 2A 78 9B BE 62 8B 6D EF AB 54 0E 42 7A A2 E2 B6 45 54 C3 CC 99 D1 89 0E 64 0E C2 F0 91 00  ..�%��A./Z�.*x��b�m�T.Bz��ET�̙щ.d.��.
+Authenticate OK with cmd 0x71
+Changing keys (test flow 00..00 -> 00..00)...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 20 13 4A 77 E2 03 4D 93 83 03 72 CF E8 E8 BE 58 B8 BB 7B 4D 07 00 8E 8E D6 F3 24 E3 16 FE E4 79 FC 78 9D A7 C8 E7 66 88 00  ��..). .Jw�.M��.r���X��{M..����$�.��y�x����f�.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 FE 76 EE BC DA 3E 6C 86 91 00  ..�.��A.�v��>l��.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 C4 EB C7 9C AE 92 5B 85 06 BE 87 78 76 3B E7 D0 BD 34 E5 C4 C7 4C EA 6F AF 9C 10 E8 38 38 D7 1C 7A 22 6B F8 05 04 F3 14 00  ��..).��ǜ��[�.��xv;�н4���L�o��.�88�.z"k�..�..
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 2B C5 33 78 99 75 B9 CE 91 00  ..�.��A.+�3x�u�Α.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 85 03 E8 44 BB B5 EE B4 1A 22 D2 49 7F 6D B0 4A 34 8A 34 BC 77 30 4B AD 40 31 8A B4 C3 34 B2 0D 9E AE 3B F1 85 15 A0 63 00  ��..).�.�D���."�Im�J4�4�w0K�@1���4�.��;�.�c.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 39 C8 BC 82 F1 A9 17 DA 91 00  ..�.��A.9ȼ��.ڑ.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 E3 5F 2C 71 FC A6 F6 66 F0 7B AF 28 37 D7 F2 DD B5 C0 8F 8C A4 BF DD 9F 3E DC 89 A7 5B EA 6C 60 74 6C B1 F3 31 CA 5F E8 00  ��..).�_,q���f�{�(7��ݵ�����ݟ>܉�[�l`tl��1�_�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 00  ..�.��A.�.
+0x91 0x00
+ChangeKey sequence OK.
+=== VERIFY CHANGED KEYS ===
+Authenticate key0 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 98 4A 7E E1 9A 93 9C 49 84 83 EF 95 A3 62 5C AC ED 5B FF 8D 85 0F 03 9B 91 3C 28 A6 97 1E 30 F7 00  @.��.. �J~ᚓ�I��b\��[���..��<(��.0�.
+Received: 00 00 FF 25 DB D5 41 00 5D 0B 07 AA 47 48 7F AC ED AD 25 91 8C 82 D8 6A E9 3D A6 CE A7 6F 16 FD E5 C5 6D 58 89 9D A4 D4 91 00  ..�%��A.]..�GH���%����j�=�Χo.���mX���ԑ.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key0 NEW key PASS
+Authenticate key1 for verify NEW key
+Authenticate failed.
+[KEY-VERIFY] key1 NEW key FAIL
+Authenticate key2 for verify NEW key
+Authenticate failed.
+[KEY-VERIFY] key2 NEW key FAIL
+Authenticate key3 for verify NEW key
+Authenticate failed.
+[KEY-VERIFY] key3 NEW key FAIL
+Authenticate key0 for negative test WRONG key
+Authenticate failed.
+[KEY-VERIFY] wrong key should fail PASS
+KEY VERIFY RESULT: FAIL
+Stop due to key verify error.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ✅ PASS
+  KEY VERIFY: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (key verify)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 78 D7 E2 D1 20 17 73 65 3F 8D EC 10 40 D2 31 0B 46 6B 16 2D FC 07 5B 9C 97 6E A4 50 3F 50 86 C8 00  @.��.. x��� .se?��.@�1.Fk.-�.[��n�P?P��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 87 4B E0 09 68 64 24 01 4F 18 D2 DD 61 A4 57 A7 47 A8 EA B7 CC 30 E0 1D 3E EE 7E 61 D1 16 D5 0E 00  @.��.. �K�.hd$.O.��a�W�G���0�.>�~a�.�..
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E5 37 02 16 FD 1E 7A 11 0D 9F 2E B3 15 8D C8 19 66 8E 9C 53 DD 74 1D 63 35 AD 17 19 D6 7D 52 F2 00  @.��.. �7..�.z..�.�.��.f��S�t.c5�..�}R�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E2 E2 28 67 18 B9 3F 26 B4 29 3E 1E F4 D8 84 BB 3D CB A5 67 4D 01 E9 F9 BA A6 22 63 94 11 73 BE 00  @.��.. ��(g.�?&�)>.�؄�=˥gM.����"c�.s�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 AD 60 76 48 64 A4 99 AB 25 6C 86 D9 CB 4D 34 A5 B8 D1 F5 C6 21 8B D5 65 A5 27 7B 48 AF F6 70 55 00  @.��.. �`vHd���%l���M4�����!��e�'{H��pU.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ❌ FAIL
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================

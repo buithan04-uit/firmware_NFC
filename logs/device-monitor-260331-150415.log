@@ -1,0 +1,147 @@
+0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+WiFi SSID configured: YES
+API base configured: YES
+API key configured: YES
+PN532
+Firmware: 1.6
+📶 WiFi connecting: C
+....[0;33m[  2670][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5103][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..[0;33m[  6156][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 39 - TIMEOUT[0m
+.........
+❌ WiFi failed.
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+📶 WiFi connecting: C
+.
+✅ WiFi OK: 192.168.137.55
+
+🔑 Current target keys in use (source: local fallback)
+KEY0_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY1_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY2_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY3_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 76 20 6B 7E 5F F6 9A BF 3B 77 B9 41 F1 AD 25 7E 1A 89 7E A8 BB B0 13 6F 67 E3 30 87 8B 50 70 7B 00  @.��.. v k~_���;w�A�%~.�~���.og�0��Pp{.
+Received: 00 00 FF 25 DB D5 41 00 E1 12 2A 33 F3 78 9C 7F 6A A1 1F A5 AD E0 98 05 7C 61 8D F2 C4 54 F8 07 22 9E AD C4 4C D4 F4 EB 91 00  ..�%��A.�.*3�x�j�.����.|a���T�."���L���.
+Detected auth key1 cmd=0x71
+Authenticate key0 for key change
+Authenticate failed.
+Fallback authenticate key1 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 14 D7 F7 0A 23 8C 4A 2F 5D 4C 65 11 F6 23 F2 93 D2 27 35 7F 50 E3 E9 D2 E2 EB E5 EF 0B 21 B7 26 00  @.��.. .��.#�J/]Le.�#��'5P�������.!�&.
+Received: 00 00 FF 25 DB D5 41 00 08 8C BC 9E 49 0A F7 46 B6 04 5D DE AA 87 92 B9 D3 1E 98 43 D7 5A 90 66 7B 75 01 D2 5C 31 33 96 91 00  ..�%��A..���I.�F�.]ު����.�C�Z�f{u.�\13��.
+Fallback authenticate OK.
+🔐 Changing keys (OLD -> NEW from API/manual)...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 9B 4D 1D F2 18 CB 46 56 87 78 BD E0 74 61 39 BE 7E 2B 60 CE 42 CA 7B 4C 9E 12 C2 24 66 EB A1 1E DD 60 6C 21 FB 27 D4 AF 00  ��..).�M.�.�FV�x��ta9�~+`�B�{L�.�$f�.�`l!�'ԯ.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 DC 2A 0D B5 16 E0 54 72 CD 6C 45 8C EA BB 31 2E E4 E7 32 AE 1E 0B 3A DD F0 44 99 8E 16 1F AC 96 CB 8F BE E0 F3 82 F1 D1 00  ��..).�*.�.�Tr�lE��1.��2�..:��D��..��ˏ�����.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 53 5C F3 CC 6B F5 C0 CF 0D 6F A1 1B FB 35 C5 20 DC 2B 49 39 B5 2D 29 FC 6E F5 D5 15 65 2C 55 77 DC DA 11 12 AA 9D CC 4E 00  ��..).S\��k���.o�.�5� �+I9�-)�n��.e,Uw��..���N.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 DA CA 41 94 CE D3 E4 07 A2 A3 0C 5D 38 9E F0 3B 4E 17 0B 4A 0A B7 DF 88 0F 2B 6B DD AE EB 31 7D 94 7D 93 32 1F C1 31 E4 00  ��..).��A����.��.]8��;N..J.�߈.+kݮ�1}�}�2.�1�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+ChangeKey sequence failed.
+Stop due to key change error.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ❌ FAIL
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (ChangeKey)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+
+🔑 Current target keys in use (source: local fallback)
+KEY0_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY1_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY2_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY3_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ❌ FAIL
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+
+🔑 Current target keys in use (source: local fallback)
+KEY0_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY1_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY2_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY3_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for key change
+Authenticate failed.
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ❌ FAIL
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+
+🔑 Current target keys in use (source: local fallback)
+KEY0_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY1_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY2_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+KEY3_NEW: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 13 DF 90 D2 51 78 8A 1D C7 61 F9 67 3C F5 A1 13 9D 51 12 CE 98 01 11 B3 04 A6 0B B9 2E 5E 8B 4F 00  @.��.. .ߐ�Qx�.�a�g<��.�Q.Θ..�.�.�.^�O.
+Received: 00 00 FF 25 DB D5 41 00 93 82 EF B1 DE 5F 54 A0 4A 6D 2C 6E 82 4E BB 5F 3B 70 82 E1 A3 66 7C FC 73 53 76 A1 36 F6 1B E2 91 00  ..�%��A.����_T�Jm,n�N�_;p��f|�sSv�6�.�.
+Detected auth key1 cmd=0x71
+Authenticate key0 for key change
+Authenticate failed.
+Fallback authenticate key1 for key change
+Fallback authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ❌ FAIL
+  KEY CHANGE: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (auth for key change)
+============================================

@@ -1,0 +1,88 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+WiFi configured: YES
+API base configured: YES
+API key configured: YES
+PN532
+Firmware: 1.6
+WiFi connecting: C
+.
+WiFi OK: 192.168.137.124
+Tap NTAG424 to start...
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+API sync OK: loaded 4 keys.
+
+Current target keys in use (source: API)
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Preferred NEW keyset failed. Try alternate keyset...
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Both NEW and OLD keysets failed auto-detect.
+Authenticate key0 for read NDEF write access
+Auth transient fail, retry round 2
+Auth transient fail, retry round 3
+Authenticate failed.
+Authenticate failed.
+Cannot read NDEF write access. Use configured key policy.
+Authenticate key3 for NDEF update
+Auth transient fail, retry round 2
+Auth transient fail, retry round 3
+Authenticate failed.
+Authenticate failed.
+
+=========== PROVISION SUMMARY ===========
+  WIFI: [PASS]
+  API FETCH: [PASS]
+  KEY CHANGE: [SKIP]
+  NDEF WRITE: [FAIL]
+  SDM CONFIG: [SKIP]
+  API BACKUP: [SKIP]
+  RESULT: FAILED (auth for NDEF write)
+=========================================
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+API sync OK: loaded 4 keys.
+
+Current target keys in use (source: API)
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Preferred NEW keyset failed. Try alternate keyset...
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Both NEW and OLD keysets failed auto-detect.
+Authenticate key0 for read NDEF write access
+Auth transient fail, retry round 2
+Auth transient fail, retry round 3
+Authenticate failed.
+Authenticate failed.
+Cannot read NDEF write access. Use configured key policy.
+Authenticate key3 for NDEF update
+Auth transient fail, retry round 2
+Auth transient fail, retry round 3
+Authenticate failed.
+Authenticate failed.
+
+=========== PROVISION SUMMARY ===========
+  WIFI: [PASS]
+  API FETCH: [PASS]
+  KEY CHANGE: [SKIP]
+  NDEF WRITE: [FAIL]
+  SDM CONFIG: [SKIP]
+  API BACKUP: [SKIP]
+  RESULT: FAILED (auth for NDEF write)
+=========================================

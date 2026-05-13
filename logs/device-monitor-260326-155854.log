@@ -1,0 +1,132 @@
+ 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+API base: http://10.102.244.107:5002
+API register path: /api/v1/verify/provision
+API keys path: /api/v1/verify/provision-keys
+API key configured: YES
+PN532
+Firmware: 1.6
+WiFi connecting: C
+.
+WiFi OK: 192.168.137.181
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?u=00000000000000&c=000000&s=0000000000000000
+[RECOVERY] Factory reset mode ON: target all keys -> 00.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E1 6F BE A6 12 52 4C 2C D1 8C F3 ED B2 23 9B 28 C1 A1 1E 2E FE F4 73 13 03 8F 1D 8A AF 72 9A 12 00  @.��.. �o��.RL,ь���#�(��..��s..�.��r�..
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 39 7B CC AE 42 E9 37 4F B2 86 59 57 08 35 FA 60 5F F0 CF F0 6C 12 E3 26 38 35 B7 22 0B 91 F3 46 00  @.��.. 9{̮B�7O��YW.5�`_���l.�&85�".��F.
+Received: 00 00 FF 25 DB D5 41 00 15 FF 4D E0 D3 70 68 8B D9 A1 05 59 D6 74 DF ED E8 F2 D2 D4 20 05 0F 1B 38 DE D8 6C F0 4C A9 62 91 00  ..�%��A..�M��ph�١.Y�t������ ...8��l�L�b�.
+Detected auth key2 cmd=0x71
+Authenticate key0 for factory reset key change
+Authenticate failed.
+Fallback authenticate key2 for factory reset key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 3D 5F 24 69 79 85 16 EF AF DE DC 02 DF 61 70 E7 B7 A3 6F 9C 6E 87 EB FC E7 0E 5F 50 19 9C BA AC 00  @.��.. =_$iy�.���.�ap緣o�n����._P.���.
+Received: 00 00 FF 25 DB D5 41 00 15 4F 2D 1E C1 53 79 E9 61 54 5C 62 AD C8 61 FB 03 C9 14 37 CF 1F E0 7A A2 11 D6 D2 9B B0 11 81 91 00  ..�%��A..O-.�Sy�aT\b��a�.�.7�.�z�.�қ�.��.
+Fallback authenticate OK.
+Changing keys (test flow 00..00 -> 00..00)...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 D9 BB E8 D2 AD 02 31 52 95 87 67 BF 20 68 25 54 B4 9B FA D0 3E AA 75 CF 65 AB 99 A3 AF 03 4B FF 03 5C AD 5E E3 A0 F2 01 00  ��..).ٻ�ҭ.1R��g� h%T����>�u�e����.K�.\�^��..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 69 87 2A 38 EF AC C6 0E CB 3D 39 CA FC B0 39 DE AD A2 A4 D1 8A 7A CD 7D C2 EF 8A 5A 9E 50 1D BE 65 AB 84 81 50 CE EA 61 00  ��..).i�*8��.�=9���9ޭ��ъz�}��Z�P.�e���P��a.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 8E 7B 96 41 BE F4 05 F8 6F C5 A8 DC EE 40 DB 60 77 59 7E 9A B3 C8 5A CC 02 DA B2 50 BF BF DC EA F9 26 04 73 21 AB F7 CB 00  ��..).�{�A��.�oŨ��@�`wY~���Z�.ڲP�����&.s!���.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 06 7A 08 06 A5 93 89 4E 82 6F 2F 11 47 1A 20 76 42 9B AB 6A A2 AA 6D 15 29 D8 53 C2 F1 A9 13 33 A2 E6 4F 62 C6 A7 4A 7E 00  ��..)..z..���N�o/.G. vB��j��m.)�S��.3��ObƧJ~.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+ChangeKey sequence failed.
+Stop due to key change error.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ❌ FAIL
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (ChangeKey error)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+https://unuseable-brysen-kittenishly.ngrok-free.dev/verify?u=00000000000000&c=000000&s=0000000000000000
+[RECOVERY] Factory reset mode ON: target all keys -> 00.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 FD BA E1 D6 01 F9 88 94 D4 6D 0C 5D CD D9 5B 3B 76 EF 79 BB 9C CF CF 04 88 A5 38 64 30 AB 94 F3 00  @.��.. ����.����m.]��[;v�y����.��8d0���.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 3A E7 E4 54 42 60 F5 A9 31 7E 9E B3 9F CC 86 43 36 7A 3A 4B 07 9B 56 EF 29 45 18 1D 1E 72 29 D1 00  @.��.. :��TB`��1~���̆C6z:K.�V�)E...r)�.
+Received: 00 00 FF 25 DB D5 41 00 AC 27 49 A4 11 96 9E 5E 17 29 BE 3C 0C CB DB CA E8 5D F0 B2 90 69 B1 3E B1 3F 2D B7 D1 C8 DE D9 91 00  ..�%��A.�'I�.��^.)�<.����]�i�>�?-����ّ.
+Detected auth key2 cmd=0x71
+Authenticate key0 for factory reset key change
+Authenticate failed.
+Fallback authenticate key2 for factory reset key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 BD A7 0F 4E 6A 81 59 4F 6B 13 EE C6 CF E5 42 E4 D4 69 F2 83 63 04 F3 E2 FD 5C 28 8D 07 9B 2A 4E 00  @.��.. ��.Nj�YOk.����B��i�c.���\(�.�*N.
+Received: 00 00 FF 25 DB D5 41 00 77 D3 B0 ED 47 8B 1B 57 5F 28 56 66 52 DB AE F6 E5 F3 63 F4 DB B8 7E 4D F4 BF 59 7D 6B 3F 31 1A 91 00  ..�%��A.wӰ�G�.W_(VfRۮ���c�۸~M��Y}k?1.�.
+Fallback authenticate OK.
+Changing keys (test flow 00..00 -> 00..00)...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 74 5C 3F 3C 4F C8 09 6C 5B 92 AE AD 9E ED E9 10 4C 40 45 0A 61 4C 00 52 AE C5 E3 5E D5 20 AF C2 9E D1 71 CC 18 79 13 75 00  ��..).t\?<O�.l[������.L@E.aL.R���^� ��q�.y.u.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 67 28 85 92 92 CC 55 3D 18 51 A7 62 D6 C2 83 32 00 B3 1A 5E 5D BF 65 D3 01 65 D2 2C 72 3E 38 17 40 F8 65 AE C8 B8 A4 CB 00  ��..).g(����U=.Q�b�2.�.^]�e�.e�,r>8.@�e�ȸ��.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 F1 A1 50 62 DE 2A 51 3F 63 A9 01 99 8E B6 98 64 F5 C5 D2 0B 38 02 95 AC E4 07 07 05 A5 CF 76 62 04 AC F8 5A 22 B0 B7 2C 00  ��..).�Pb�*Q?c�.����d���.8.���...��vb.��Z"��,.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 D6 9F 3F C1 E9 2A 2B 40 AB 5C E3 3D D4 F8 77 94 1E 65 F3 EF ED A1 B9 3F 5C 73 A8 34 A0 DA 02 72 B1 BE D7 63 17 F8 99 9B 00  ��..).֟?��*+@�\�=��w�.e�����?\s�4��.r���c.���.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+ChangeKey sequence failed.
+Stop due to key change error.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ❌ FAIL
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (ChangeKey error)
+============================================

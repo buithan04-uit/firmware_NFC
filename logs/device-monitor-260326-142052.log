@@ -1,0 +1,172 @@
+v:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+PN532
+Firmware: 1.6
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 BB B8 9C 36 5A 03 54 6A 0F C2 A3 67 6C 4A EB 65 53 96 3C A9 A5 BF 7B B8 FC AC 8C C4 A0 1F 5A AF 00  @.��.. ���6Z.Tj.£glJ�eS�<���{����Ġ.Z�.
+Received: 00 00 FF 25 DB D5 41 00 AC 0D 73 BB E6 77 20 82 A3 DC 9D 94 20 53 10 5B 5A 03 62 85 E9 E9 45 DE FF 11 A9 15 EE 79 3E C0 91 00  ..�%��A.�.s��w ��ܝ� S.[Z.b���E��.�.�y>��.
+Detected auth key0 cmd=0x71
+Authenticate key0 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 91 59 EB 45 9F BC B7 AD 39 2B 30 E3 ED 1E E5 39 27 A1 0F 16 51 D7 10 23 01 C2 DB 48 F7 45 75 F5 00  @.��.. �Y�E����9+0��.�9'�..Q�.#.��H�Eu�.
+Received: 00 00 FF 25 DB D5 41 00 AC 8A A5 EB 56 E3 91 BC DF 86 66 10 69 CD BC 06 0C 4E 74 CA A3 06 6D 35 BF 44 A8 15 45 6A B0 37 91 00  ..�%��A.����V㑼߆f.iͼ..Ntʣ.m5�D�.Ej�7�.
+Authenticate OK with cmd 0x71
+Changing keys (test flow 00..00 -> 00..00)...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 AC DC EA 2A 0F AD 77 DE 96 21 4E F4 5C 6E F2 B4 B4 EC C1 D2 52 6C 3D 63 90 8A 46 A1 D4 DD 70 B3 7F BE 91 85 38 5A BF CD 00  ��..).���*.�wޖ!N�\n����Rl=c��F���p����8Z��.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 37 0C 49 AE BE 1F 7C A9 91 00  ..�.��A.7.I��.|��.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 60 6F 82 30 06 5F 33 5D B4 51 D8 34 AB F5 5F B4 9C 08 10 DD 57 01 F3 F6 F1 E3 8B B2 96 4F F3 AD F2 21 3B 00 EF E1 B5 6B 00  ��..).`o�0._3]�Q�4��_��..�W.���㋲�O��!;.��k.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 6A 3E 93 3F 72 47 7D 33 91 00  ..�.��A.j>�?rG}3�.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 59 84 1A A0 55 3C 46 73 D9 A6 7A 5F 8F 85 0B A5 65 DB 2C DD D1 9A 2D F8 D5 EC 2E 9B FE C2 79 99 D2 E9 67 FA 9E 1B A9 90 00  ��..).Y�.�U<Fs٦z_��.�e�,�њ-���.���y���g��.��.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 55 5A 22 2A 49 A6 00 F3 91 00  ..�.��A.UZ"*I�.�.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 A6 33 84 13 B6 F4 D7 00 79 39 CF 69 C2 6A CB E8 3B 83 0F 55 9B 96 A5 8A 75 84 E6 91 5A 63 50 CD 50 C4 0F D4 82 F5 5A 98 00  ��..).�3�.���.y9�i�j��;�.U����u��ZcP�P�.Ԃ�Z�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 00  ..�.��A.�.
+0x91 0x00
+ChangeKey sequence OK.
+=== VERIFY CHANGED KEYS ===
+Authenticate key0 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 10 5D D6 8D 13 48 50 97 60 3F 02 23 EE 55 6A B7 30 F7 2D 11 7A 58 7A 7C 7D F4 46 D4 A1 B5 A8 F9 00  @.��.. .]֍.HP�`?.#�Uj�0�-.zXz|}�Fԡ���.
+Received: 00 00 FF 25 DB D5 41 00 02 13 2E F9 65 6A 56 7D 3F D1 53 87 C9 53 A4 AD 06 83 B0 AA 27 31 79 09 9A 49 D8 81 7C 10 D7 56 91 00  ..�%��A....�ejV}?�S��S��.���'1y.�I؁|.�V�.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key0 NEW key PASS
+Authenticate key1 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 21 55 14 6C 08 F0 A9 29 1D 9F CD 27 AA 07 8B 58 E4 FE 71 DF 33 72 E8 2C 93 1F 38 75 7B 3E D7 A5 00  @.��.. !U.l.�).��'�.�X��q�3r�,�.8u{>ץ.
+Received: 00 00 FF 25 DB D5 41 00 C9 0A 97 19 2B D4 6F EC 59 5B F8 6E 1A 02 92 6C 79 34 6F EC A3 33 C3 94 F6 68 6D BE 07 F4 AF D3 91 00  ..�%��A.�.�.+�o�Y[�n..�ly4o�3Ô�hm�.��ӑ.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key1 NEW key PASS
+Authenticate key2 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 ED 1B 7B B1 58 BB EB 91 AD 84 75 13 4D 35 68 41 D5 31 18 A7 51 44 2A BC 78 72 30 44 6F A0 AC 37 00  @.��.. �.{�X�둭�u.M5hA�1.�QD*�xr0Do��7.
+Received: 00 00 FF 25 DB D5 41 00 0A 1C 09 9A BC DD D7 8D 76 49 D7 A0 24 61 3A C9 F6 21 53 2A C0 49 0E 15 97 14 3F 23 CC BE 37 1D 91 00  ..�%��A....���׍vIנ$a:��!S*�I..�.?#̾7.�.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key2 NEW key PASS
+Authenticate key3 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 51 C2 A7 7D 3D 23 4C 15 B0 05 F0 72 2D A8 13 4D C1 2F D5 2A 83 2F 8E 13 68 63 5A B7 96 3F 79 87 00  @.��.. Q§}=#L.�.�r-�.M�/�*�/�.hcZ��?y�.
+Received: 00 00 FF 25 DB D5 41 00 EA 49 D5 CF 1F E0 3E 0A 0E 00 75 DB 18 DA E9 FE 39 24 03 65 71 65 E5 C5 18 E3 F4 F5 E6 DE DB 2C 91 00  ..�%��A.�I��.�>...u�.���9$.eqe��.������,�.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key3 NEW key PASS
+Authenticate key0 for negative test WRONG key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 67 E6 BC 3D 1C 2B BE F8 02 03 80 FF BB 07 AB 8B 62 AD C1 4F 9B B3 20 87 C3 87 21 12 86 6C 66 05 00  @.��.. g�=.+��..���.��b��O�� �Ç!.�lf..
+Received: 00 00 FF 25 DB D5 41 00 6D 96 02 2B 28 66 3C 26 4A 5D 40 65 3F 6E 81 F1 ED E7 2E 58 70 13 30 AD 7A 38 EF 88 8E 9C 9D 88 91 00  ..�%��A.m�.+(f<&J]@e?n����.Xp.0�z8����.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] wrong key should fail FAIL
+KEY VERIFY RESULT: FAIL
+Stop due to key verify error.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ✅ PASS
+  KEY VERIFY: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (key verify)
+============================================
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 A7 99 D4 37 28 90 02 92 1D 78 FE 62 5E BC C0 42 BD 8B E8 B4 08 67 0C 07 75 E4 95 95 95 56 CC 33 00  @.��.. ���7(�.�.x�b^��B���.g..u䕕�V�3.
+Received: 00 00 FF 25 DB D5 41 00 C2 03 75 68 1D D5 58 90 A0 AD 7A 81 10 D3 CD AA 68 62 29 73 76 D8 A1 25 A2 DE C9 C6 4F 1B AE 28 91 00  ..�%��A.�.uh.�X���z�.�ͪhb)svء%����O.�(�.
+Detected auth key0 cmd=0x71
+Authenticate key0 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 69 B5 DE FE 28 7A 7D 2F 5A 0C FA 78 CA EA 90 A5 06 D0 AF 36 5C DE B1 CC 4C 97 24 18 CD 2A E3 60 00  @.��.. i���(z}/Z.�x�ꐥ.Я6\ޱ�L�$.�*�`.
+Received: 00 00 FF 25 DB D5 41 00 B1 E4 2E 5A 53 09 F4 CD 23 E8 D0 EF 64 0D A6 46 70 A0 8A 2D 99 CE 66 41 1E 56 D7 D6 13 93 D5 72 91 00  ..�%��A.��.ZS.��#���d.�Fp��-��fA.V��.��r�.
+Authenticate OK with cmd 0x71
+Changing keys (test flow 00..00 -> 00..00)...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 F3 5C 46 1F BB F3 70 5B 57 9E AD 81 FF BD FC AF E8 FB 2B B9 40 E4 72 0A 44 DA 2F 72 D4 CC 19 93 F9 33 F6 59 12 BA FB BE 00  ��..).�\F.��p[W���������+�@�r.D�/r��.��3�Y.���.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 4F F9 82 CC EA 1B 13 9F 91 00  ..�.��A.O����..��.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 50 57 77 47 34 78 C8 35 FC 00 F2 B6 3B 93 1B 05 B3 28 6B 9D 22 21 CD 59 C4 BF 45 A0 2F ED 6C F2 77 92 27 3C 6C B4 FC C3 00  ��..).PWwG4x�5�.�;�..�(k�"!�YĿE�/�l�w�'<l���.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 27 F2 12 B8 CC 4A DE 68 91 00  ..�.��A.'�.��J�h�.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 8A 7D 05 86 72 77 5E 7F FC 38 2E 72 D3 EE B6 3F 84 5D FE 55 F3 62 96 CA 4F E2 1D 4D 69 6E 6F 99 CE 46 BD 2B 51 9A 1F 5C 00  ��..).�}.�rw^�8.r��?�]�U�b��O�.Mino��F�+Q�.\.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 7B 88 2F ED 5E DA 0B 24 91 00  ..�.��A.{�/�^�.$�.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 45 74 F5 00 56 43 95 FE E0 94 17 0C CD 97 3B 01 1C BF 4D F6 FF 1D 93 BE 75 35 49 7E 16 BA 5A 1C 37 E5 5F 9F 46 75 FD 43 00  ��..).Et�.VC����..͗;..�M��.��u5I~.�Z.7�_�Fu�C.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 00  ..�.��A.�.
+0x91 0x00
+ChangeKey sequence OK.
+=== VERIFY CHANGED KEYS ===
+Authenticate key0 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 56 D2 D7 67 7C 56 18 D2 FA 65 E9 BE 31 2E FB 48 AE C3 7D 83 A1 2C 73 3E 50 98 BE 6B CB D6 16 59 00  @.��.. V��g|V.��e�1.�H��}��,s>P��k��.Y.
+Received: 00 00 FF 25 DB D5 41 00 62 D2 79 92 90 72 50 04 C6 DC C6 79 FA B1 15 4B C5 E9 3E 6C 06 D3 9B AA AB 87 F8 2E 3E 0B ED 74 91 00  ..�%��A.b�y��rP.���y��.K��>l.ӛ����.>.�t�.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key0 NEW key PASS
+Authenticate key1 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D3 31 99 45 9E 12 85 80 88 37 66 59 BF B7 91 F7 C7 90 BF DA 33 0C B7 1D D1 6B 55 5D 08 6D EB 81 00  @.��.. �1�E�.���7fY����ǐ��3.�.�kU].m�.
+Received: 00 00 FF 25 DB D5 41 00 30 ED C9 C0 B4 15 56 56 85 41 BD 85 99 E4 B3 B7 0C 34 62 F6 8C 03 9E 2B A0 93 00 C9 0B E8 BA 62 91 00  ..�%��A.0����.VV�A���䳷.4b��.�+��.�.�b�.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key1 NEW key PASS
+Authenticate key2 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 8C 4A D1 CF 1D 83 E5 B8 31 E5 18 DD D6 33 07 6F B7 11 1F 07 E3 25 9B FC C2 0C 34 7D 64 BD 2F 7A 00  @.��.. �J��.��1�.��3.o�...�%���.4}d�/z.
+Received: 00 00 FF 25 DB D5 41 00 81 AD 75 59 13 88 59 AE A0 9E 5F A4 4C 25 43 9B 55 73 3A E1 CF EC 02 C5 CB D9 05 05 A7 A0 C4 F4 91 00  ..�%��A.��uY.�Y���_�L%C�Us:���.���..�����.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key2 NEW key PASS
+Authenticate key3 for verify NEW key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 86 24 F3 36 9E 22 A4 EE 8F 6C 5C F2 02 35 A2 93 22 7A 3D CE E9 28 6C 7F 4F 8A E5 FC F0 85 59 D8 00  @.��.. �$�6�"��l\�.5��"z=��(lO�����Y�.
+Received: 00 00 FF 25 DB D5 41 00 72 E1 0A 77 05 E1 12 60 F8 28 0B CB D4 AB 91 D6 9E 9A C7 B6 E0 46 8E 7F 82 27 CB 1E 15 ED 2F B4 91 00  ..�%��A.r�.w.�.`�(.�ԫ�֞�Ƕ�F��'�..�/��.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] key3 NEW key PASS
+Authenticate key0 for negative test WRONG key
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 CA 3C C2 50 39 D0 C9 6D 64 96 6F 67 6D B9 E5 F1 84 1F 94 67 92 AB B6 29 47 E4 CB 0F B9 56 E2 C1 00  @.��.. �<�P9��md�ogm���.�g���)G��.�V��.
+Received: 00 00 FF 25 DB D5 41 00 37 13 A9 12 96 E1 99 27 1D B9 00 29 D1 17 3A CC 1E CC E9 BC D9 CF E3 74 A0 85 18 D1 6C CF 6E CA 91 00  ..�%��A.7.�.��'.�.)�.:�.�����t��.�l�nʑ.
+Authenticate OK with cmd 0x71
+[KEY-VERIFY] wrong key should fail FAIL
+KEY VERIFY RESULT: FAIL
+Stop due to key verify error.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ✅ PASS
+  KEY VERIFY: ❌ FAIL
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (key verify)
+============================================

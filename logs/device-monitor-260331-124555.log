@@ -1,0 +1,81 @@
+PI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+PN532
+Firmware: 1.6
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 1B F5 BD 9A 87 3E 00 43 10 03 18 A2 6B 60 B6 07 2D A4 58 05 59 BF 0A 73 57 B8 97 2E F1 0C 04 96 00  @.��.. .����>.C...�k`�.-�X.Y�.sW��.�..�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 0E F2 FF 4D 2D 76 6C 80 9C FA F9 80 56 EE 78 48 1E 43 7E B9 C2 AC 57 E9 0F 64 DC A2 68 88 3C 6A 00  @.��.. .��M-vl�����V�xH.C~�¬W�.dܢh�<j.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 5A 84 B5 45 B2 F5 DE B8 14 75 E6 9F FA 5C 65 C7 CA 6B 63 31 AE 09 92 CD CD CF A3 52 06 39 4F A0 00  @.��.. Z��E��޸.u��\e��kc1�.���ϣR.9O�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D6 55 55 11 75 77 C6 B4 5F EE E4 0C 92 F3 CD 7F 8A F2 91 F0 C9 F6 37 AE 3D 20 A2 5E BC E3 B7 26 00  @.��.. �UU.uwƴ_��.��������7�= �^��&.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 4C 39 29 27 E2 39 8F 8D B8 7C 64 3F C6 96 2E BC 55 5C 3E E7 0E 9E B3 7B 33 C6 6E D7 73 F0 A5 96 00  @.��.. L9)'�9���|d?Ɩ.�U\>�.��{3�n�s�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 77 1A C6 9F AC 4A 1D 22 88 0A 22 2A 63 59 2A 50 86 7B EE 9C E4 DE F5 DC 17 3A 99 AD D7 DA D6 48 00  @.��.. w.Ɵ�J."�."*cY*P�{�����.:�����H.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 14 58 44 ED 23 92 A8 00 47 46 01 AF 6F 29 40 45 14 16 C9 3F 87 17 69 23 CA B3 A6 F0 7C 2D A3 CD 00  @.��.. .XD�#��.GF.�o)@E..�?�.i#ʳ��|-��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 F9 20 12 6B 94 26 6C 59 19 DC C4 12 14 3C 3A AB 69 43 F1 EC CD 68 93 9E 72 FE 18 91 B1 B0 59 E3 00  @.��.. � .k�&lY.��..<:�iC���h��r�.���Y�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 65 90 9E FE FE 78 72 42 2E 5A 32 6E 6C 6B 18 B1 2E A5 44 A4 BB A5 AF 5F 19 47 6C 46 9A 1B 13 D6 00  @.��.. e����xrB.Z2nlk.�.�D����_.GlF�..�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.

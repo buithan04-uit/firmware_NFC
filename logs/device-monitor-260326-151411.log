@@ -1,0 +1,81 @@
+v:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+API base: http://10.102.244.107:5002
+API register path: /api/v1/verify/provision
+API keys path: /api/v1/verify/provision-keys
+API key configured: YES
+PN532
+Firmware: 1.6
+WiFi connecting: C
+..[0;33m[  1264][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 2 - AUTH_EXPIRE[0m
+.
+WiFi OK: 192.168.137.15
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+Card UID HEX: 043B9B6A421890
+API sync OK: keys and URL template updated.
+KEY0_NEW: 04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A
+KEY1_NEW: C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC
+http://localhost:3000/verify?u=00000000000000&c=000000&s=0000000000000000
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 6A B0 A6 11 54 20 51 75 9B EF 89 ED 93 0D 13 AF A5 FF 49 F1 F6 FB F1 C8 05 4B C0 66 08 DE D7 63 00  @.��.. j��.T Qu���..���I�����.K�f.��c.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 8A 91 69 D5 51 C3 91 ED 83 31 73 08 E2 84 D6 A7 10 AB A5 25 95 07 00 15 E6 F6 4E C9 CF DC FB C2 00  @.��.. ��i�QÑ�1s.�֧.��%�...��N�����.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 3E D6 53 FA 61 36 DE 17 00 C6 EC AF 10 14 85 AC 00 39 9E 59 A8 D9 47 AE CB 26 35 33 50 E5 46 F2 00  @.��.. >�S�a6�..��..��.9�Y��G��&53P�F�.
+Received: 00 00 FF 25 DB D5 41 00 D4 02 D1 A7 22 AF 94 56 98 56 36 6A F0 08 21 04 86 90 B0 05 9F E9 EF D3 66 97 66 84 68 C3 13 D7 91 00  ..�%��A.�.ѧ"��V�V6j�.!.���.����f�f�h�.ב.
+Detected auth key2 cmd=0x71
+Authenticate key0 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 73 8E D2 E1 F5 3B E9 D7 C2 A1 00 52 D3 A8 C2 F1 EB D3 EF AE C3 86 18 3F 54 CF D7 FE BF 01 76 07 00  @.��.. s����;��¡.RӨ�����Æ.?T����.v..
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Authenticate failed.
+Fallback authenticate key2 for key change
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 52 BE E9 ED A4 5B F4 6D 16 59 45 D7 D9 C5 EC 46 A5 F2 8B BF 3A 21 75 32 07 38 10 8D 7E 33 03 DA 00  @.��.. R����[�m.YE����F��:!u2.8.�~3.�.
+Received: 00 00 FF 25 DB D5 41 00 40 03 84 09 B6 D3 3C 85 86 05 D0 5C 56 E7 4F 80 D7 65 16 19 2E 1D 9E 25 78 41 7F 96 06 72 0E 93 91 00  ..�%��A.@.�.��<��.�\V�O��e....�%xA�.r.��.
+Fallback authenticate OK.
+Changing keys (test flow 00..00 -> 00..00)...
+C1 3B 27 35 4F 14 F5 5A 4E BF 18 C4 D9 93 97 BC  �;'5O.�ZN�.�ٓ��
+9CD96B87
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 EE 97 1E 13 97 98 75 AC 0B 0C FB 66 A4 8E 93 12 22 1D 40 2E FC A7 09 47 8E 32 A8 AC 4F 35 0E 2C 06 85 E8 0A 3A BB 45 58 00  ��..).�..��u�..�f���.".@.��.G�2��O5.,.��.:�EX.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 40 A0 14 32 F5 C2 5B AF A8 19 07 48 1F D7 7D DD 53 AE EB ED 64 38 82 39 88 59 10 08 14 E9 92 16 32 A7 A5 8A 26 43 96 A8 00  ��..).@�.2��[��..H.�}�S���d8�9�Y...�.2���&C��.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 AC 79 C7 57 C7 93 44 92 07 38 7E 1E 50 3B B9 0B BE 2F 81 A4 8D A2 D1 D3 BB CE 16 1F 50 70 E6 AD 61 63 7D AC 88 79 64 1F 00  ��..).�y�WǓD�.8~.P;�.�/�����ӻ�..Pp�ac}��yd..
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+04 26 39 00 EC 64 95 A9 08 61 23 A7 38 CB 5B 0A  .&9.�d��.a#�8�[.
+F9C62617
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 FE E7 A1 E3 56 D2 3D 4D 2E 3E B5 F5 76 2F AE E5 09 C8 59 60 79 3B BB 2E 07 C3 6E 3F 0C E0 38 5B 43 EF AF 79 8D 7E 59 A7 00  ��..).���V�=M.>��v/��.�Y`y;�..�n?.�8[C�y�~Y�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 AE  ..�.��A.��
+0x91 0xAE
+ChangeKey sequence failed.
+Stop due to key change error.
+
+=========== 📋 PROVISION SUMMARY ===========
+  KEY CHANGE: ❌ FAIL
+  KEY VERIFY: ⏭️ SKIP
+  NDEF WRITE: ⏭️ SKIP
+  SDM CONFIG: ⏭️ SKIP
+  RESULT: ❌ FAILED (ChangeKey error)
+============================================

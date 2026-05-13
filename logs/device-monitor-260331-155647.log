@@ -1,0 +1,324 @@
+0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning (FIXED) ===
+📶 WiFi connecting: C
+.
+✅ WiFi OK: 192.168.137.55
+Tap NTAG424 to start...
+
+==========================================
+Card UID: 04 71 60 6A 42 18 90
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+Auto-detect auth key failed.
+Authenticate key 0 for NDEF update...
+Authenticate failed.
+Authenticate key 0 for ChangeFileSettings...
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ❌ FAIL
+  RESULT: ✅ SUCCESS
+============================================
+
+==========================================
+Card UID: 04 71 60 6A 42 18 90
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+Auto-detect auth key failed.
+Authenticate key 0 for NDEF update...
+Authenticate failed.
+Authenticate key 0 for ChangeFileSettings...
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ❌ FAIL
+  RESULT: ✅ SUCCESS
+============================================
+
+==========================================
+Card UID: 04 71 60 6A 42 18 90
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 39 BA 43 3B CA 27 C1 EB F6 CD E6 81 46 15 FF C4 5E 02 9B FA 63 02 88 1B 58 C2 D8 32 1F F4 3E 06 00  @.��.. 9�C;�'�����F.��^.��c.�.X��2.�>..
+Received: 00 00 FF 25 DB D5 41 00 63 2A 6B 75 55 1F 91 20 58 A0 18 71 40 93 07 8F 58 79 E4 A8 63 62 05 75 9F 9A 30 D1 07 4C 40 D5 91 00  ..�%��A.c*kuU.� X�.q@�.�Xy�cb.u��0�.L@Ց.
+Detected auth key0 cmd=0x71
+Đã xác thực sẵn Key 0 cho NDEF update. Bỏ qua re-auth.
+Writing NDEF bytes (Bypassing lib bug, to File 2): 117
+Đã xác thực sẵn Key 0 cho ChangeFileSettings. Bỏ qua re-auth.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 9D 67 0C AF AD F9 AD 00 00  ��....�g.����..
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 C9 38 82 65 52 EC 90 98 91 00  ..�#��A..@��...���F..Y..e..e..�8�eR쐘�.
+Response CMAC ok! (picc == pcd)
+cmd_counter: 1
+PCD->PICC:90 5F 00 00 29 02 5F C0 3F 58 3A 90 5D 3E 45 19 E5 B0 21 2A D9 95 F3 2B F3 03 3A 9D DA F5 77 2D 53 9A D2 82 00 3A CC C4 47 F2 C6 FB 19 8A 00  �_..)._�?X:�]>E.�!*ٕ�+�.:���w-S�҂.:��G���.�.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 4D A8 64 9F 7B 7B 12 8C 91 00  ..�.��A.M�d�{{.��.
+Response CMAC ok! (picc == pcd)
+Authenticate key 0 for verify GetFileSettings...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 03 FF EA 70 F1 00 4E B4 51 A2 09 20 F6 ED 87 9B A7 ED 9D 79 93 18 30 73 C8 2E 5A 71 CB 80 BE AB 00  @.��.. .��p�.N�Q�. �퇛��y�.0s�.Zqˀ��.
+Received: 00 00 FF 25 DB D5 41 00 08 FA 7E A1 52 A5 74 DF 19 E0 DB 9D A7 FB 7F 15 18 C0 8F 5E B5 56 44 61 50 82 8F 3C 84 A7 1A 7B 91 00  ..�%��A..�~�R�t�.�۝��..��^�VDaP��<��.{�.
+Authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 A2 BD B4 92 21 F5 1E 6D 00  ��....����!�.m.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 35 59 0A 85 C0 32 25 E9 91 00  ..�#��A..@��...���F..Y..e..e..5Y.��2%�.
+Response CMAC ok! (picc == pcd)
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ✅ PASS
+  RESULT: ✅ SUCCESS
+============================================
+
+==========================================
+Card UID: 04 71 60 6A 42 18 90
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+Auto-detect auth key failed.
+Authenticate key 0 for NDEF update...
+Authenticate failed.
+Authenticate key 0 for ChangeFileSettings...
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ❌ FAIL
+  RESULT: ✅ SUCCESS
+============================================
+
+==========================================
+Card UID: 04 71 60 6A 42 18 90
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 F8 02 3B 24 06 7E D7 DC 8F 9C A0 D7 E6 0A AC B5 9F 84 F5 C3 4E 4E 8E FF 79 BB A5 ED B4 82 D8 A5 00  @.��.. �.;$.~�܏����.������NN��y�����إ.
+Received: 00 00 FF 25 DB D5 41 00 2D 4C A8 1E DF A6 DA 99 B4 48 67 80 77 EB 53 81 ED 0A 5E 22 F5 98 FE 20 EF CF 80 E9 4F 6A 36 ED 91 00  ..�%��A.-L�.ߦڙ�Hg�w�S��.^"��� �π�Oj6�.
+Detected auth key0 cmd=0x71
+Đã xác thực sẵn Key 0 cho NDEF update. Bỏ qua re-auth.
+Writing NDEF bytes (Bypassing lib bug, to File 2): 117
+Đã xác thực sẵn Key 0 cho ChangeFileSettings. Bỏ qua re-auth.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 3E AF 79 04 8C 08 0F A5 00  ��....>�y.�..�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 D1 58 4C 17 7B 6F 14 C7 91 00  ..�#��A..@��...���F..Y..e..e..�XL.{o.Ǒ.
+Response CMAC ok! (picc == pcd)
+cmd_counter: 1
+PCD->PICC:90 5F 00 00 29 02 86 3F F7 4F 1B 55 73 B9 8F 77 64 4D EA 1D 1F A8 C6 48 3C CF 5A B4 82 97 EE 87 FA 5E C8 14 08 D6 AB EB 7E DB 90 F7 9B 0C 00  �_..).�?�O.Us��wdM�..��H<�Z�����^�..֫�~ې��..
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 4D E1 3E 94 82 7A 2C 4D 91 00  ..�.��A.M�>��z,M�.
+Response CMAC ok! (picc == pcd)
+Authenticate key 0 for verify GetFileSettings...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 13 0D 26 54 85 67 5D F2 03 BA 01 93 82 98 17 9F A6 79 1F 68 90 B2 A2 0F B4 FF C2 4B 29 F5 CD 66 00  @.��.. ..&T�g]�.�.���.��y.h���.���K)��f.
+Received: 00 00 FF 25 DB D5 41 00 4A 28 18 66 27 C0 A8 A8 C9 6B B6 05 C8 1E 65 C5 B3 DE 6B 57 DC B1 C6 39 55 E5 22 34 2A B6 2D DB 91 00  ..�%��A.J(.f'����k�.�.eų�kWܱ�9U�"4*�-ۑ.
+Authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 49 4E 29 87 DE 64 50 81 00  ��....IN)��dP�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 2D 75 E1 2E D9 D7 68 EA 91 00  ..�#��A..@��...���F..Y..e..e..-u�.��h�.
+Response CMAC ok! (picc == pcd)
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ✅ PASS
+  RESULT: ✅ SUCCESS
+============================================
+
+==========================================
+Card UID: 04 71 60 6A 42 18 90
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 6C 56 EA 40 51 60 A4 CE CB 21 BD 4F 7F 8D 02 FE 3F FD 08 16 30 EF CA 09 E1 0A A6 E4 CD F9 A8 BC 00  @.��.. lV�@Q`���!�O�.�?�..0��.�.������.
+Received: 00 00 FF 25 DB D5 41 00 51 A2 07 01 6A C4 1C 24 A3 B7 9E 26 2B D1 78 72 68 6F 57 9A 01 8E AB B5 1D 71 94 9C 3E 26 81 1A 91 00  ..�%��A.Q�..j�.$���&+�xrhoW�.���.q��>&�.�.
+Detected auth key0 cmd=0x71
+Đã xác thực sẵn Key 0 cho NDEF update. Bỏ qua re-auth.
+Writing NDEF bytes (Bypassing lib bug, to File 2): 117
+Đã xác thực sẵn Key 0 cho ChangeFileSettings. Bỏ qua re-auth.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 AB 29 30 01 D3 73 4C 1E 00  ��....�)0.�sL..
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 C1 EB AB 86 90 4B 11 6A 91 00  ..�#��A..@��...���F..Y..e..e..�뫆�K.j�.
+Response CMAC ok! (picc == pcd)
+cmd_counter: 1
+PCD->PICC:90 5F 00 00 29 02 B0 FD C1 72 A4 ED 73 18 C4 26 D3 B7 72 88 13 57 A1 1F FA FD 69 64 4C 3F FD 22 79 6A BF B3 4F D8 C9 37 98 7A 11 02 0F B4 00  �_..).���r��s.�&ӷr�.W�.��idL?�"yj��O��7�z...�.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 61 B9 85 AF 45 26 52 23 91 00  ..�.��A.a���E&R#�.
+Response CMAC ok! (picc == pcd)
+Authenticate key 0 for verify GetFileSettings...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 95 2E 48 CC 5C F1 52 5C 54 37 A8 0B 4C 1C 9E A6 F5 2D 9B 5D 3D 43 E7 BA 49 C2 43 DD 8F E8 D5 B5 00  @.��.. �.H�\�R\T7�.L.���-�]=C�I�Cݏ�յ.
+Received: 00 00 FF 25 DB D5 41 00 64 44 B6 22 35 68 A6 17 D4 BE 91 A3 1B 58 10 8D 0A 05 3B 48 A2 9E 80 DB AB 1A 45 5E D4 70 FC 81 91 00  ..�%��A.dD�"5h�.Ծ��.X.�..;H���۫.E^�p���.
+Authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 B1 21 D6 A3 ED F8 2E 4B 00  ��....�!֣��.K.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 92 74 2A C7 A0 5B 66 10 91 00  ..�#��A..@��...���F..Y..e..e..�t*Ǡ[f.�.
+Response CMAC ok! (picc == pcd)
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ✅ PASS
+  RESULT: ✅ SUCCESS
+============================================
+
+==========================================
+Card UID: 04 71 60 6A 42 18 90
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 40 E1 C0 4D FB C2 00 C9 6D A4 0E A1 D1 71 DD 1E 72 53 3B FE 8F 56 4C 0E A4 37 20 79 0B B8 6E 5C 00  @.��.. @��M��.�m�.��q�.rS;��VL.�7 y.�n\.
+Received: 00 00 FF 25 DB D5 41 00 E0 01 12 E2 3A 76 32 56 C8 D1 49 91 9F 18 01 80 7F 3D 56 24 BD 72 18 AE 63 EC 7E 08 A6 87 BE E0 91 00  ..�%��A.�..�:v2V��I��..�=V$�r.�c�~.�����.
+Detected auth key0 cmd=0x71
+Đã xác thực sẵn Key 0 cho NDEF update. Bỏ qua re-auth.
+Writing NDEF bytes (Bypassing lib bug, to File 2): 117
+Đã xác thực sẵn Key 0 cho ChangeFileSettings. Bỏ qua re-auth.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 A3 7F 80 91 7C 19 62 19 00  ��....���|.b..
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 EE F7 5B 81 3F A0 08 B8 91 00  ..�#��A..@��...���F..Y..e..e..��[�?�.��.
+Response CMAC ok! (picc == pcd)
+cmd_counter: 1
+PCD->PICC:90 5F 00 00 29 02 0D C3 C0 82 91 21 5A 63 D1 75 1D 17 9C F0 16 60 3D 98 0A 71 C6 56 CB 7B 9F AE 36 2E 61 AA 4C A5 94 FD 7E 0B EB 07 60 7A 00  �_..)..����!Zc�u..��.`=�.q�V�{��6.a�L���~.�.`z.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 A1 05 D8 13 53 44 8E BB 91 00  ..�.��A.�.�.SD���.
+Response CMAC ok! (picc == pcd)
+Authenticate key 0 for verify GetFileSettings...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 4A C1 B6 74 2B 4A 2D F2 E6 F3 9E 71 16 85 6B 83 44 BD FF 62 0F 59 48 B0 46 79 21 D0 E4 AB F7 87 00  @.��.. J��t+J-���q.�k�D��b.YH�Fy!����.
+Received: 00 00 FF 25 DB D5 41 00 0E BB 7C F3 24 7F 73 10 37 0B BC FD D8 42 73 35 24 30 F8 9B A5 F8 27 B2 79 95 8D C5 2C AE 5D 48 91 00  ..�%��A..�|�$s.7.���Bs5$0����'�y���,�]H�.
+Authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 54 EC 3F 7E 66 11 ED C9 00  ��....T�?~f.��.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 AF 14 1F 3A FA 8D 77 AA 91 00  ..�#��A..@��...���F..Y..e..e..�..:��w��.
+Response CMAC ok! (picc == pcd)
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ✅ PASS
+  RESULT: ✅ SUCCESS
+============================================
+
+==========================================
+Card UID: 04 71 60 6A 42 18 90
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+Auto-detect auth key failed.
+Authenticate key 0 for NDEF update...
+Authenticate failed.
+Authenticate key 0 for ChangeFileSettings...
+Authenticate failed.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ❌ FAIL
+  RESULT: ✅ SUCCESS
+============================================
+
+==========================================
+Card UID: 04 71 60 6A 42 18 90
+✅ API sync OK: loaded 4 keys.
+
+🔑 Target keys loaded from API
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 3B 32 E3 DE 51 F3 87 A9 3D 2F 6E 7B 7D 3C 29 77 51 4D 03 00 85 89 5B 96 A4 E4 00 26 89 E9 53 82 00  @.��.. ;2��Q�=/n{}<)wQM..��[���.&��S�.
+Received: 00 00 FF 25 DB D5 41 00 0D CA F2 E7 2D 0E C5 BC 79 FB 77 BF AF 19 BB C0 97 92 D7 0C 65 0E 35 8A CA AD 4A 19 38 05 8D 8B 91 00  ..�%��A..���-.ży�w��.�����.e.5�ʭJ.8.���.
+Detected auth key0 cmd=0x71
+Đã xác thực sẵn Key 0 cho NDEF update. Bỏ qua re-auth.
+Writing NDEF bytes (Bypassing lib bug, to File 2): 117
+Đã xác thực sẵn Key 0 cho ChangeFileSettings. Bỏ qua re-auth.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 F7 1C 4C 67 BE FF 4E 6A 00  ��....�.Lg��Nj.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 93 31 42 45 67 E0 92 81 91 00  ..�#��A..@��...���F..Y..e..e..�1BEg����.
+Response CMAC ok! (picc == pcd)
+cmd_counter: 1
+PCD->PICC:90 5F 00 00 29 02 E7 ED 1D B2 E3 94 15 3B E5 64 BA 84 32 94 CD 2E 61 70 1A 81 75 BB 8B 7E 90 F4 CA E0 F9 DC FD 87 48 F6 AE 71 31 30 28 51 00  �_..).��.��.;�d��2��.ap.�u��~��������H��q10(Q.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 A3 6F DA 4D 23 04 CA ED 91 00  ..�.��A.�o�M#.��.
+Response CMAC ok! (picc == pcd)
+Authenticate key 0 for verify GetFileSettings...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 8B 2E D7 8E 1B EA CF C0 50 82 9B F3 ED 4B AF 69 FB 05 C7 9A 63 5C FA 64 1A 07 ED AD 78 38 53 68 00  @.��.. �.׎.���P����K�i�.ǚc\�d..��x8Sh.
+Received: 00 00 FF 25 DB D5 41 00 0A F4 0B 65 69 70 E8 0E 09 0A 45 C2 07 CC 93 2A DA 27 A3 23 7F 3A D9 BA 87 00 E1 68 B9 20 9E B7 91 00  ..�%��A..�.eip�...E�.̓*�'�#:ٺ�.�h� ���.
+Authenticate OK.
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 83 1D C4 B8 B3 A2 F4 DE 00  ��....�.ĸ����.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 46 00 00 59 00 00 65 00 00 65 00 00 54 5C 09 AD 02 B3 B2 B3 91 00  ..�#��A..@��...���F..Y..e..e..T\.�.����.
+Response CMAC ok! (picc == pcd)
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI: ✅ PASS
+  API FETCH: ✅ PASS
+  KEY CHANGE: ⏭️ SKIP
+  NDEF WRITE: ❌ FAIL
+  SDM CONFIG: ✅ PASS
+  RESULT: ✅ SUCCESS
+============================================

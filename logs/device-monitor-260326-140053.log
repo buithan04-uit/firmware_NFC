@@ -1,0 +1,252 @@
+0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+PN532
+Firmware: 1.6
+Tap NTAG424 to start...
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 46 6F C5 86 60 67 36 E0 D6 17 9B 94 13 72 82 A3 6D 8A 4D 62 1C 4C 13 C9 C1 E9 1A 8B CA 5C A2 87 00  @.��.. Foņ`g6��.��.r��m�Mb.L.���.��\��.
+Received: 00 00 FF 25 DB D5 41 00 F4 D4 92 3D 68 26 13 66 A8 A0 87 24 41 B4 58 58 19 58 CA 7D 3B 66 08 63 C9 D5 01 D1 0C 30 22 88 91 00  ..�%��A.�Ԓ=h&.f���$A�XX.X�};f.c��.�.0"��.
+Detected auth key0 cmd=0x71
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 31 22 71 E5 D6 B7 70 87 B2 16 86 8D D7 DC FB 35 11 E3 DC 2A 35 06 F7 F5 97 C1 92 AE 62 F4 13 1B 00  @.��.. 1"q�ַp��.�����5.��*5.������b�...
+Received: 00 00 FF 25 DB D5 41 00 74 9D 68 3C 4A B6 4C 9E 56 50 72 B8 5A DA 03 03 04 8A E6 9C 7E 76 7A 0C D6 23 A7 11 A9 E9 A0 12 91 00  ..�%��A.t�h<J�L�VPr�Z�...��~vz.�#�.��.�.
+Detected auth key0 cmd=0x71
+Authenticate key0 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 75 14 C9 45 F8 87 72 44 E1 8F B1 C6 78 9C 77 D5 E8 90 44 EE 5C E9 DF 72 67 E1 D2 D0 1F FD 7E 77 00  @.��.. u.�E��rDᏱ�x�w��D�\��rg���.�~w.
+Received: 00 00 FF 25 DB D5 41 00 ED C5 D3 B3 0E AD B1 DD 7A 06 DF 4A 5B E8 68 C6 89 96 1D 8F D2 55 48 AD C1 18 1E 6B 59 B5 62 C0 91 00  ..�%��A.��ӳ.���z.�J[�hƉ�.��UH��..kY�b��.
+Authenticate OK with cmd 0x71
+Writing NDEF bytes: 83
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 51 D1 01 4D 55 00 68 74 74 70 73 3A 2F 2F 65 78 61 6D 70 6C 65 2E 63 6F 6D 2F 73 63 61 6E 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72  .ք.6.Q�.MU.https://example.com/scan?uid=00000000000000&ctr
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 1D 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք6.=000000&cmac=0000000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D0 0E 39 02 6E 63 15 6B 90 6C 6E 90 D6 F4 22 E9 22 BC D5 5F 84 E0 89 A6 43 4D 50 3E D5 67 CB 87 00  @.��.. �.9.nc.k�ln���"�"��_����CMP>�gˇ.
+Received: 00 00 FF 25 DB D5 41 00 30 51 6D DB 18 35 0D 6B E6 74 8C 49 BA 67 A3 F2 25 3E B3 A2 B8 EA D0 7A 63 95 7B F0 95 BC F9 30 91 00  ..�%��A.0Qm�.5.k�t�I�g��%>�����zc�{��0�.
+Authenticate OK with cmd 0x71
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 20 97 ED 73 C4 4F 23 B6 00  ��.... ��s�O#�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 6A D5 CD 40 6D 67 08 F5 91 00  ..�#��A..@��...���$..7..C..C..j��@mg.��.
+Response CMAC ok! (picc == pcd)
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 A9 57 0D A7 35 E3 28 E4 00  ��....�W.�5�(�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 8C 21 8A 35 6C 16 E2 C4 91 00  ..�#��A..@��...���$..7..C..C..�!�5l.�đ.
+Response CMAC ok! (picc == pcd)
+Before ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 8C 21 8A 35 6C 16 E2 C4 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Trying ChangeFileSettings variant: baseline no-SDM (diagnostic) + FULL
+FileSettings SDM: 40 E0 EE
+cmd_counter: 2
+PCD->PICC:90 5F 00 00 19 02 16 20 A8 81 03 64 52 02 A6 CD 3B 49 B8 79 8D 3C D1 52 39 B7 55 A5 32 2F 00  �_..... ��.dR.��;I�y�<�R9�U�2/.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 7E  ..�.��A.�~
+ChangeFileSettings response len: 2
+Authenticate key0 for verify GetFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 14 9A 40 B1 38 55 F5 45 F4 42 F7 A2 BD FE 86 F6 5E 2A B7 7A 09 79 A5 08 9B 71 B5 94 41 72 69 2C 00  @.��.. .�@�8U�E�B������^*�z.y�.�q��Ari,.
+Received: 00 00 FF 25 DB D5 41 00 33 A7 76 28 F4 6C A3 41 0B 39 F7 8D B9 E1 71 67 95 6C FB BF BB 5B 0A BD CE 6C 57 61 1E FC 88 54 91 00  ..�%��A.3�v(�l�A.9����qg�l���[.��lWa.��T�.
+Authenticate OK with cmd 0x71
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 CB 8F 1A CB 80 D1 CE B3 00  ��....ˏ.ˀ�γ.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 11 89 18 5C 1D FA 7B 7E 91 00  ..�#��A..@��...���$..7..C..C...�.\.�{~�.
+Response CMAC ok! (picc == pcd)
+Verify GetFileSettings len: 32
+Verify GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 11 89 18 5C 1D FA 7B 7E 91 00
+Parsed verify fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 D5 90 13 A4 31 2B 99 72 00  ��....Ր.�1+�r.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 44 85 6D CA 75 BF A9 99 91 00  ..�#��A..@��...���$..7..C..C..D�m�u����.
+Response CMAC ok! (picc == pcd)
+After ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 44 85 6D CA 75 BF A9 99 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Enable SDM OK.
+Provision flow done. Remove and tap again for a new run.
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+Authenticate failed.
+Authenticate failed.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 F8 87 BA 35 F3 88 54 24 E0 A7 63 44 9C 64 9D C0 C1 BE 56 2E 3D 00 61 D7 4B FB 8E 58 82 DA B7 BA 00  @.��.. ���5�T$�cD�d����V.=.a�K��X�ڷ�.
+Received: 00 00 FF 25 DB D5 41 00 58 AE FB 10 23 30 37 C9 57 CC 01 DE 33 B9 83 21 D1 EE D8 CF A9 0D B2 B3 C3 85 83 4E 27 D6 1C 3A 91 00  ..�%��A.X��.#07�W�.�3��!���ϩ.��Å�N'�.:�.
+Detected auth key0 cmd=0x71
+Authenticate key0 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 11 B9 E9 08 19 96 BF 14 96 EF 11 9A B7 E5 C7 1A DB 2E D6 57 62 2C C2 AE B8 48 70 AC A2 A0 98 8F 00  @.��.. .��..��.��.����.�.�Wb,®�Hp�����.
+Received: 00 00 FF 25 DB D5 41 00 B2 C3 AA 6D 15 E1 54 A2 85 04 02 C1 2A 28 1B 69 20 C6 88 75 2E 18 FD 6E 36 92 98 AF 70 F8 1E C3 91 00  ..�%��A.�êm.�T��..�*(.i ƈu..�n6���p�.Ñ.
+Authenticate OK with cmd 0x71
+Writing NDEF bytes: 83
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 51 D1 01 4D 55 00 68 74 74 70 73 3A 2F 2F 65 78 61 6D 70 6C 65 2E 63 6F 6D 2F 73 63 61 6E 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72  .ք.6.Q�.MU.https://example.com/scan?uid=00000000000000&ctr
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 1D 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք6.=000000&cmac=0000000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 62 8F 18 06 DB 02 23 5E 85 DC 46 72 D4 D6 AD 00 FE 0E 1E 30 57 89 59 22 4F E6 9E 81 C5 26 32 1B 00  @.��.. b�..�.#^��Fr�֭.�..0W�Y"O极�&2..
+Received: 00 00 FF 25 DB D5 41 00 62 A1 F6 36 B1 26 21 72 00 00 CE 15 1A DB 3A CE 6E 27 D9 D5 E2 C4 EE FD CB 65 DB 24 42 B5 8D 34 91 00  ..�%��A.b��6�&!r..�..�:�n'�������e�$B��4�.
+Authenticate OK with cmd 0x71
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 2F 68 46 C5 B2 BA D1 B6 00  ��..../hFŲ�Ѷ.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 28 08 40 26 C5 A8 23 B9 91 00  ..�#��A..@��...���$..7..C..C..(.@&Ũ#��.
+Response CMAC ok! (picc == pcd)
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 58 B5 3E A3 7E 9F B0 EE 00  ��....X�>�~���.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 92 42 1D 25 C2 98 FE 64 91 00  ..�#��A..@��...���$..7..C..C..�B.%�d�.
+Response CMAC ok! (picc == pcd)
+Before ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 92 42 1D 25 C2 98 FE 64 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Trying ChangeFileSettings variant: baseline no-SDM (diagnostic) + FULL
+FileSettings SDM: 40 E0 EE
+cmd_counter: 2
+PCD->PICC:90 5F 00 00 19 02 AD 69 55 EF 32 CC 9B 9F 6C 6B FA D4 02 50 05 3F EF D2 16 47 02 B7 6D BB 00  �_....�iU�2̛�lk��.P.?��.G.�m�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 7E  ..�.��A.�~
+ChangeFileSettings response len: 2
+Authenticate key0 for verify GetFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 03 4C 99 CC E0 CA 94 DC FC 9F 34 4B CD BE 3F 4B B7 F9 84 18 95 D3 C2 78 01 96 5E 09 AE 86 BD 65 00  @.��.. .L���ʔ���4K;?K���.���x.�^.���e.
+Received: 00 00 FF 25 DB D5 41 00 2B 50 AC CB F0 D0 4D DB C9 4D 3C 22 4A A2 1E 3B 66 5A 1C 7B DB 18 0D F9 3C AF AF 39 C2 CC 73 92 91 00  ..�%��A.+P����M��M<"J�.;fZ.{�..�<��9��s��.
+Authenticate OK with cmd 0x71
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 C4 48 7F 15 2D 73 57 CA 00  ��....�H.-sW�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 69 97 13 01 9D 6A 47 00 91 00  ..�#��A..@��...���$..7..C..C..i�..�jG.�.
+Response CMAC ok! (picc == pcd)
+Verify GetFileSettings len: 32
+Verify GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 69 97 13 01 9D 6A 47 00 91 00
+Parsed verify fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 B5 58 6C BC E3 2A 40 4B 00  ��....�Xl��*@K.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 44 FB CB 61 5F 1E 8A 59 91 00  ..�#��A..@��...���$..7..C..C..D��a_.�Y�.
+Response CMAC ok! (picc == pcd)
+After ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 44 FB CB 61 5F 1E 8A 59 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Enable SDM OK.
+Provision flow done. Remove and tap again for a new run.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 A1 5D 0E 61 61 FB EE 4B E7 7E 76 77 88 B6 1F 01 D9 22 A0 1D D0 68 F1 B3 02 CA 0E 4A A3 E1 A4 F3 00  @.��.. �].aa��K�~vw��..�"�.�h�.�.J���.
+Received: 00 00 FF 25 DB D5 41 00 28 47 FA 5F E9 9F F7 4A F7 BF 7B 2D 04 90 88 5B B1 DA 26 5E 87 CD C5 37 72 1B 90 A8 20 C8 19 F8 91 00  ..�%��A.(G�_��J��{-.��[��&^���7r.�� �.��.
+Detected auth key3 cmd=0x71
+Authenticate key0 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 FB 9B F5 3E F8 EA 24 7F A3 B3 57 C2 0B 3B F9 2A 57 9E 1D 6D 00 47 00 75 39 5B 36 D1 70 99 88 94 00  @.��.. ���>��$��W�.;�*W�.m.G.u9[6�p���.
+Received: 00 00 FF 25 DB D5 41 00 21 C3 C1 10 0F 5E 5D 4D 60 E1 FD F4 8C 74 39 D5 7E 16 A9 CD FC A7 72 80 9C 57 E1 F2 D2 7A 6B 99 91 00  ..�%��A.!��..^]M`���t9�~.����r��W���zk��.
+Authenticate OK with cmd 0x71
+Writing NDEF bytes: 83
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 51 D1 01 4D 55 00 68 74 74 70 73 3A 2F 2F 65 78 61 6D 70 6C 65 2E 63 6F 6D 2F 73 63 61 6E 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72  .ք.6.Q�.MU.https://example.com/scan?uid=00000000000000&ctr
+PCD<-PICC: 00 00 FF 03 FD D5 41 0B  ..�.��A.
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 1D 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք6.=000000&cmac=0000000000000000
+PCD<-PICC: 00 00 FF 03 FD D5 41 0B  ..�.��A.
+Write dynamic URL failed.
+Card UID: 04 3B 9B 6A 42 18 90
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Authenticate key0 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 94 F9 FB 54 9D 7E F6 D8 45 13 6A 41 C3 0B 4D 60 5D 20 EA 11 2A 44 CC 76 77 4D 03 5E DC 35 55 EF 00  @.��.. ���T�~��E.jA�.M`] �.*D�vwM.^�5U�.
+Received: 00 00 FF 25 DB D5 41 00 D3 13 3E 22 F6 5A 33 71 4C E4 16 05 00 5D 6A 59 92 19 31 6E 6A CC 6C 22 0A 08 9E D4 AB 7B FD 3D 91 00  ..�%��A.�.>"�Z3qL�...]jY�.1nj�l"..�ԫ{�=�.
+Authenticate OK with cmd 0x71
+Writing NDEF bytes: 83
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 51 D1 01 4D 55 00 68 74 74 70 73 3A 2F 2F 65 78 61 6D 70 6C 65 2E 63 6F 6D 2F 73 63 61 6E 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72  .ք.6.Q�.MU.https://example.com/scan?uid=00000000000000&ctr
+PCD<-PICC: 00 00 FF 03 FD D5 41 0B  ..�.��A.
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 1D 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք6.=000000&cmac=0000000000000000
+PCD<-PICC: 00 00 FF 03 FD D5 41 0B  ..�.��A.
+Write dynamic URL failed.
+Card UID: 04 3B 9B 6A 42 18 90
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 0A E3 04 58 DC 23 FB E7 1D 51 DD F4 5C BB E6 61 70 77 C4 6E C0 3C A3 48 A4 9E E0 85 8A 30 81 64 00  @.��.. .�.X�#��.Q��\��apw�n�<�H�����0�d.
+Received: 00 00 FF 25 DB D5 41 00 2E 94 1F A0 81 03 35 D1 B9 EF 68 5F 0E 39 F8 7B 87 2E A1 4B 68 C2 D5 25 AB BF 47 91 79 29 D0 AF 91 00  ..�%��A..�.��.5ѹ�h_.9�{�.�Kh��%��G�y)Я�.
+Detected auth key0 cmd=0x71
+Authenticate key0 for NDEF update
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 B6 5B FF 4B 11 77 0E BC 82 AF 05 54 7D 4C 00 1E B7 6D B1 92 1E 35 A7 84 49 F0 B9 49 9B 81 75 3A 00  @.��.. �[�K.w.���.T}L..�m��.5��I�I��u:.
+Received: 00 00 FF 25 DB D5 41 00 C8 93 D6 BC 6F B4 22 4E F0 64 5D 68 35 E5 33 22 F1 3B 88 F1 F0 CA A8 91 8C 65 09 71 FC 9F 59 E8 91 00  ..�%��A.ȓּo�"N�d]h5�3"�;���ʨ��e.q��Y�.
+Authenticate OK with cmd 0x71
+Writing NDEF bytes: 83
+0: 0
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 36 00 51 D1 01 4D 55 00 68 74 74 70 73 3A 2F 2F 65 78 61 6D 70 6C 65 2E 63 6F 6D 2F 73 63 61 6E 3F 75 69 64 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 26 63 74 72  .ք.6.Q�.MU.https://example.com/scan?uid=00000000000000&ctr
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 69 82  ..�.��A.i�
+54: 54
+cmd_counter: 1
+PCD->PICC:00 D6 84 36 1D 3D 30 30 30 30 30 30 26 63 6D 61 63 3D 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30  .ք6.=000000&cmac=0000000000000000
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+Write dynamic URL OK.
+Authenticate key0 for ChangeFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D6 5B 83 74 A8 40 41 BC 11 ED 2D B8 42 C7 FB 44 15 1F 8F 69 89 80 3C 14 50 DE 2A 93 C7 A3 6D F6 00  @.��.. �[�t�@A�.�-�B��D..�i��<.P�*�ǣm�.
+Received: 00 00 FF 25 DB D5 41 00 21 8E 49 49 5F 3F 86 B1 45 23 2C FA 14 D7 DD 24 05 36 94 7B 88 3C FA 05 D1 0B D7 BD 13 F0 17 85 91 00  ..�%��A.!�II_?��E#,�.��$.6�{�<�.�.׽.�.��.
+Authenticate OK with cmd 0x71
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 88 3F 35 E3 62 E1 0E E2 00  ��....�?5�b�.�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 CE C1 60 FA 11 EF 46 50 91 00  ..�#��A..@��...���$..7..C..C..��`�.�FP�.
+Response CMAC ok! (picc == pcd)
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 DA D8 3F 68 65 FB 27 8D 00  ��....��?he�'�.
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 76 6F 05 10 AA F9 E9 5A 91 00  ..�#��A..@��...���$..7..C..C..vo..���Z�.
+Response CMAC ok! (picc == pcd)
+Before ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 76 6F 05 10 AA F9 E9 5A 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Trying ChangeFileSettings variant: baseline no-SDM (diagnostic) + FULL
+FileSettings SDM: 40 E0 EE
+cmd_counter: 2
+PCD->PICC:90 5F 00 00 19 02 22 2E 94 81 1F 45 7D E3 36 D3 E0 F2 87 A7 90 96 46 02 AF 82 74 93 28 E6 00  �_....".��.E}�6��򇧐�F.��t�(�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 7E  ..�.��A.�~
+ChangeFileSettings response len: 2
+Authenticate key0 for verify GetFileSettings
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 16 E5 06 A8 E1 6E 9D 0E 88 89 06 22 19 CE CF 67 E4 CA 05 70 B6 3F 9C F0 50 11 88 14 D3 32 0D EC 00  @.��.. .�.��n�.��.".��g��.p�?��P.�.�2.�.
+Received: 00 00 FF 25 DB D5 41 00 C5 DD C1 A4 EA 3C 7B 3D 85 0A BA 70 30 B8 5C A4 E3 81 8F 8F CB A9 94 C3 FA CA BC 9C 04 AD C9 A4 91 00  ..�%��A.�����<{=�.�p0�\�く�˩���ʼ�.�ɤ�.
+Authenticate OK with cmd 0x71
+cmd_counter: 0
+PCD->PICC:90 F5 00 00 09 02 B3 03 72 38 69 5D 7F 03 00  ��....�.r8i]..
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 6C 9C 7C 8C 89 1E 4C 46 91 00  ..�#��A..@��...���$..7..C..C..l�|��.LF�.
+Response CMAC ok! (picc == pcd)
+Verify GetFileSettings len: 32
+Verify GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 6C 9C 7C 8C 89 1E 4C 46 91 00
+Parsed verify fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+cmd_counter: 1
+PCD->PICC:90 F5 00 00 09 02 4C 51 23 83 A9 25 12 00 00  ��....LQ#��%...
+PCD<-PICC: 00 00 FF 23 DD D5 41 00 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 9C CF FD 48 18 90 A2 8C 91 00  ..�#��A..@��...���$..7..C..C..���H.����.
+Response CMAC ok! (picc == pcd)
+After ChangeFileSettings len=32
+GetFileSettings: 00 40 E0 EE 00 01 00 C1 F1 E1 24 00 00 37 00 00 43 00 00 43 00 00 9C CF FD 48 18 90 A2 8C 91 00
+Parsed fileType=0x0 fileOption=0x40 ar1=0xE0 ar2=0xEE SDM=ON
+Enable SDM OK.
+Provision flow done. Remove and tap again for a new run.

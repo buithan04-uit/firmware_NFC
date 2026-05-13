@@ -1,0 +1,428 @@
+0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 NTAG424 DIAGNOSTIC & RESET TOOL ===
+Tap NTAG424 to start...
+
+==================================================
+Phát hiện thẻ UID: 04 3B 9B 6A 42 18 90
+
+==========================================
+🔍 KHỞI ĐỘNG ULTIMATE DIAGNOSTIC SCANNER 🔍
+==========================================
+
+Đang dò tìm Key 0...
+   ❌ Key 0: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 1...
+   ❌ Key 1: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 2...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 B4 D6 87 F4 D3 39 91 99 B2 41 D4 C4 9D 32 05 26 63 4F 23 1D DD C7 05 B3 9A B1 83 A0 80 D1 86 A9 00  @.��.. �և��9���A�ĝ2.&cO#.��.������ц�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+   ❌ Key 2: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 3...
+   ❌ Key 3: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+------------------------------------------
+CẢNH BÁO: Thẻ có khóa không xác định, có thể không reset được toàn bộ.
+------------------------------------------
+
+Xác thực Key 0 để có quyền đổi khóa (ChangeKey)...
+❌ Xác thực thất bại.
+Không thể xác thực Key 0. Lệnh ChangeKey bị từ chối.
+
+=========== 📋 BÁO CÁO KẾT QUẢ ===========
+  QUÉT TRẠNG THÁI : ❌ FAIL
+  RESET KHÓA VỀ 0 : ❌ FAIL
+============================================
+Lấy thẻ ra và thử lại thẻ khác nếu cần.
+
+==================================================
+Phát hiện thẻ UID: 04 3B 9B 6A 42 18 90
+
+==========================================
+🔍 KHỞI ĐỘNG ULTIMATE DIAGNOSTIC SCANNER 🔍
+==========================================
+
+Đang dò tìm Key 0...
+   ❌ Key 0: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 1...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E7 7D 28 52 C1 88 D3 CF CD 11 2F 3E 3C 84 6D FF 8A EE 3B 7E 82 46 83 F4 B5 AB F7 BD E7 61 8C C5 00  @.��.. �}(R�����./><�m���;~�F�������a��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 09 6D AB 3C 22 B2 BC D7 A3 EB F3 22 C4 08 4F 90 38 BC AC 3A 3F 5E F3 44 05 C0 F0 F5 85 F5 F4 FE 00  @.��.. .m�<"��ף��"�.O�8��:?^�D.�������.
+Received: 00 00 FF 25 DB D5 41 00 C0 B4 A3 95 9F FF FF 57 18 78 D0 6E 8D 57 CB 82 AA 06 FB 2C 1C 2A F4 EF 13 BB C2 6B 86 20 77 ED 91 00  ..�%��A.�������W.x�n�W˂�.�,.*��.��k� w�.
+   ✅ Key 1: MÔI TRƯỜNG MẪU (Example Keys)
+
+Đang dò tìm Key 2...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E9 5F 09 58 97 44 48 AF 43 09 0B CD 15 FB 44 4B 78 C6 25 85 4E 1E 91 81 41 1A 0B 04 50 DB 14 9B 00  @.��.. �_.X�DH�C..�.�DKx�%�N.��A...P�.�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 3E 3F 21 B8 FF 84 06 EE B1 1E 8B FB 55 BA 53 AB D7 67 8A E1 B7 D5 0F C5 6B 5C D3 AB D8 45 50 B9 00  @.��.. >?!���.�.��U�S��g���.�k\ӫ�EP�.
+Received: 00 00 FF 25 DB D5 41 00 D6 3D D4 2D 69 1E B7 B9 DC 83 AE CD 18 51 29 02 C6 CD 32 F1 4B 45 84 6C 9A C1 BC 04 EF 2F 7F AD 91 00  ..�%��A.�=�-i.��܃��.Q).��2�KE�l���.�/��.
+   ✅ Key 2: MÔI TRƯỜNG MẪU (Example Keys)
+
+Đang dò tìm Key 3...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 F8 FC E0 E1 A7 D1 19 C3 41 FA 49 08 AE 9D 04 5E 86 F6 A7 1F 8F B2 22 E8 56 6D 3B 8F 2C 56 44 89 00  @.��.. �����.�A�I.��.^���.��"�Vm;�,VD�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D7 9B 53 66 6A DA 94 11 FE 27 01 B2 86 39 CB 4D 90 8E FA 5B 00 C1 EB 85 A8 94 C6 E7 3C 5F D5 9F 00  @.��.. כSfjڔ.�'.��9�M���[.�녨���<_՟.
+Received: 00 00 FF 25 DB D5 41 00 BA F8 E5 2B D1 19 D9 E5 9D 53 CC 92 37 87 BE E7 06 FB FC 2A 33 B5 F3 47 12 0B 12 00 95 CF ED 12 91 00  ..�%��A.���+�.��S̒7���.��*3��G....���.�.
+   ✅ Key 3: MÔI TRƯỜNG MẪU (Example Keys)
+
+------------------------------------------
+CẢNH BÁO: Thẻ có khóa không xác định, có thể không reset được toàn bộ.
+------------------------------------------
+
+Xác thực Key 0 để có quyền đổi khóa (ChangeKey)...
+❌ Xác thực thất bại.
+Không thể xác thực Key 0. Lệnh ChangeKey bị từ chối.
+
+=========== 📋 BÁO CÁO KẾT QUẢ ===========
+  QUÉT TRẠNG THÁI : ❌ FAIL
+  RESET KHÓA VỀ 0 : ❌ FAIL
+============================================
+Lấy thẻ ra và thử lại thẻ khác nếu cần.
+
+==================================================
+Phát hiện thẻ UID: 04 3B 9B 6A 42 18 90
+
+==========================================
+🔍 KHỞI ĐỘNG ULTIMATE DIAGNOSTIC SCANNER 🔍
+==========================================
+
+Đang dò tìm Key 0...
+   ❌ Key 0: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 1...
+   ❌ Key 1: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 2...
+   ❌ Key 2: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 3...
+   ❌ Key 3: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+------------------------------------------
+CẢNH BÁO: Thẻ có khóa không xác định, có thể không reset được toàn bộ.
+------------------------------------------
+
+Xác thực Key 0 để có quyền đổi khóa (ChangeKey)...
+❌ Xác thực thất bại.
+Không thể xác thực Key 0. Lệnh ChangeKey bị từ chối.
+
+=========== 📋 BÁO CÁO KẾT QUẢ ===========
+  QUÉT TRẠNG THÁI : ❌ FAIL
+  RESET KHÓA VỀ 0 : ❌ FAIL
+============================================
+Lấy thẻ ra và thử lại thẻ khác nếu cần.
+
+==================================================
+Phát hiện thẻ UID: 04 3B 9B 6A 42 18 90
+
+==========================================
+🔍 KHỞI ĐỘNG ULTIMATE DIAGNOSTIC SCANNER 🔍
+==========================================
+
+Đang dò tìm Key 0...
+   ❌ Key 0: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 1...
+   ❌ Key 1: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 2...
+   ❌ Key 2: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 3...
+   ❌ Key 3: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+------------------------------------------
+CẢNH BÁO: Thẻ có khóa không xác định, có thể không reset được toàn bộ.
+------------------------------------------
+
+Xác thực Key 0 để có quyền đổi khóa (ChangeKey)...
+❌ Xác thực thất bại.
+Không thể xác thực Key 0. Lệnh ChangeKey bị từ chối.
+
+=========== 📋 BÁO CÁO KẾT QUẢ ===========
+  QUÉT TRẠNG THÁI : ❌ FAIL
+  RESET KHÓA VỀ 0 : ❌ FAIL
+============================================
+Lấy thẻ ra và thử lại thẻ khác nếu cần.
+
+==================================================
+Phát hiện thẻ UID: 04 3B 9B 6A 42 18 90
+
+==========================================
+🔍 KHỞI ĐỘNG ULTIMATE DIAGNOSTIC SCANNER 🔍
+==========================================
+
+Đang dò tìm Key 0...
+   ❌ Key 0: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 1...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 1F 04 43 C0 3E 69 3B 9C 42 6B D8 74 8C 39 BF 10 F9 75 6E 1B E6 07 5A 1B 09 E6 54 25 2A 10 0C 59 00  @.��.. ..C�>i;�Bk�t�9�.�un.�.Z..�T%*..Y.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 FF A9 67 5D 15 CC A8 FD A6 F4 7B 14 78 8B FC 91 4D C3 26 0D 55 47 5B 83 A9 76 F5 70 C4 D7 F3 BF 00  @.��.. ��g].̨���{.x���M�&.UG[��v�p���.
+Received: 00 00 FF 25 DB D5 41 00 29 16 33 6B 30 56 04 9D 9A 5B B3 84 53 58 0A 09 5C EC 97 8F 7B 1F 3A B5 D9 DE 14 B3 3D 09 BA CE 91 00  ..�%��A.).3k0V.��[��SX..\엏{.:���.�=.�Α.
+   ✅ Key 1: MÔI TRƯỜNG MẪU (Example Keys)
+
+Đang dò tìm Key 2...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 BD 9E CE A7 3E E4 66 1C 7D 7D B9 36 23 E7 4B 0A BD C5 63 94 68 A3 47 86 73 07 FD 6A CA 65 33 9F 00  @.��.. ��Χ>�f.}}�6#�K.��c�h�G�s.�j�e3�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 E0 B1 BF 98 73 09 78 5D 69 DF AA 73 9B 64 33 8F B8 A0 F9 89 3B 4F 12 31 8B FC DD 9C E7 E7 DD 4D 00  @.��.. ౿�s.x]iߪs�d3�����;O.1��ݜ���M.
+Received: 00 00 FF 25 DB D5 41 00 FD 0D 9B 69 70 36 25 C6 DF 3A 03 D0 E9 5B AF 0A 1B 5B E6 4E 4C FF CE B6 9A 7B BC 72 BE C2 54 4C 91 00  ..�%��A.�.�ip6%��:.��[�..[�NL�ζ�{�r��TL�.
+   ✅ Key 2: MÔI TRƯỜNG MẪU (Example Keys)
+
+Đang dò tìm Key 3...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 F1 3D AE BC C2 51 BD 27 ED F8 B6 FB 3B 50 52 20 0D F7 F6 A5 74 93 E7 C7 AE 2C 98 A9 BD BF 99 22 00  @.��.. �=���Q�'����;PR .���t��Ǯ,�����".
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 C9 4B 57 B6 E2 A9 C8 95 AE 7C 82 C6 38 EC EC E3 A0 2C 70 20 CB 9E 1A 23 CE AE 29 24 79 86 84 71 00  @.��.. �KW��ȕ�|��8���,p ˞.#ή)$y��q.
+Received: 00 00 FF 25 DB D5 41 00 32 A0 F5 53 53 07 AF BC 4B 87 01 B3 B7 F5 57 A3 54 50 D2 07 AA 8E 8D 1B D2 4A 6B CC C2 A5 0E 08 91 00  ..�%��A.2��SS.��K�.���W�TP�.���.�Jk�¥..�.
+   ✅ Key 3: MÔI TRƯỜNG MẪU (Example Keys)
+
+------------------------------------------
+CẢNH BÁO: Thẻ có khóa không xác định, có thể không reset được toàn bộ.
+------------------------------------------
+
+Xác thực Key 0 để có quyền đổi khóa (ChangeKey)...
+❌ Xác thực thất bại.
+Không thể xác thực Key 0. Lệnh ChangeKey bị từ chối.
+
+=========== 📋 BÁO CÁO KẾT QUẢ ===========
+  QUÉT TRẠNG THÁI : ❌ FAIL
+  RESET KHÓA VỀ 0 : ❌ FAIL
+============================================
+Lấy thẻ ra và thử lại thẻ khác nếu cần.
+
+==================================================
+Phát hiện thẻ UID: 04 3B 9B 6A 42 18 90
+
+==========================================
+🔍 KHỞI ĐỘNG ULTIMATE DIAGNOSTIC SCANNER 🔍
+==========================================
+
+Đang dò tìm Key 0...
+   ❌ Key 0: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 1...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 17 BB B4 52 B1 3E DF A0 BC F2 B0 AA B5 8A 0C C2 C8 5A 4B E0 DA BD D2 5C 4B 81 3D 94 CF D6 4C 7C 00  @.��.. .��R�>ߠ�򰪵�.��ZK�ڽ�\K�=���L|.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 EE 77 47 43 AE 86 18 6A 9C 95 F9 46 AB 1B E1 E4 F9 65 49 18 96 E3 E8 C4 15 88 C3 DC 24 9E 43 63 00  @.��.. �wGC��.j���F�.���eI.����.���$�Cc.
+Received: 00 00 FF 25 DB D5 41 00 36 49 0D AE 14 6F 90 86 A9 62 29 C9 D5 3B 1F 7F E9 96 DA DA F4 BA 8D 06 72 EE C0 61 8F 56 AB 37 91 00  ..�%��A.6I.�.o���b)��;.������.r��a�V�7�.
+   ✅ Key 1: MÔI TRƯỜNG MẪU (Example Keys)
+
+Đang dò tìm Key 2...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 77 A6 2C A7 C1 D1 D9 23 AF A7 A4 FF 48 C1 EC F1 48 4C AD 09 E2 B1 AE 40 93 98 2A 53 4B 6E 80 E9 00  @.��.. w�,����#����H���HL�.Ɱ@��*SKn��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 61 73 02 B2 1F 62 59 C3 A2 A4 57 06 71 62 55 BE F3 86 5E DD 14 F3 13 ED 6B 6E 61 E5 06 B9 DD 91 00  @.��.. as.�.bYâ�W.qbU��^�.�.�kna�.�ݑ.
+Received: 00 00 FF 25 DB D5 41 00 0A AE B6 3B 4A EF 72 E2 9B 99 53 FB C0 50 C8 82 B6 85 32 82 F5 17 21 A7 48 1D CB CE 78 2A C3 0A 91 00  ..�%��A..��;J�r⛙S��PȂ��2��.!�H.��x*�.�.
+   ✅ Key 2: MÔI TRƯỜNG MẪU (Example Keys)
+
+Đang dò tìm Key 3...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 17 27 5E 25 96 2F 4B A8 44 56 B2 26 05 09 17 72 55 BA 17 F2 3F 43 4E 22 17 D3 DC 34 FA 45 AC D5 00  @.��.. .'^%�/K�DV�&...rU�.�?CN".��4�E��.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 40 68 79 CD EA B4 F1 11 A6 69 E4 75 E8 64 2B B6 6D 9B 34 96 16 CA DD D9 E4 FC 96 AB 99 67 1A 8B 00  @.��.. @hy���.�i�u�d+�m�4�.��������g.�.
+Received: 00 00 FF 25 DB D5 41 00 0F BF 3E 42 E7 0B 13 B9 4F 73 2D 68 69 50 E4 AF F9 52 43 37 8A CE 12 F2 A5 90 40 49 43 39 95 A9 91 00  ..�%��A..�>B�..�Os-hiP��RC7��.�@IC9���.
+   ✅ Key 3: MÔI TRƯỜNG MẪU (Example Keys)
+
+------------------------------------------
+CẢNH BÁO: Thẻ có khóa không xác định, có thể không reset được toàn bộ.
+------------------------------------------
+
+Xác thực Key 0 để có quyền đổi khóa (ChangeKey)...
+❌ Xác thực thất bại.
+Không thể xác thực Key 0. Lệnh ChangeKey bị từ chối.
+
+=========== 📋 BÁO CÁO KẾT QUẢ ===========
+  QUÉT TRẠNG THÁI : ❌ FAIL
+  RESET KHÓA VỀ 0 : ❌ FAIL
+============================================
+Lấy thẻ ra và thử lại thẻ khác nếu cần.
+
+==================================================
+Phát hiện thẻ UID: 04 3B 9B 6A 42 18 90
+
+==========================================
+🔍 KHỞI ĐỘNG ULTIMATE DIAGNOSTIC SCANNER 🔍
+==========================================
+
+Đang dò tìm Key 0...
+   ❌ Key 0: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 1...
+   ❌ Key 1: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 2...
+   ❌ Key 2: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 3...
+   ❌ Key 3: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+------------------------------------------
+CẢNH BÁO: Thẻ có khóa không xác định, có thể không reset được toàn bộ.
+------------------------------------------
+
+Xác thực Key 0 để có quyền đổi khóa (ChangeKey)...
+❌ Xác thực thất bại.
+Không thể xác thực Key 0. Lệnh ChangeKey bị từ chối.
+
+=========== 📋 BÁO CÁO KẾT QUẢ ===========
+  QUÉT TRẠNG THÁI : ❌ FAIL
+  RESET KHÓA VỀ 0 : ❌ FAIL
+============================================
+Lấy thẻ ra và thử lại thẻ khác nếu cần.
+
+==================================================
+Phát hiện thẻ UID: 04 3B 9B 6A 42 18 90
+
+==========================================
+🔍 KHỞI ĐỘNG ULTIMATE DIAGNOSTIC SCANNER 🔍
+==========================================
+
+Đang dò tìm Key 0...
+   ❌ Key 0: KHÔNG XÁC ĐỊNH ĐƯỢC!
+
+Đang dò tìm Key 1...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 84 A8 BF A5 AF 49 0F C9 02 79 86 A4 8D FA EC 98 29 27 7B 81 17 1E 63 7B A9 7C 06 F3 EF 63 A0 7E 00  @.��.. �����I.�.y�����)'{�..c{�|.��c�~.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 AA F3 61 51 3B B1 DE 3C E8 35 02 15 C6 C2 F4 27 2D 2E 5D B0 96 23 B2 AC 51 F9 8C CE 53 AA 54 C1 00  @.��.. ��aQ;��<�5..���'-.]��#��Q���S�T�.
+Received: 00 00 FF 25 DB D5 41 00 E8 B2 67 6F ED D2 1D E1 15 C1 DB FE B5 91 E5 02 2E 4D 36 40 CE 8D 8A 1A 71 E5 E8 31 CE D8 8B 7D 91 00  ..�%��A.�go��.�.������..M6@΍�.q��1�؋}�.
+   ✅ Key 1: MÔI TRƯỜNG MẪU (Example Keys)
+
+Đang dò tìm Key 2...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 09 BA C0 67 69 D8 91 8D DA CD 0F 29 9F 78 F4 DF E5 3B A5 FA D1 BB 72 72 C7 F6 59 F2 F1 4D 14 D4 00  @.��.. .��giؑ���.)�x���;��ѻrr��Y��M.�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 C6 15 BD FB 64 3F E0 10 D1 2A 4E F1 45 7D 1C 9B 26 85 9C 07 D6 6A E4 0B 1D DF D3 3F 80 4F 13 04 00  @.��.. �.��d?�.�*N�E}.�&��.�j�..��?�O...
+Received: 00 00 FF 25 DB D5 41 00 AF 32 F2 F2 C5 8C 69 AC 1A 7C 15 E7 5A 3F 02 4D 10 03 70 AB 94 3F 09 8D A3 9A FD BF 8F 8B 52 F6 91 00  ..�%��A.�2��Ōi�.|.�Z?.M..p��?.�������R��.
+   ✅ Key 2: MÔI TRƯỜNG MẪU (Example Keys)
+
+Đang dò tìm Key 3...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 DC C0 BA 79 57 BF 4B 3A 0F 6C 65 DD C1 89 0D 7C 31 0D 8F 5B 8B 3C 4E 16 38 73 71 BA 65 A7 7C C3 00  @.��.. ���yW�K:.le���.|1.�[�<N.8sq�e�|�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 89 B7 5C D9 E4 5D 34 5C 42 55 33 15 19 DC 01 49 2D 44 E3 D9 AF BA 86 F0 5D 67 2B 6B A3 3F 4A 60 00  @.��.. ��\��]4\BU3..�.I-D�ٯ���]g+k�?J`.
+Received: 00 00 FF 25 DB D5 41 00 45 B5 2C 16 FE 53 9F 6F A4 C0 89 5F DA 77 43 1A CF AF 2D 47 25 5E BB 70 4D A7 5D 03 9C FB FC 10 91 00  ..�%��A.E�,.�S�o���_�wC.ϯ-G%^�pM�].���.�.
+   ✅ Key 3: MÔI TRƯỜNG MẪU (Example Keys)
+
+------------------------------------------
+CẢNH BÁO: Thẻ có khóa không xác định, có thể không reset được toàn bộ.
+------------------------------------------
+
+Xác thực Key 0 để có quyền đổi khóa (ChangeKey)...
+❌ Xác thực thất bại.
+Không thể xác thực Key 0. Lệnh ChangeKey bị từ chối.
+
+=========== 📋 BÁO CÁO KẾT QUẢ ===========
+  QUÉT TRẠNG THÁI : ❌ FAIL
+  RESET KHÓA VỀ 0 : ❌ FAIL
+============================================
+Lấy thẻ ra và thử lại thẻ khác nếu cần.
+
+==================================================
+Phát hiện thẻ UID: 04 71 60 6A 42 18 90
+
+==========================================
+🔍 KHỞI ĐỘNG ULTIMATE DIAGNOSTIC SCANNER 🔍
+==========================================
+
+Đang dò tìm Key 0...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 22 78 79 D0 78 19 F2 A7 CB A7 BD F4 37 96 36 93 E3 8D BC 48 16 0D 65 75 8A 40 6C 64 6A 89 35 8F 00  @.��.. "xy�x.�˧��7�6�㍼H..eu�@ldj�5�.
+Received: 00 00 FF 25 DB D5 41 00 93 12 62 F9 3F F7 E8 D6 6D F6 10 5C 50 F8 3E 82 3F 09 C5 32 A8 DD F3 AF ED 48 6A E8 E9 F7 84 19 91 00  ..�%��A.�.b�?���m�.\P�>�?.�2����Hj����.�.
+   ✅ Key 0: MÔI TRƯỜNG TRẮNG (00...00)
+
+Đang dò tìm Key 1...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D8 85 B6 0E CF FB 0A C6 C9 DE A6 A7 B6 E9 DD 7F B4 3F 94 14 F2 86 FD 83 BE C7 F7 21 7B ED 04 C9 00  @.��.. ؅�.��.��ަ�����?�.������!{�.�.
+Received: 00 00 FF 25 DB D5 41 00 19 9C 72 8E 55 65 5B CF 77 DC FB 24 11 F4 43 56 BC 66 91 CE 5A 7A DC 83 C3 2C C0 5F 49 68 47 03 91 00  ..�%��A..�r�Ue[�w��$.�CV�f��Zz܃�,�_IhG.�.
+   ✅ Key 1: MÔI TRƯỜNG TRẮNG (00...00)
+
+Đang dò tìm Key 2...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 AE 8B 88 99 F6 31 33 92 BC 19 BB F9 5E BC 0D 31 4E 0A 27 27 DE 8F 7A BA E8 BB F3 7F 61 81 3D D5 00  @.��.. �����13��.��^�.1N.''ޏz���a�=�.
+Received: 00 00 FF 25 DB D5 41 00 F8 87 21 54 48 D1 FA 1D 7C 79 B0 DF 03 0B 96 96 2F 7B AF 60 F4 B5 DF ED 4F 29 A3 44 68 0D 7D 43 91 00  ..�%��A.��!TH��.|y��..��/{�`����O)�Dh.}C�.
+   ✅ Key 2: MÔI TRƯỜNG TRẮNG (00...00)
+
+Đang dò tìm Key 3...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 96 88 3E E3 F1 4F 53 7B 15 58 D1 CC 47 4B 8E E4 C4 C9 72 75 05 6D EE 3C F9 15 3B A4 5E CE 0D 55 00  @.��.. ��>��OS{.X��GK����ru.m�<�.;�^�.U.
+Received: 00 00 FF 25 DB D5 41 00 68 06 0C 4F B9 3B 77 0E C7 01 6B E0 4A 15 EA 29 AB 18 E8 32 A5 30 84 A9 A9 62 7E BC DE 2B 6E 37 91 00  ..�%��A.h..O�;w.�.k�J.�)�.�2�0���b~��+n7�.
+   ✅ Key 3: MÔI TRƯỜNG TRẮNG (00...00)
+
+------------------------------------------
+TỔNG KẾT: Đã tìm thấy TẤT CẢ các khóa!
+------------------------------------------
+
+Xác thực Key 0 để có quyền đổi khóa (ChangeKey)...
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 65 9E F8 37 AD 4F 06 8A 8A B8 D3 A1 39 8D 2D D8 62 6A FC 5A E6 43 09 56 1B 30 88 03 55 2E 60 F9 00  @.��.. e��7�O.���ӡ9�-�bj�Z�C.V.0�.U.`�.
+Received: 00 00 FF 25 DB D5 41 00 77 F3 12 47 24 CC FE 1F 6B 0B F3 69 73 84 53 93 3E D9 DC 98 4D C9 05 F3 86 20 58 F5 72 99 8B 87 91 00  ..�%��A.w�.G$��.k.�is�S�>�ܘM�.� X�r����.
+✅ Xác thực thành công.
+🔐 TIẾN HÀNH ĐỔI KHÓA (Reset về 00...00)...
+ - Đổi Key 1...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 0
+PCD->PICC:90 C4 00 00 29 01 58 9A 47 28 CA DE D3 CF 3B AE 03 24 D6 96 1C DE 63 69 AF 5D E4 99 BE B8 8B 14 94 4D 87 1D 42 52 53 53 0B C4 82 6B 5F 81 00  ��..).X�G(����;�.$֖.�ci�]䙾��.�M�.BRSS.Ăk_�.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 CE 6A 69 64 E7 85 8A 06 91 00  ..�.��A.�jid煊.�.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+ - Đổi Key 2...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 1
+PCD->PICC:90 C4 00 00 29 02 92 DF F5 F4 0A DC BE D9 A1 1A 7A D4 B7 C9 24 A0 DA 5E FE 2C 28 07 4C 16 A8 34 47 D8 36 11 58 A7 9D 7E 78 E0 D1 75 2E 40 00  ��..).����.ܾ١.zԷ�$��^�,(.L.�4G�6.X��~x��u.@.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 A2 90 68 E7 2E 6B 1E 53 91 00  ..�.��A.��h�.k.S�.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+ - Đổi Key 3...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 2
+PCD->PICC:90 C4 00 00 29 03 2F 8A A3 4E B1 86 F4 8C D0 01 26 92 4E 53 D5 FB 49 49 52 4D 08 A1 D0 49 19 9C 01 9D DA F8 4B B7 12 11 EA 50 99 6A 11 69 00  ��..)./��N����.&�NS��IIRM.��I.�.���K�..�P�j.i.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 DE 40 65 32 39 D4 57 75 91 00  ..�.��A.�@e29�Wu�.
+Response CMAC ok! (picc == pcd)
+0x91 0x00
+ - Đổi Key 0 (Admin)...
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+ECBB4B55
+cmd_counter: 3
+PCD->PICC:90 C4 00 00 29 00 3A 88 A7 D6 FD 2F D2 7C 8E FE 23 A4 EC 8D CB BC B2 B4 A5 75 B4 50 ED 84 97 7D 7F 90 A9 58 74 AD BA 48 EB CF 8A 3D 4D 8B 00  ��..).:����/�|��#��˼���u�P턗}��Xt��H�ϊ=M�.
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 91 00  ..�.��A.�.
+0x91 0x00
+✅ Đã reset toàn bộ khóa về 0 thành công!
+
+=========== 📋 BÁO CÁO KẾT QUẢ ===========
+  QUÉT TRẠNG THÁI : ✅ PASS
+  RESET KHÓA VỀ 0 : ✅ PASS
+============================================
+Lấy thẻ ra và thử lại thẻ khác nếu cần.

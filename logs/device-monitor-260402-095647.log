@@ -1,0 +1,134 @@
+ (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== ESP32 PN532 NTAG424 Provisioning ===
+Firmware tag: SDM-1BAR-DIAG-v2
+WiFi configured: YES
+API base configured: YES
+API key configured: YES
+PN532
+Firmware: 1.6
+WiFi connecting: C
+....[0;33m[  2672][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  5104][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  7536][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  9968][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.
+WiFi OK: 192.168.137.124
+Tap NTAG424 to start...
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+API sync OK: loaded 4 keys.
+
+Current target keys in use (source: API)
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 2B EC 5C 98 FA B8 C7 A1 D9 99 0C 92 9D 6A 67 92 AB CA 66 30 92 A8 8E 91 41 8B 05 7E 52 19 D2 9C 00  @.��.. +�\���ǡٙ.��jg���f0����A�.~R.Ҝ.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 07 3B BA 8E FD 01 65 1D 45 16 E6 AB 21 94 A6 29 F8 93 95 85 C6 12 0F EF 7A 5C 7D CF 44 D3 5B 55 00  @.��.. .;���.e.E.�!��)�����..�z\}�D�[U.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 2F F2 48 54 00 98 F7 F1 0A 4F 97 7F 36 B9 0C C9 64 5A 77 65 4D D6 7C 5C CF 63 1D 1B 02 80 E0 5C 00  @.��.. /�HT.���.O�6�.�dZweM�|\�c...��\.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 AD F0 0B 98 8C CE 21 1E AE 77 44 16 39 6A 19 B0 B0 19 22 E9 3A 96 FB 6F DD 90 CC D4 38 D1 B9 C7 00  @.��.. ��.���!.�wD.9j.��."�:��oݐ��8ѹ�.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 39 70 C9 95 FF B8 1B 0D 77 82 A6 08 58 81 5C 7A 0C D3 7D 83 58 57 EE CA A4 EC E7 B7 3E 48 76 21 00  @.��.. 9pɕ��..w��.X�\z.�}�XW�ʤ��>Hv!.
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Preferred NEW keyset failed. Try alternate keyset...
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Both NEW and OLD keysets failed auto-detect.
+Authenticate key0 for read NDEF write access
+Auth transient fail, retry round 2
+Auth transient fail, retry round 3
+Authenticate failed.
+Authenticate failed.
+Cannot read NDEF write access. Use configured key policy.
+Authenticate key3 for NDEF update
+Auth transient fail, retry round 2
+Auth transient fail, retry round 3
+Authenticate failed.
+Authenticate failed.
+NDEF auth failed. Try unauthenticated write fallback...
+Writing NDEF bytes: 117
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 02 00 00  .ք....
+ISOUpdateBinary failed at offset 0 SW=00 00
+Failed to clear NLEN before NDEF update.
+Trying payload-only fallback (offset 2) because NLEN write is blocked.
+cmd_counter: 0
+PCD->PICC:00 B0 84 00 00 02  .��...
+ISOReadBinary response too short.
+Cannot read current NLEN for payload-only fallback.
+Write dynamic URL failed.
+
+=========== PROVISION SUMMARY ===========
+  WIFI: [PASS]
+  API FETCH: [PASS]
+  KEY CHANGE: [SKIP]
+  NDEF WRITE: [FAIL]
+  SDM CONFIG: [SKIP]
+  API BACKUP: [SKIP]
+  RESULT: FAILED (NDEF write)
+=========================================
+Card UID: 04 71 60 6A 42 18 90
+Card UID HEX: 0471606A421890
+API sync OK: loaded 4 keys.
+
+Current target keys in use (source: API)
+KEY0_NEW: 2D DE 1B 41 3B 89 5C 04 04 A1 C4 02 E8 1B 0F 50
+KEY1_NEW: F9 73 12 5F 9D 7A 80 3B 79 05 A6 02 49 58 5C 5C
+KEY2_NEW: 63 80 4E 9B 5B 7D 0D D7 2F 26 26 89 44 70 50 48
+KEY3_NEW: F7 88 13 9E A0 B9 50 E6 C9 8B F7 9F ED 43 91 EE
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D9 C8 1D 9D CC 5F 16 74 44 CA 7F BA 16 5A 19 DA D1 76 CC B5 92 63 40 AE 1C E8 CE E9 BD 81 2C 1D 00  @.��.. ��.��_.tD��.Z.��v̵�c@�.��齁,..
+Received: 00 00 FF 05 FB D5 41 00 91 AE AB 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.���.������������������������������
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Preferred NEW keyset failed. Try alternate keyset...
+Auto-detect auth key failed (key0..3, cmd 0x71/0x77).
+Both NEW and OLD keysets failed auto-detect.
+Authenticate key0 for read NDEF write access
+Auth transient fail, retry round 2
+Auth transient fail, retry round 3
+Authenticate failed.
+Authenticate failed.
+Cannot read NDEF write access. Use configured key policy.
+Authenticate key3 for NDEF update
+Auth transient fail, retry round 2
+Auth transient fail, retry round 3
+Authenticate failed.
+Authenticate failed.
+NDEF auth failed. Try unauthenticated write fallback...
+Writing NDEF bytes: 117
+cmd_counter: 0
+PCD->PICC:00 D6 84 00 02 00 00  .ք....
+ISOUpdateBinary failed at offset 0 SW=00 00
+Failed to clear NLEN before NDEF update.
+Trying payload-only fallback (offset 2) because NLEN write is blocked.
+cmd_counter: 0
+PCD->PICC:00 B0 84 00 00 02  .��...
+ISOReadBinary response too short.
+Cannot read current NLEN for payload-only fallback.
+Write dynamic URL failed.
+
+=========== PROVISION SUMMARY ===========
+  WIFI: [PASS]
+  API FETCH: [PASS]
+  KEY CHANGE: [SKIP]
+  NDEF WRITE: [FAIL]
+  SDM CONFIG: [SKIP]
+  API BACKUP: [SKIP]
+  RESULT: FAILED (NDEF write)
+=========================================

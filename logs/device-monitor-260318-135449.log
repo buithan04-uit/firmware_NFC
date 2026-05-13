@@ -1,0 +1,361 @@
+0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║ NFC PROVISIONER  —  MULTI CHIP       ║
+╠════════════════════════════════════════╣
+║ ESP32 + PN532 (SPI)                   ║
+╚════════════════════════════════════════╝
+
+🔧 Initializing PN532...
+✅ PN532 firmware v50.1
+✅ PN532 ready
+
+🔧 Connecting to WiFi...
+   SSID: C
+.
+✅ WiFi connected  →  192.168.137.234
+
+📋 Active configuration:
+   Protocol : https://
+   Domain   : unuseable-brysen-kittenishly.ngrok-free.dev
+   Register : http://192.168.137.1:5002/api/v1/verify/provision
+   Key API  : http://192.168.137.1:5002/api/v1/verify/provision-keys
+   SUN URL  : https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u={UID}&c={CTR}&s={MAC}&r=1&ngrok-skip-browser-warning=1
+   Scan URL : https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/{UID}?ngrok-skip-browser-warning=1
+   Ngrok bypass: enabled (?ngrok-skip-browser-warning=1)
+
+════════════════════════════════════════
+✅ Ready — place a chip on the reader...
+════════════════════════════════════════
+
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║ NFC PROVISIONER  —  MULTI CHIP       ║
+╠════════════════════════════════════════╣
+║ ESP32 + PN532 (SPI)                   ║
+╚════════════════════════════════════════╝
+
+🔧 Initializing PN532...
+✅ PN532 firmware v50.1
+✅ PN532 ready
+
+🔧 Connecting to WiFi...
+   SSID: C
+....[0;33m[  3698][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  6128][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+✅ WiFi connected  →  192.168.137.234
+
+📋 Active configuration:
+   Protocol : https://
+   Domain   : unuseable-brysen-kittenishly.ngrok-free.dev
+   Register : http://192.168.137.1:5002/api/v1/verify/provision
+   Key API  : http://192.168.137.1:5002/api/v1/verify/provision-keys
+   SUN URL  : https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u={UID}&c={CTR}&s={MAC}&r=1&ngrok-skip-browser-warning=1
+   Scan URL : https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/{UID}?ngrok-skip-browser-warning=1
+   Ngrok bypass: enabled (?ngrok-skip-browser-warning=1)
+
+════════════════════════════════════════
+✅ Ready — place a chip on the reader...
+════════════════════════════════════════
+
+  ⚠️  ISO-DEP activation (Select) failed
+  ⚠️  ISO-DEP activation (RATS) failed
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 042A426A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : NTAG424_DNA                ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  ✅ NTAG424 verified
+cmd_counter: 0
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+  ⚠️  ISO-DEP activation (Select) failed
+  ❌ Select NDEF App (with Le) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (Select) failed
+  ❌ Select NDEF App (no Le) transport failed (no APDU response)
+  🧩 Detected card profile: NTAG424_DNA
+  🧩 Registration chip_type: NTAG424_DNA
+  ℹ️  Card already registered, continue with configuration
+  ℹ️  Normalized verify URL template to public domain
+  🔐 Provisioning handshake successful
+  Key0: 0333E38FED668C36475370B31F3127DB
+  Key1: 35C6C0AD725C526281F28E1C235DBA6F
+  ℹ️  Program Key 0/1 and SDM via NTAG424 APDU provisioning tool
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u=042A426A421890&c={CTR}&s={MAC}&r=1&ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ℹ️  Using Type 4 APDU writer (NTAG424)
+cmd_counter: 0
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+  ⚠️  ISO-DEP activation (Select) failed
+  ❌ Select NDEF App (with Le) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (Select) failed
+  ❌ Select NDEF App (no Le) transport failed (no APDU response)
+  ⚠️  Cannot select NFC Forum AID, trying direct NDEF file profile
+  ⚠️  ISO-DEP activation (Select) failed
+  ❌ Select file 0xE104 (P2=0x0C) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (Select) failed
+  ❌ Select file 0xE104 (P2=0x00) transport failed (no APDU response)
+  ❌ Cannot select NDEF file (0xE104)
+  ❌ PN532 cannot establish ISO-DEP/APDU transport with this NTAG424.
+  ℹ️  Use PC APDU tool to write NDEF (E104) and SDM settings for this tag.
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 042A426A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : NTAG424_DNA                ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  ✅ NTAG424 verified
+cmd_counter: 0
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+  ⚠️  ISO-DEP activation (Select) failed
+  ❌ Select NDEF App (with Le) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (Select) failed
+  ❌ Select NDEF App (no Le) transport failed (no APDU response)
+  🧩 Detected card profile: NTAG424_DNA
+  🧩 Registration chip_type: NTAG424_DNA
+  ℹ️  Card already registered, continue with configuration
+  ℹ️  Normalized verify URL template to public domain
+  🔐 Provisioning handshake successful
+  Key0: 0333E38FED668C36475370B31F3127DB
+  Key1: 35C6C0AD725C526281F28E1C235DBA6F
+  ℹ️  Program Key 0/1 and SDM via NTAG424 APDU provisioning tool
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u=042A426A421890&c={CTR}&s={MAC}&r=1&ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ❌ Cannot reacquire same NTAG424 for ISO-DEP write
+  ℹ️  Keep tag still on reader during provisioning/write phase
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║ NFC PROVISIONER  —  MULTI CHIP       ║
+╠════════════════════════════════════════╣
+║ ESP32 + PN532 (SPI)                   ║
+╚════════════════════════════════════════╝
+
+🔧 Initializing PN532...
+✅ PN532 firmware v50.1
+✅ PN532 ready
+
+🔧 Connecting to WiFi...
+   SSID: C
+....[0;33m[  3676][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  6106][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  8535][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[ 10964][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.
+✅ WiFi connected  →  192.168.137.234
+
+📋 Active configuration:
+   Protocol : https://
+   Domain   : unuseable-brysen-kittenishly.ngrok-free.dev
+   Register : http://192.168.137.1:5002/api/v1/verify/provision
+   Key API  : http://192.168.137.1:5002/api/v1/verify/provision-keys
+   SUN URL  : https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u={UID}&c={CTR}&s={MAC}&r=1&ngrok-skip-browser-warning=1
+   Scan URL : https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/{UID}?ngrok-skip-browser-warning=1
+   Ngrok bypass: enabled (?ngrok-skip-browser-warning=1)
+
+════════════════════════════════════════
+✅ Ready — place a chip on the reader...
+════════════════════════════════════════
+
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+╔════════════════════════════════════════╗
+║ NFC PROVISIONER  —  MULTI CHIP       ║
+╠════════════════════════════════════════╣
+║ ESP32 + PN532 (SPI)                   ║
+╚════════════════════════════════════════╝
+
+🔧 Initializing PN532...
+✅ PN532 firmware v50.1
+✅ PN532 ready
+
+🔧 Connecting to WiFi...
+   SSID: C
+.
+✅ WiFi connected  →  192.168.137.234
+
+📋 Active configuration:
+   Protocol : https://
+   Domain   : unuseable-brysen-kittenishly.ngrok-free.dev
+   Register : http://192.168.137.1:5002/api/v1/verify/provision
+   Key API  : http://192.168.137.1:5002/api/v1/verify/provision-keys
+   SUN URL  : https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u={UID}&c={CTR}&s={MAC}&r=1&ngrok-skip-browser-warning=1
+   Scan URL : https://unuseable-brysen-kittenishly.ngrok-free.dev/scan/{UID}?ngrok-skip-browser-warning=1
+   Ngrok bypass: enabled (?ngrok-skip-browser-warning=1)
+
+════════════════════════════════════════
+✅ Ready — place a chip on the reader...
+════════════════════════════════════════
+
+  ⚠️  ISO-DEP activation (Select) failed
+  ⚠️  ISO-DEP activation (Select) failed
+  ⚠️  ISO-DEP activation (Select) failed
+  ⚠️  ISO-DEP activation (Select) failed
+cmd_counter: 0
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+PCD<-PICC: 00 00 FF 03 FD D5 41 27  ..�.��A'
+  ⚠️  ISO-DEP activation (Select) failed
+  ❌ Select NDEF App (with Le) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (no Le) transport failed (no APDU response)
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 042A426A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : NTAG424_DNA                ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  ✅ NTAG424 verified
+cmd_counter: 1
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+  🧩 Detected card profile: NTAG424_DNA
+  🧩 Registration chip_type: NTAG424_DNA
+  ℹ️  Card already registered, continue with configuration
+  ℹ️  Normalized verify URL template to public domain
+  🔐 Provisioning handshake successful
+  Key0: 0333E38FED668C36475370B31F3127DB
+  Key1: 35C6C0AD725C526281F28E1C235DBA6F
+  ℹ️  Program Key 0/1 and SDM via NTAG424 APDU provisioning tool
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u=042A426A421890&c={CTR}&s={MAC}&r=1&ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ℹ️  Using Type 4 APDU writer (NTAG424)
+cmd_counter: 2
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+  ⚠️  ISO-DEP activation (Select) failed
+  ❌ Select NDEF App (with Le) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select NDEF App (no Le) transport failed (no APDU response)
+  ⚠️  Cannot select NFC Forum AID, trying direct NDEF file profile
+  ⚠️  ISO-DEP activation (Select) failed
+  ❌ Select file 0xE104 (P2=0x0C) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (RATS) failed
+  ❌ Select file 0xE104 (P2=0x00) transport failed (no APDU response)
+  ❌ Cannot select NDEF file (0xE104)
+  ❌ PN532 cannot establish ISO-DEP/APDU transport with this NTAG424.
+  ℹ️  Use PC APDU tool to write NDEF (E104) and SDM settings for this tag.
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+  ⚠️  ISO-DEP activation (Select) failed
+  ⚠️  ISO-DEP activation (Select) failed
+  ⚠️  ISO-DEP activation (Select) failed
+  ⚠️  ISO-DEP activation (RATS) failed
+cmd_counter: 2
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 042A426A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : NTAG424_DNA                ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  ✅ NTAG424 verified
+cmd_counter: 3
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+PCD<-PICC: 00 00 FF 05 FB D5 41 00 90 00  ..�.��A.�.
+  🧩 Detected card profile: NTAG424_DNA
+  🧩 Registration chip_type: NTAG424_DNA
+  ℹ️  Card already registered, continue with configuration
+  ℹ️  Normalized verify URL template to public domain
+  🔐 Provisioning handshake successful
+  Key0: 0333E38FED668C36475370B31F3127DB
+  Key1: 35C6C0AD725C526281F28E1C235DBA6F
+  ℹ️  Program Key 0/1 and SDM via NTAG424 APDU provisioning tool
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u=042A426A421890&c={CTR}&s={MAC}&r=1&ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ❌ Cannot reacquire same NTAG424 for ISO-DEP write
+  ℹ️  Keep tag still on reader during provisioning/write phase
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+
+  ⚠️  ISO-DEP activation (Select) failed
+  ⚠️  ISO-DEP activation (RATS) failed
+
+╔════════════════════════════════════════╗
+║ 📡 CHIP DETECTED                     ║
+╠════════════════════════════════════════╣
+║ UID        : 0471606A421890            ║
+║ UID length : 7 bytes                    ║
+║ Type       : NTAG424_DNA                ║
+╚════════════════════════════════════════╝
+⚡ Configuring NTAG chip...
+  ✅ NTAG424 verified
+cmd_counter: 4
+PCD->PICC:00 A4 04 00 07 D2 76 00 00 85 01 01 00  .�...�v..�...
+  ⚠️  ISO-DEP activation (Select) failed
+  ❌ Select NDEF App (with Le) transport failed (no APDU response)
+  ⚠️  ISO-DEP activation (Select) failed
+  ❌ Select NDEF App (no Le) transport failed (no APDU response)
+  🧩 Detected card profile: NTAG424_DNA
+  🧩 Registration chip_type: NTAG424_DNA
+  ℹ️  Card already registered, continue with configuration
+  ℹ️  Normalized verify URL template to public domain
+  🔐 Provisioning handshake successful
+  Key0: 2DDE1B413B895C0404A1C402E81B0F50
+  Key1: F973125F9D7A803B7905A60249585C5C
+  ℹ️  Program Key 0/1 and SDM via NTAG424 APDU provisioning tool
+🔗 URL: https://unuseable-brysen-kittenishly.ngrok-free.dev/api/v1/verify?u=0471606A421890&c={CTR}&s={MAC}&r=1&ngrok-skip-browser-warning=1
+📝 Writing NDEF record...
+  ❌ Cannot reacquire same NTAG424 for ISO-DEP write
+  ℹ️  Keep tag still on reader during provisioning/write phase
+════════════════════════════════════════
+
+ℹ️  Chip removed — ready for next chip
+

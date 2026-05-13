@@ -1,0 +1,89 @@
+0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=== NTAG424 PROVISIONING (BẢN FINAL V4) ===
+>>> ĐẶT THẺ NTAG424 LÊN PN532 CHỜ CẤU HÌNH <<<
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+📶 WiFi connecting: C
+....[0;33m[  6779][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[  9212][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+.....[0;33m[ 11643][W][WiFiGeneric.cpp:1062] _eventCallback(): Reason: 201 - NO_AP_FOUND[0m
+..
+✅ WiFi OK: 192.168.137.55
+✅ Lấy URL từ API thành công.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+✅ Lấy URL từ API thành công.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 79 0D 6A 3C 57 D1 E8 C2 BA 11 9D FF 84 4C 5C 4C C8 D5 56 A6 DF 97 3C BC 64 1E 29 64 AB A7 F8 6F 00  @.��.. y.j<W��º.���L\L��V�ߗ<�d.)d���o.
+Received: 00 00 FF 03 FD D5 41 0B DF 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 6F 8E 28 A7 95 9B 0C 20 4A 16 94 55 30 1B 00 7D 15 A5 D9 37 1B 5F 9D 19 FC 2B EF 4C 51 CE 63 AB 00  @.��.. o�(���. J.�U0..}.��7._�.�+�LQ�c�.
+Received: 00 00 FF 03 FD D5 41 0B DF 00 AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA AA  ..�.��A.�.��������������������������������
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+✅ Lấy URL từ API thành công.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 D7 15 74 67 90 8D 8B BE 35 27 1D 24 B1 0D 6F 86 7D EA 20 91 5C 6A 7B 16 B8 F7 A2 F2 78 E3 F4 08 00  @.��.. �.tg����5'.$�.o�}� �\j{.����x��..
+Received: 00 00 FF 25 DB D5 41 00 FE 67 F5 C1 AA FE 52 46 81 C3 60 A7 76 DE 56 C8 B3 7F C0 E1 E8 F9 30 AB FF 4B E6 06 ED FA BC 4B 91 00  ..�%��A.�g����RF��`�v�Vȳ����0��K�.���K�.
+ - Xóa SDM cũ để ghi đè sạch sẽ...
+cmd_counter: 0
+PCD->PICC:90 5F 00 00 19 02 8E BA 4D 86 4F EE F1 DC B9 7C 41 6C 51 A6 4E 40 DC 25 81 0F 24 57 A7 05 00  �_....��M�O��ܹ|AlQ�N@�%�.$W�..
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 42 93 62 4A 91 BA 7A C4 91 00  ..�.��A.B�bJ��zđ.
+Response CMAC ok! (picc == pcd)
+ - Đang ghi NDEF (117 bytes)...
+❌ Lỗi Select File 2.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================
+
+==========================================
+Thẻ phát hiện: UID = 04 71 60 6A 42 18 90
+✅ Lấy URL từ API thành công.
+> AUTH 2 - PCD encrypted answer: 
+40 01 90 AF 00 00 20 8C 72 32 91 4F 12 78 6E 3B B7 C6 A0 A2 65 F8 19 BC 7A 4E B7 CD 61 C8 83 DA A6 62 68 BF FD 1D 7D 00  @.��.. �r2�O.xn;�Ơ�e�.�zN��aȃڦbh��.}.
+Received: 00 00 FF 25 DB D5 41 00 DF 54 3F 5D 65 00 26 9B B1 8D F5 CB DE 36 8B 3C FE DC C0 3B BA 21 6F 2E 2D 63 13 47 D8 59 84 01 91 00  ..�%��A.�T?]e.&������6�<���;�!o.-c.G�Y�.�.
+ - Xóa SDM cũ để ghi đè sạch sẽ...
+cmd_counter: 0
+PCD->PICC:90 5F 00 00 19 02 BE 4D 0A 24 9B 99 60 D0 7D D5 F8 59 27 96 B1 9C 19 96 F3 43 57 64 A0 4C 00  �_....�M.$��`�}��Y'���.��CWd�L.
+PCD<-PICC: 00 00 FF 0D F3 D5 41 00 FE D5 C6 08 A9 C0 B2 46 91 00  ..�.��A.���.���F�.
+Response CMAC ok! (picc == pcd)
+ - Đang ghi NDEF (117 bytes)...
+❌ Lỗi Select File 2.
+
+=========== 📋 PROVISION SUMMARY ===========
+  WIFI       : ✅ PASS
+  API FETCH  : ✅ PASS
+  KEY CHANGE : ⏭️ SKIP
+  NDEF WRITE : ❌ FAIL
+  SDM CONFIG : ⏭️ SKIP
+============================================
